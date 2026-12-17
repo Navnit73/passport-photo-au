@@ -74,16 +74,7 @@ export const navGroups: NavGroup[] = [
   {
     label: "Licence & cards",
     links: [
-      { href: "/nsw-driver-licence-photo", label: "NSW driver licence" },
-      { href: "/vic-driver-licence-photo", label: "VIC driver licence" },
-      { href: "/qld-driver-licence-photo", label: "QLD driver licence" },
-      { href: "/wa-driver-licence-photo", label: "WA driver licence" },
-      { href: "/sa-driver-licence-photo", label: "SA driver licence" },
-      { href: "/tas-driver-licence-photo", label: "TAS driver licence" },
-      { href: "/act-driver-licence-photo", label: "ACT driver licence" },
-      { href: "/nt-driver-licence-photo", label: "NT driver licence" },
-      { href: "/proof-of-age-card-photo", label: "Proof of Age card" },
-      { href: "/working-with-children-check-photo", label: "WWCC photo" },
+      { href: "/au-driver-licence-photo", label: "AU driver licence photo" },
     ],
   },
   {

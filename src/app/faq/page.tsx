@@ -144,9 +144,7 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
       label: "Licence and card photos",
       intro: "In-person capture, limited photo kits and the WWCC upload difference.",
       links: [
-        { href: "/nsw-driver-licence-photo", label: "NSW driver licence photo" },
-        { href: "/working-with-children-check-photo", label: "WWCC photo" },
-        { href: "/proof-of-age-card-photo", label: "Proof of Age card photo" },
+        { href: "/au-driver-licence-photo", label: "AU driver licence photo" },
       ],
       faqs: [
         {

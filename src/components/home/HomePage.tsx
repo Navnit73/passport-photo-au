@@ -4,7 +4,6 @@ import {
   ArrowUpRight,
   Baby,
   BookOpen,
-  Briefcase,
   Car,
   CreditCard,
   Download,
@@ -80,25 +79,11 @@ const documentCards = [
     Icon: Baby,
   },
   {
-    title: "Licence",
-    copy: "Photo-kit routes and in-person rules for every Australian state and territory.",
-    href: "/nsw-driver-licence-photo",
-    linkLabel: "NSW driver licence photo",
+    title: "Licence & cards",
+    copy: "Photo-kit rules for every state, Proof of Age cards and the WWCC photo.",
+    href: "/au-driver-licence-photo",
+    linkLabel: "AU driver licence photo",
     Icon: Car,
-  },
-  {
-    title: "Proof of age",
-    copy: "What card agencies accept, where photo kits fit and when a photo is captured in person.",
-    href: "/proof-of-age-card-photo",
-    linkLabel: "Proof of Age card photo",
-    Icon: CreditCard,
-  },
-  {
-    title: "Working with children",
-    copy: "The Victorian photo upload rules and how the process differs in NSW.",
-    href: "/working-with-children-check-photo",
-    linkLabel: "WWCC photo",
-    Icon: Briefcase,
   },
 ];
 
@@ -110,17 +95,6 @@ const countryLinks = [
   { href: "/sri-lanka-passport-photo-editor", label: "Sri Lanka" },
   { href: "/nepal-passport-photo-editor", label: "Nepal" },
   { href: "/icao-standard-photograph", label: "ICAO" },
-];
-
-const stateLinks = [
-  { href: "/nsw-driver-licence-photo", label: "NSW" },
-  { href: "/vic-driver-licence-photo", label: "VIC" },
-  { href: "/qld-driver-licence-photo", label: "QLD" },
-  { href: "/wa-driver-licence-photo", label: "WA" },
-  { href: "/sa-driver-licence-photo", label: "SA" },
-  { href: "/tas-driver-licence-photo", label: "TAS" },
-  { href: "/act-driver-licence-photo", label: "ACT" },
-  { href: "/nt-driver-licence-photo", label: "NT" },
 ];
 
 function HomeHero({ spec, countries }: { spec: AuPhotoSpec | null; countries: CountryOption[] }) {
@@ -194,7 +168,7 @@ export function HomePage({ spec, countries }: { spec: AuPhotoSpec | null; countr
             </Link>
           </div>
 
-          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {documentCards.map(({ title, copy, href, linkLabel, Icon }) => (
               <li key={title}>
                 <Link href={href} className="group flex h-full gap-4 rounded-2xl bg-[var(--paper)] p-5 transition-colors">
@@ -212,20 +186,7 @@ export function HomePage({ spec, countries }: { spec: AuPhotoSpec | null; countr
             ))}
           </ul>
 
-          <nav aria-label="Driver licence photo by state" className="mt-6 flex flex-wrap items-center gap-2">
-            <span className="mr-2 text-sm text-[var(--muted)]">Driver licence by state</span>
-            {stateLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="inline-flex h-9 min-w-12 items-center justify-center rounded-lg bg-white px-3 font-mono text-sm text-[var(--ink)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
-              >
-                {link.label}
-              </Link>
-            ))}
-          </nav>
-
-          <nav aria-label="Passport photo for other countries" className="mt-3 flex flex-wrap items-center gap-2">
+          <nav aria-label="Passport photo for other countries" className="mt-6 flex flex-wrap items-center gap-2">
             <span className="mr-2 text-sm text-[var(--muted)]">Other countries</span>
             {countryLinks.map((link) => (
               <Link

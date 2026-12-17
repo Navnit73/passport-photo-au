@@ -14,7 +14,7 @@ const popular = [
   { href: "/australian-passport-photo-checker", label: "AU passport photo checker" },
   { href: "/australia-visa-photo", label: "Australian visa photo" },
   { href: "/australian-citizenship-photo", label: "Citizenship photo" },
-  { href: "/nsw-driver-licence-photo", label: "NSW driver licence photo" },
+  { href: "/au-driver-licence-photo", label: "AU driver licence photo" },
   { href: "/baby-passport-photo-australia", label: "Baby passport photo" },
   { href: "/passport-photo-checker", label: "Passport photo checker (any country)" },
 ];
