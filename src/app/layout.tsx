@@ -17,8 +17,8 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Passport Photo AU — Australian Passport, Visa & ID Photos",
-    template: "%s | Passport Photo AU",
+    default: "AusiPix — Australian Passport, Visa & ID Photos",
+    template: "%s | AusiPix",
   },
   description: site.description,
   applicationName: site.name,
@@ -38,20 +38,20 @@ export const metadata: Metadata = {
     locale: "en_AU",
     url: siteUrl,
     siteName: site.name,
-    title: "Passport Photo AU — Australian Passport, Visa & ID Photos",
+    title: "AusiPix — Australian Passport, Visa & ID Photos",
     description: site.description,
     images: [
       {
         url: absoluteUrl("/og?title=Australian%20passport%20photos%2C%20made%20to%20spec&kicker=Passport%20Photo%20AU"),
         width: 1200,
         height: 630,
-        alt: "Passport Photo AU — Australian passport photo tool",
+        alt: "AusiPix — Australian passport photo tool",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Passport Photo AU — Australian Passport, Visa & ID Photos",
+    title: "AusiPix — Australian Passport, Visa & ID Photos",
     description: site.description,
   },
   formatDetection: {

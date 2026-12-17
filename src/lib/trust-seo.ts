@@ -18,7 +18,7 @@ export function trustMetadata({
   accent = "0F5D46",
 }: TrustSeoOptions): Metadata {
   const canonical = path.startsWith("/") ? path : `/${path}`;
-  const fullTitle = `${title} | Passport Photo AU`;
+  const fullTitle = `${title} | AusiPix`;
   const ogImage = absoluteUrl(
     `/og?title=${encodeURIComponent(title)}&kicker=${encodeURIComponent(kicker)}&accent=${encodeURIComponent(accent)}`,
   );
@@ -31,7 +31,7 @@ export function trustMetadata({
       type: "website",
       locale: "en_AU",
       url: canonical,
-      siteName: "Passport Photo AU",
+      siteName: "AusiPix",
       title: fullTitle,
       description,
       images: [
@@ -39,7 +39,7 @@ export function trustMetadata({
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: `${title} — Passport Photo AU`,
+          alt: `${title} — AusiPix`,
         },
       ],
     },

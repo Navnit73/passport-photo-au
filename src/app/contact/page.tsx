@@ -16,9 +16,9 @@ import { trustMetadata } from "@/lib/trust-seo";
 export const metadata: Metadata = trustMetadata({
   title: "Contact",
   description:
-    "Contact Passport Photo AU for help with a photo, a privacy request or a correction. Find the email address, phone number, address and what to include.",
+    "Contact AusiPix for help with a photo, a privacy request or a correction. Find the email address, phone number, address and what to include.",
   path: "/contact",
-  kicker: "Contact Passport Photo AU",
+  kicker: "Contact AusiPix",
 });
 
 export default function ContactPage() {
@@ -27,7 +27,7 @@ export default function ContactPage() {
   return (
     <TrustPageShell
       current="/contact"
-      title="Contact Passport Photo AU"
+      title="Contact AusiPix"
       intro="Questions about the tool, a failed upload, a privacy request or a correction? Here is how to reach us — and what to include so we can help faster."
       pageType="ContactPage"
       prose={false}

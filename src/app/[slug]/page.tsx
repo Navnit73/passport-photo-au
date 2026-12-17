@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "website",
       locale: "en_AU",
       url: canonical,
-      siteName: "Passport Photo AU",
+      siteName: "AusiPix",
       title,
       description,
       images: [

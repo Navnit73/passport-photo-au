@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -17,14 +16,13 @@ import {
 import { AustraliaPhotoGuide } from "@/components/AustraliaPhotoGuide";
 import { DocumentSpecCard } from "@/components/DocumentSpecCard";
 import { FAQ } from "@/components/FAQ";
+import { SampleResult } from "@/components/hero/SampleResult";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { LazyPhotoStudio } from "@/components/tool/LazyPhotoStudio";
 import { landingPages } from "@/content";
 import type { FaqItem } from "@/content/types";
 import type { AuPhotoSpec, CountryOption } from "@/lib/photo-types";
-import { sampleAfter, sampleBefore } from "@/lib/photos";
 import { siteUrl } from "@/lib/site";
-import { resolveSpecText } from "@/lib/spec-format";
 
 const homeFaqs: FaqItem[] = [
   {
@@ -43,7 +41,7 @@ const homeFaqs: FaqItem[] = [
       "We can’t guarantee it. The Australian Passport Office makes the final decision. It does not recommend online photo services or apps, and recommends professional photo providers.",
   },
   {
-    question: "Is Passport Photo AU free to use?",
+    question: "Is AusiPix free to use?",
     answer:
       "No. The price in your local currency is shown on the preview page after your photo is processed. There is no account or subscription.",
   },
@@ -139,31 +137,7 @@ function HomeHero({ spec, countries }: { spec: AuPhotoSpec | null; countries: Co
             Other countries are supported too.
           </p>
 
-          <figure className="mt-10 hidden flex-wrap items-center gap-6 sm:flex">
-            <div className="relative h-[9.9rem] w-[9.9rem] shrink-0 overflow-hidden rounded-xl">
-              <Image src={sampleBefore.src} alt={sampleBefore.alt} fill sizes="158px" className="object-cover" />
-            </div>
-            <ArrowRight className="h-5 w-5 shrink-0 text-[var(--muted)]" aria-hidden="true" />
-            <div className="relative h-[17.6rem] w-[17.6rem] shrink-0">
-              <Image
-                src={sampleAfter.src}
-                alt={sampleAfter.alt}
-                fill
-                priority
-                sizes="282px"
-                className="object-contain mix-blend-multiply"
-              />
-            </div>
-            <figcaption className="mb-1 min-w-0 text-sm leading-6 text-[var(--muted)]">
-              <span className="block font-medium text-[var(--ink)]">Example result</span>
-              <span className="block font-mono text-xs tabular-nums">
-                {resolveSpecText("{size}", spec)} · {resolveSpecText("{pixels}", spec)}
-              </span>
-              <span className="block font-mono text-xs">
-                {resolveSpecText("{background}", spec)} background
-              </span>
-            </figcaption>
-          </figure>
+          <SampleResult spec={spec} className="mt-10" />
         </div>
 
         <LazyPhotoStudio
@@ -363,7 +337,7 @@ export function HomePage({ spec, countries }: { spec: AuPhotoSpec | null; countr
           {
             "@type": "WebApplication",
             "@id": `${siteUrl}/#webapp`,
-            name: "Passport Photo AU",
+            name: "AusiPix",
             url: siteUrl,
             description:
               "Online passport, visa and ID photo maker and checker for Australia and 60+ countries, using a live Countries API specification.",

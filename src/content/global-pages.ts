@@ -444,7 +444,7 @@ export const globalPages: LandingPage[] = [
       body: "No account, and ready in under a minute.",
       ctaLabel: "Make my Indian photo",
     },
-    related: ["sri-lanka-passport-photo-editor", "nepal-passport-photo-editor", "passport-photo-checker", "passport-photo-print-4x6-australia"],
+    related: ["sri-lanka-passport-photo-editor", "nepal-passport-photo-editor", "passport-photo-checker"],
     sources: [GLOBAL_SOURCE.indiaPassport],
     evidence: [
       { query: "indian passport photo size", impressions: 299, position: 5.43 },
@@ -1026,7 +1026,7 @@ export const globalPages: LandingPage[] = [
       body: "No account, and ready in under a minute.",
       ctaLabel: "Make my Nepali photo",
     },
-    related: ["indian-passport-size-photograph", "sri-lanka-passport-photo-editor", "passport-photo-checker", "passport-photo-print-4x6-australia"],
+    related: ["indian-passport-size-photograph", "sri-lanka-passport-photo-editor", "passport-photo-checker"],
     sources: [GLOBAL_SOURCE.nepalPassport],
     evidence: [
       { query: "nepal passport photo size", impressions: 39, position: 10.95 },

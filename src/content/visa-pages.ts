@@ -900,20 +900,20 @@ export const visaPages: LandingPage[] = [
   {
     slug: "australian-citizenship-photo",
     cluster: "citizenship",
-    primaryKeyword: "australian citizenship photo requirements",
-    h1: "Australian Citizenship Photo Requirements",
-    metaTitle: "Australian Citizenship Photo Requirements | Form 1195 Tool",
+    primaryKeyword: "australian citizenship photo",
+    h1: "Australian Citizenship Photo",
+    metaTitle: "Australian Citizenship Photo | Size Check & Online Tool",
     metaDescription:
-      "Prepare a photo for an Australian citizenship application and Form 1195. Upload a portrait, check the AU spec and file rules, and download the JPEG you need.",
+      "Make an Australian citizenship photo online. Check the photo size and file rules for your citizenship application and Form 1195, then download the JPEG.",
     ogKicker: "Citizenship photo + Form 1195",
     motif: "grid",
-    sections: ["useCase", "unique", "tool", "how", "trust", "specs", "faq", "related", "final"],
+    sections: ["tool", "useCase", "specs", "unique", "how", "trust", "faq", "related", "final"],
     hero: {
-      variant: "document",
-      eyebrow: "Citizenship applications",
-      h1: "Australian Citizenship Photo Requirements",
+      variant: "tool",
+      eyebrow: "Citizenship photo tool",
+      h1: "Australian Citizenship Photo",
       subheading:
-        "Form 1195 and the digital photo upload need a clear, recent, unedited portrait. Prepare the image here, then check the citizenship-specific file rules before you attach it.",
+        "Make the photo for your citizenship application in Australia from one recent portrait. We crop it to the photo size, check the background and give you a JPEG for Form 1195 and the online upload.",
       ctaLabel: "Make my citizenship photo",
       photo: "hijab",
       chips: [
@@ -924,15 +924,15 @@ export const visaPages: LandingPage[] = [
     },
     tool: {
       variant: "card",
-      heading: "Upload your citizenship photo",
+      heading: "Make your citizenship photo",
       subheading:
-        "Use a recent, unedited portrait against a plain light background. Read the resolution and file-size notes below before you upload the result to ImmiAccount.",
+        "Choose a recent, unedited photo against a plain light wall. Read the resolution note below before you upload to ImmiAccount",
       ctaLabel: "Make my citizenship photo",
     },
     useCase: {
       variant: "split",
       eyebrow: "Who it is for",
-      heading: "For a citizenship application and Form 1195",
+      heading: "Your photo for a citizenship application in Australia",
       body:
         "This is for people preparing an Australian citizenship application who need a passport-style photo for Form 1195 and the separate digital upload. The page makes a correctly framed image; it does not complete the identity declaration or the application.",
       documentName: "Australian citizenship application (Form 1195)",
@@ -990,6 +990,11 @@ export const visaPages: LandingPage[] = [
     },
     faqVariant: "cards",
     faqs: [
+      {
+        question: "What is the Australian citizenship photo size?",
+        answer:
+          "The printed photo for Form 1195 is passport-sized: 35–40 mm wide and 45–50 mm high. For the online upload, Home Affairs asks for a JPEG between 70 KB and 3.5 MB and prefers 1200 × 1600 px. This tool's output is 35 × 45 mm at 413 × 531 px, which is smaller than the preferred upload resolution.",
+      },
       {
         question: "What photo do I need for Australian citizenship?",
         answer:
@@ -1056,7 +1061,6 @@ export const visaPages: LandingPage[] = [
     },
     related: [
       "australia-189-visa-photo",
-      "immicard-photo",
       "australia-visa-photo",
       "australian-passport-photo-checker",
     ],

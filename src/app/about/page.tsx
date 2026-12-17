@@ -16,9 +16,9 @@ import { trustMetadata } from "@/lib/trust-seo";
 export const metadata: Metadata = trustMetadata({
   title: "About us",
   description:
-    "Passport Photo AU is an independent Australian photo-preparation site with live API specs, honest checks and clear limits. Read who we are and how we work.",
+    "AusiPix is an independent Australian photo-preparation site with live API specs, honest checks and clear limits. Read who we are and how we work.",
   path: "/about",
-  kicker: "About Passport Photo AU",
+  kicker: "About AusiPix",
 });
 
 const principles = [
@@ -43,7 +43,7 @@ export default function AboutPage() {
   return (
     <TrustPageShell
       current="/about"
-      title="About Passport Photo AU"
+      title="About AusiPix"
       intro="An independent Australian photo-preparation tool, built around a live API specification and a simple idea: show the checks and be clear about the limits."
       pageType="AboutPage"
       prose={false}

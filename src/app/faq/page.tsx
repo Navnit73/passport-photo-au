@@ -39,7 +39,6 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
       intro: "The Australian Passport Office rules, the background trap and when the engine cannot help.",
       links: [
         { href: "/australian-passport-photo-checker", label: "Passport photo checker" },
-        { href: "/passport-photo-print-4x6-australia", label: "4 × 6 print sheet" },
       ],
       faqs: [
         {
@@ -116,7 +115,6 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
       links: [
         { href: "/australia-visa-photo", label: "Australian visa photo" },
         { href: "/australian-citizenship-photo", label: "Citizenship photo" },
-        { href: "/immicard-photo", label: "ImmiCard photo" },
       ],
       faqs: [
         {
@@ -184,7 +182,7 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
       ],
       faqs: [
         {
-          question: "Is Passport Photo AU free?",
+          question: "Is AusiPix free?",
           answer:
             "No. The price for your country, in your local currency, is shown on the preview page after your photo is processed. There is no account or subscription.",
         },

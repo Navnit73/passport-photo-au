@@ -8,7 +8,7 @@ import { trustMetadata } from "@/lib/trust-seo";
 export const metadata: Metadata = trustMetadata({
   title: "Cookie policy",
   description:
-    "How Passport Photo AU uses cookies and browser storage. Read what our application sets, what hosting and image delivery may see, and how to control cookies.",
+    "How AusiPix uses cookies and browser storage. Read what our application sets, what hosting and image delivery may see, and how to control cookies.",
   path: "/cookie-policy",
   kicker: "Cookie policy",
 });

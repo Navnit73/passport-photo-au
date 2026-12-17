@@ -12,8 +12,8 @@ export const siteUrl = normalizeUrl(
 );
 
 export const site = {
-  name: "Passport Photo AU",
-  shortName: "Passport Photo AU",
+  name: "AusiPix",
+  shortName: "AusiPix",
   tagline: "Australian passport, visa and ID photos, made to standard.",
   description:
     "Make a compliant Australian passport, visa or ID photo online. Upload one clear portrait, let the AU photo engine crop and check it, then download a digital JPEG or a 4x6 print sheet.",
@@ -28,10 +28,10 @@ export const site = {
  * Replace every placeholder in .env.local before launch.
  */
 export const business = {
-  name: process.env.NEXT_PUBLIC_BUSINESS_NAME || "Passport Photo AU",
+  name: process.env.NEXT_PUBLIC_BUSINESS_NAME || "AusiPix",
   legalEntity:
     process.env.NEXT_PUBLIC_LEGAL_ENTITY ||
-    "Passport Photo AU Pty Ltd (add your legal entity)",
+    "AusiPix Pty Ltd (add your legal entity)",
   abn: process.env.NEXT_PUBLIC_ABN || "00 000 000 000",
   address:
     process.env.NEXT_PUBLIC_BUSINESS_ADDRESS ||
@@ -56,8 +56,6 @@ export const navGroups: NavGroup[] = [
     links: [
       { href: "/australian-passport-photo-checker", label: "AU passport photo checker" },
       { href: "/australian-passport-photo-size", label: "Photo size & pixels" },
-      { href: "/passport-photo-print-4x6-australia", label: "4x6 print sheet" },
-      { href: "/passport-photo-background-remover-australia", label: "Background remover" },
       { href: "/baby-passport-photo-australia", label: "Baby passport photo" },
       { href: "/child-passport-photo-australia", label: "Child passport photo" },
     ],
@@ -71,7 +69,6 @@ export const navGroups: NavGroup[] = [
       { href: "/australia-visa-482-photo", label: "Subclass 482 Skills in Demand" },
       { href: "/australia-189-visa-photo", label: "Subclass 189 Skilled Independent" },
       { href: "/australian-citizenship-photo", label: "Citizenship photo" },
-      { href: "/immicard-photo", label: "ImmiCard photo" },
     ],
   },
   {

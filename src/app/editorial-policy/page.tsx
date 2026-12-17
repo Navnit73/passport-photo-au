@@ -8,7 +8,7 @@ import { trustMetadata } from "@/lib/trust-seo";
 export const metadata: Metadata = trustMetadata({
   title: "Editorial & accuracy policy",
   description:
-    "How Passport Photo AU sources, labels and corrects content. Our source hierarchy, separation of API values from official rules and commitment against fake reviews.",
+    "How AusiPix sources, labels and corrects content. Our source hierarchy, separation of API values from official rules and commitment against fake reviews.",
   path: "/editorial-policy",
   kicker: "Editorial & accuracy policy",
 });

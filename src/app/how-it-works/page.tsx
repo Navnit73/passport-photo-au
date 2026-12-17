@@ -23,7 +23,7 @@ export const revalidate = 43_200;
 export const metadata: Metadata = trustMetadata({
   title: "How it works",
   description:
-    "See how Passport Photo AU turns a portrait into an Australian-standard photo: browser preview, server-side processing, face and background checks, then download.",
+    "See how AusiPix turns a portrait into an Australian-standard photo: browser preview, server-side processing, face and background checks, then download.",
   path: "/how-it-works",
   kicker: "How it works",
 });
@@ -57,7 +57,7 @@ export default async function HowItWorksPage() {
   return (
     <TrustPageShell
       current="/how-it-works"
-      title="How Passport Photo AU Works"
+      title="How AusiPix Works"
       intro="A short, transparent walk-through of the product flow — from a photo in your camera roll to a file you can attach or print."
       wide
       prose={false}
@@ -161,7 +161,7 @@ export default async function HowItWorksPage() {
         data={{
           "@type": "HowTo",
           "@id": `${siteUrl}/how-it-works#howto`,
-          name: "How to make an Australian-standard photo with Passport Photo AU",
+          name: "How to make an Australian-standard photo with AusiPix",
           description:
             "Choose a portrait, let the AU engine crop and check it, then download a JPEG or 4 x 6 print sheet.",
           totalTime: "PT1M",

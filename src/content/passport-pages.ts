@@ -29,11 +29,11 @@ export const passportPages: LandingPage[] = [
     motif: "halftone",
     sections: ["tool", "unique", "specs", "how", "useCase", "trust", "faq", "related", "final"],
     hero: {
-      variant: "blueprint",
-      eyebrow: "Checker + fixer",
+      variant: "tool",
+      eyebrow: "Passport photo checker",
       h1: "Australian Passport Photo Checker: Upload, Test and Fix",
       subheading:
-        "Upload the photo you already have. See how the AU engine measures its size, head height, eye line and background, then download a corrected crop if it passes.",
+        "Upload the photo you already have. We measure its size, head height, eye line and background, then give you a corrected 35 × 45 mm crop if it passes.",
       ctaLabel: "Check my photo",
       photo: "man",
       chips: [
@@ -44,9 +44,9 @@ export const passportPages: LandingPage[] = [
     },
     tool: {
       variant: "editorial",
-      heading: "Check your Australian passport photo now",
+      heading: "Check your photo",
       subheading:
-        "This checker runs the same engine that builds the compliant crop, so the report uses real processing metrics rather than a mock score.",
+        "Choose a front-facing photo against a plain wall. The report uses the same measurements that build the crop",
       ctaLabel: "Check and fix my photo",
     },
     useCase: {
@@ -179,7 +179,6 @@ export const passportPages: LandingPage[] = [
     },
     related: [
       "australian-passport-photo-size",
-      "passport-photo-background-remover-australia",
       "passport-photo-checker",
     ],
     sources: [SOURCE.passportPhotos, SOURCE.passportGuidelines],

@@ -1,4 +1,4 @@
-# Passport Photo AU
+# AusiPix
 
 An online passport and ID photo maker for Australia. A visitor uploads a photo, picks a country and document, and gets a compliant, correctly sized photo plus a printable sheet.
 

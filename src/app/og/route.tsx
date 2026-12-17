@@ -10,7 +10,7 @@ function clean(value: string | null, fallback: string, max: number) {
 export function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const title = clean(searchParams.get("title"), "Australian passport photos, made to spec", 86);
-  const kicker = clean(searchParams.get("kicker"), "Passport Photo AU", 44);
+  const kicker = clean(searchParams.get("kicker"), "AusiPix", 44);
 
   return new ImageResponse(
     (
@@ -58,7 +58,7 @@ export function GET(request: Request) {
             </div>
             <div style={{ display: "flex", flexDirection: "column" }}>
               <span style={{ fontSize: "25px", fontWeight: 600, letterSpacing: "-0.01em" }}>
-                Passport Photo AU
+                AusiPix
               </span>
               <span style={{ fontSize: "16px", color: "#AEB8C8" }}>
                 Australian passport, visa and ID photos

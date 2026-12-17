@@ -8,7 +8,7 @@ import { trustMetadata } from "@/lib/trust-seo";
 export const metadata: Metadata = trustMetadata({
   title: "Terms of service",
   description:
-    "The terms governing use of Passport Photo AU: the photo-preparation service, user responsibilities, third-party processing, liability and Australian Consumer Law.",
+    "The terms governing use of AusiPix: the photo-preparation service, user responsibilities, third-party processing, liability and Australian Consumer Law.",
   path: "/terms-of-service",
   kicker: "Terms of service",
 });

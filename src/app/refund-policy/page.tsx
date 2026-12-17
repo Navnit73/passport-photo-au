@@ -8,7 +8,7 @@ import { trustMetadata } from "@/lib/trust-seo";
 export const metadata: Metadata = trustMetadata({
   title: "Refund policy",
   description:
-    "How refunds work for Passport Photo AU photos: the technical-error promise, duplicate charges and your Australian Consumer Law rights.",
+    "How refunds work for AusiPix photos: the technical-error promise, duplicate charges and your Australian Consumer Law rights.",
   path: "/refund-policy",
   kicker: "Refund policy",
 });
@@ -22,7 +22,7 @@ export default function RefundPolicyPage() {
     >
       <h2>Pricing</h2>
       <p>
-        Passport Photo AU is a paid service. The price is shown on the preview page after your
+        AusiPix is a paid service. The price is shown on the preview page after your
         photo is processed, before you download, in Australian dollars (AUD), British pounds
         (GBP) or US dollars (USD) depending on the country we detect from your connection.
         There is no account or subscription.

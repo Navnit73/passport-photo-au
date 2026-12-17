@@ -9,7 +9,7 @@ import { trustMetadata } from "@/lib/trust-seo";
 export const metadata: Metadata = trustMetadata({
   title: "Privacy policy",
   description:
-    "How Passport Photo AU handles your photo, preview, processing and result. Read the retention and deletion position, third-party processing and your privacy rights.",
+    "How AusiPix handles your photo, preview, processing and result. Read the retention and deletion position, third-party processing and your privacy rights.",
   path: "/privacy-policy",
   kicker: "Privacy policy",
 });
