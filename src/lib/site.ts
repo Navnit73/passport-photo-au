@@ -54,18 +54,11 @@ export const navGroups: NavGroup[] = [
   {
     label: "Passport",
     links: [
-      { href: "/australian-passport-photo", label: "Australian passport photo" },
-      { href: "/australian-passport-photo-online", label: "AU passport photo online" },
-      { href: "/australian-passport-photo-maker", label: "AU passport photo maker" },
       { href: "/australian-passport-photo-checker", label: "AU passport photo checker" },
-      { href: "/australian-passport-photo-app", label: "Passport photo app" },
-      { href: "/passport-photo-from-phone-australia", label: "Photo from your phone" },
       { href: "/australian-passport-photo-size", label: "Photo size & pixels" },
-      { href: "/australian-passport-photo-template", label: "Photo template" },
       { href: "/passport-photo-print-4x6-australia", label: "4x6 print sheet" },
       { href: "/passport-photo-background-remover-australia", label: "Background remover" },
       { href: "/baby-passport-photo-australia", label: "Baby passport photo" },
-      { href: "/newborn-passport-photo-australia", label: "Newborn passport photo" },
       { href: "/child-passport-photo-australia", label: "Child passport photo" },
     ],
   },

@@ -53,6 +53,7 @@ export type SectionKey =
   | "tool"
   | "useCase"
   | "specs"
+  | "visuals"
   | "how"
   | "trust"
   | "faq"
@@ -173,6 +174,22 @@ export type Evidence = {
   position?: number;
 };
 
+export type PageVisualItem = {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  title: string;
+  caption: string;
+};
+
+export type PageVisualsData = {
+  eyebrow: string;
+  heading: string;
+  intro: string;
+  items: PageVisualItem[];
+};
+
 export type LandingPage = {
   slug: string;
   cluster: Cluster;
@@ -187,6 +204,7 @@ export type LandingPage = {
   tool: ToolData;
   useCase: UseCaseData;
   specsVariant: SpecVariant;
+  visuals?: PageVisualsData;
   howVariant: HowVariant;
   how: Step[];
   trust: TrustData;

@@ -119,7 +119,7 @@ export function TrustSection({ page }: { page: LandingPage }) {
               {trust.heading}
             </h2>
           </div>
-          <span className="inline-flex w-fit items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--paper)] px-3 py-1.5 text-xs font-semibold text-[var(--muted)]">
+          <span className="inline-flex w-fit items-center gap-2 rounded-full bg-[var(--paper)] px-3 py-1.5 text-xs font-semibold text-[var(--muted)]">
             <ShieldCheck className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden="true" />
             {trust.guaranteeTitle}
           </span>

@@ -38,7 +38,6 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
       label: "Passport photos",
       intro: "The Australian Passport Office rules, the background trap and when the engine cannot help.",
       links: [
-        { href: "/australian-passport-photo", label: "Australian passport photo" },
         { href: "/australian-passport-photo-checker", label: "Passport photo checker" },
         { href: "/passport-photo-print-4x6-australia", label: "4 × 6 print sheet" },
       ],
@@ -85,7 +84,6 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
       intro: "The under-three allowance, no other people in frame, and why a clean backdrop matters.",
       links: [
         { href: "/baby-passport-photo-australia", label: "Baby passport photo" },
-        { href: "/newborn-passport-photo-australia", label: "Newborn passport photo" },
         { href: "/child-passport-photo-australia", label: "Child passport photo" },
       ],
       faqs: [
@@ -233,7 +231,7 @@ export default async function FaqHubPage() {
           <a
             key={group.id}
             href={`#${group.id}`}
-            className="rounded-full border border-[#111B2E]/10 bg-[#F5F5F7] px-3.5 py-2 text-xs font-bold text-[#111B2E] transition-colors hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
+            className="rounded-full bg-[#F5F5F7] px-3.5 py-2 text-xs font-bold text-[#111B2E] transition-colors hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
           >
             {group.label}
           </a>

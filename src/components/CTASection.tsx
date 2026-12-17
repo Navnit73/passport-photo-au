@@ -103,7 +103,7 @@ export function CTASection({ page }: { page: LandingPage }) {
   return (
     <section id="start" className="scroll-mt-24 py-16 sm:py-20">
       <div className="shell">
-        <div className="relative overflow-hidden rounded-[2rem] bg-[var(--soft)] px-6 py-10 text-center sm:px-10">
+        <div className="relative overflow-hidden rounded-[2rem] bg-[var(--paper)] px-6 py-10 text-center sm:px-10">
           <div className="relative">
             <p className="eyebrow justify-center">{final.eyebrow}</p>
             <h2 className="mx-auto mt-3 max-w-3xl text-3xl font-semibold tracking-[-0.025em] text-[var(--ink)] sm:text-4xl">

@@ -110,7 +110,7 @@ function Visual({
 
   if (kind === "printSheet") {
     return (
-      <div className="rounded-[1.5rem] bg-white p-4">
+      <div className="rounded-[1.5rem] bg-[var(--paper)] p-4">
         <div className="mb-3 flex items-center justify-between text-[11px] font-semibold text-[var(--muted)]">
           <span>4 × 6 in</span>
           <span>300 DPI</span>
@@ -191,7 +191,7 @@ function Visual({
             { label: "Busy scene", className: "bg-[linear-gradient(135deg,#B7C4B0,#6B7C70_45%,#D9B38C_46%,#6B7C70_60%,#C9D3CB)]" },
             { label: "Replaced background", className: "bg-[linear-gradient(135deg,#DCE8B0,#9BC2A3)]" },
           ].map((swatch) => (
-            <div key={swatch.label} className="rounded-xl border border-[var(--line)] p-2">
+            <div key={swatch.label} className="rounded-xl p-2">
               <div className={`h-16 rounded-lg border border-black/10 ${swatch.className}`} />
               <p className="mt-2 text-[11px] font-bold leading-4 text-[var(--muted)]">{swatch.label}</p>
             </div>
@@ -208,7 +208,7 @@ function Visual({
   // family and any other split kind: a portrait card with a simple label.
   return (
     <div className="relative">
-      <div className="relative aspect-[4/5] max-w-sm overflow-hidden rounded-[1.75rem] border border-[var(--line)] bg-[var(--soft)]">
+      <div className="relative aspect-[4/5] max-w-sm overflow-hidden rounded-[1.75rem] bg-[var(--soft)]">
         <Image
           src={photo.src}
           alt={photo.alt}
@@ -218,7 +218,7 @@ function Visual({
         />
         <span className="demo-badge absolute left-3 top-3">Demo photo</span>
       </div>
-      <div className="absolute -bottom-3 -right-2 max-w-[11rem] rounded-2xl bg-white p-3 sm:-right-5">
+      <div className="absolute -bottom-3 -right-2 max-w-[11rem] rounded-2xl bg-[var(--paper)] p-3 sm:-right-5">
         <p className="text-[11px] font-semibold text-[var(--accent)]">
           {page.hero.eyebrow}
         </p>

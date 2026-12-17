@@ -79,7 +79,7 @@ export function TrustPageShell({
                   className={`flex shrink-0 items-center justify-between gap-2 rounded-full px-3.5 py-2 text-xs font-bold transition-colors lg:rounded-xl lg:px-3 ${
                     active
                       ? "bg-[#0B1D3A] text-[#F6F5F1]"
-                      : "border border-[#111B2E]/10 bg-[var(--paper)] text-[#4A5B51] hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
+                      : "bg-[var(--paper)] text-[#4A5B51] hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
                   }`}
                 >
                   {link.label}
@@ -109,7 +109,7 @@ export function TrustPageShell({
         </aside>
 
         <div className={`min-w-0 ${wide ? "max-w-5xl" : "max-w-3xl"}`}>
-          <div className={`rounded-[1.75rem] bg-white p-5 sm:p-8 lg:p-10 ${prose ? "legal-prose" : ""}`}>
+          <div className={`rounded-[1.75rem] bg-[var(--paper)] p-5 sm:p-8 lg:p-10 ${prose ? "legal-prose" : ""}`}>
             {children}
           </div>
           <div className="mt-5 flex flex-col gap-2 text-xs leading-5 text-[#5B6475] sm:flex-row sm:items-center sm:justify-between">

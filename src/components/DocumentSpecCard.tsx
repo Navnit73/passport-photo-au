@@ -107,9 +107,9 @@ export function DocumentSpecCard({
   if (variant === "strip") {
     return (
       <div>
-        <div className="grid gap-px overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--line)] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
+        <div className="grid gap-px overflow-hidden rounded-2xl bg-[var(--line)] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
           {rows.map((row) => (
-            <div key={row.label} className="bg-white/80 p-4">
+            <div key={row.label} className="bg-[var(--paper)] p-4">
               <div className="flex items-center gap-2 text-[11px] font-semibold text-[var(--accent)]">
                 <row.icon className="h-3.5 w-3.5" aria-hidden="true" />
                 {row.label}
@@ -126,7 +126,7 @@ export function DocumentSpecCard({
 
   if (variant === "table") {
     return (
-      <div className="overflow-hidden rounded-[1.5rem] bg-white/80">
+      <div className="overflow-hidden rounded-[1.5rem] bg-[var(--paper)]">
         <dl className="grid sm:grid-cols-2">
           {rows.map((row) => (
             <div
@@ -156,7 +156,7 @@ export function DocumentSpecCard({
   }
 
   return (
-    <div className="overflow-hidden rounded-[1.75rem] bg-white">
+    <div className="overflow-hidden rounded-[1.75rem] bg-[var(--paper)]">
       <div className="flex flex-col gap-3 bg-[var(--soft)] px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-2 text-xs font-semibold text-[var(--accent)]">
           <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[var(--accent)]">
@@ -164,13 +164,13 @@ export function DocumentSpecCard({
           </span>
           {spec.country.name} photo configuration
         </div>
-        <span className="inline-flex items-center rounded-full border border-[var(--line)] bg-white/70 px-3 py-1 text-[11px] font-semibold text-[var(--muted)]">
+        <span className="inline-flex items-center rounded-full bg-[var(--paper)] px-3 py-1 text-[11px] font-semibold text-[var(--muted)]">
           Live from Countries API
         </span>
       </div>
       <div className="grid gap-4 p-5 sm:grid-cols-2 lg:grid-cols-3">
         {rows.map((row) => (
-          <div key={row.label} className="rounded-2xl bg-[var(--paper)] p-4">
+          <div key={row.label} className="rounded-2xl bg-white p-4">
             <div className="flex items-center gap-2 text-[11px] font-semibold text-[var(--accent)]">
               <row.icon className="h-3.5 w-3.5" aria-hidden="true" />
               {row.label}

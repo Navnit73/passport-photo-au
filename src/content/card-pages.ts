@@ -170,7 +170,6 @@ export const cardPages: LandingPage[] = [
       "working-with-children-check-photo",
       "nsw-driver-licence-photo",
       "wa-driver-licence-photo",
-      "australian-passport-photo",
       "australian-passport-photo-checker",
     ],
     sources: [SOURCE.vicProofOfAge, SOURCE.nswPhotoCard, SOURCE.waPhotoCard],
@@ -347,7 +346,6 @@ export const cardPages: LandingPage[] = [
       "proof-of-age-card-photo",
       "immicard-photo",
       "australian-citizenship-photo",
-      "australian-passport-photo",
       "australian-passport-photo-checker",
     ],
     sources: [SOURCE.vicWwccPhoto, SOURCE.nswWwcc],
@@ -522,7 +520,6 @@ export const cardPages: LandingPage[] = [
       ctaLabel: "Prepare my ImmiCard photo",
     },
     related: [
-      "australian-passport-photo",
       "australian-citizenship-photo",
       "australia-visa-photo",
       "working-with-children-check-photo",

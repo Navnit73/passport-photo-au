@@ -174,7 +174,7 @@ export function UseCaseSection({ page }: { page: LandingPage }) {
     return (
       <section id="use-case" aria-labelledby="use-case-heading" className="scroll-mt-24 py-16 sm:py-20">
         <div className="shell">
-          <div className="rounded-[1.75rem] bg-white/65 p-6 sm:p-8">
+          <div className="rounded-[1.75rem] bg-[var(--paper)] p-6 sm:p-8">
             <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
               <div>
                 <p className="eyebrow">{data.eyebrow}</p>

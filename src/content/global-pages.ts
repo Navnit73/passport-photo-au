@@ -55,15 +55,15 @@ export const globalPages: LandingPage[] = [
       "Convert any portrait to an ICAO standard photo online. Pick the country, then get a measured crop with head height, eye line and background checks.",
     ogKicker: "ICAO photo tool",
     motif: "grid",
-    sections: ["tool", "specs", "how", "useCase", "unique", "trust", "faq", "related", "final"],
+    sections: ["tool", "specs", "visuals", "how", "useCase", "unique", "trust", "faq", "related", "final"],
     hero: {
-      variant: "minimal",
+      variant: "split",
       eyebrow: "ICAO Doc 9303 photo",
       h1: "ICAO Standard Photo Converter: Make and Check an ICAO Photo Online",
       subheading:
         "Upload one portrait, choose the country that asked for an ICAO photo, and download a crop measured against that country's live spec.",
       ctaLabel: "Make my ICAO photo",
-      photo: "woman",
+      photo: "man",
       chips: [
         { label: "Size", value: "{size}" },
         { label: "Head height", value: "{head}" },
@@ -100,6 +100,46 @@ export const globalPages: LandingPage[] = [
         "ICAO compliance is a technical baseline. The issuing authority decides whether a photo is accepted, and some countries add rules such as no glasses or a specific background colour.",
     },
     specsVariant: "card",
+    visuals: {
+      eyebrow: "ICAO photo reference",
+      heading: "What an ICAO Doc 9303 check looks like",
+      intro:
+        "Four reference diagrams showing how AusiPix measures face geometry, pose and lighting, background rules, and the 4 × 6 print output.",
+      items: [
+        {
+          src: "/photos/icao-standard-photograph/icao-biometric-spec.webp",
+          width: 1040,
+          height: 1040,
+          alt: "AusiPix ICAO Doc 9303 biometric specification diagram of an adult man cropped to 35 by 45 mm with 31.5 to 36 mm head height and 22.5 to 29.2 mm eye line",
+          title: "1. Biometric crop & eye-line measurements",
+          caption: "Crown-to-chin head height (75.0%), eye height from bottom (52.3%), and 8.0% top margin checked against 35 × 45 mm.",
+        },
+        {
+          src: "/photos/icao-standard-photograph/icao-pose-lighting-check.webp",
+          width: 1040,
+          height: 1040,
+          alt: "AusiPix side-by-side comparison showing a non-compliant tilted indoor photo with glasses glare versus a compliant front-on ICAO studio portrait",
+          title: "2. Pose, expression & lighting comparison",
+          caption: "Compares common rejection causes — head tilt, glasses glare, smile, and side wall shadows — against a compliant front-on portrait.",
+        },
+        {
+          src: "/photos/icao-standard-photograph/icao-background-framing.webp",
+          width: 1040,
+          height: 1040,
+          alt: "AusiPix ICAO background and head-frame fill diagram showing accepted plain white and light grey walls versus busy or AI-edited backdrops",
+          title: "3. Plain background & frame fill rules",
+          caption: "Illustrates 75% head-to-frame fill and shows why natural plain light walls pass while patterned or AI-replaced backdrops fail.",
+        },
+        {
+          src: "/photos/icao-standard-photograph/icao-print-sheet-4x6.webp",
+          width: 1040,
+          height: 1040,
+          alt: "AusiPix 4 by 6 inch 300 DPI print sheet with eight 35 by 45 mm ICAO passport photos and precision cut lines alongside single JPEG specs",
+          title: "4. Digital JPEG & 4 × 6 print sheet",
+          caption: "Outputs both a single country-sized JPEG (413 × 531 px for 35 × 45 mm) and an 8-copy 4 × 6 inch 300 DPI sheet with cut guides.",
+        },
+      ],
+    },
     howVariant: "steps",
     how: [
       { title: "Choose the country", text: "Select the country whose passport or visa you are applying for. Australia is selected by default." },
@@ -165,7 +205,7 @@ export const globalPages: LandingPage[] = [
       body: "Choose the country, check the face geometry and download a JPEG or print sheet.",
       ctaLabel: "Make my ICAO photo",
     },
-    related: ["passport-photo-checker", "australian-passport-photo", "uk-passport-photo-requirements-tool", "indian-passport-size-photograph"],
+    related: ["passport-photo-checker", "australian-passport-photo-checker", "uk-passport-photo-requirements-tool", "indian-passport-size-photograph"],
     sources: [GLOBAL_SOURCE.icao, SOURCE.passportPhotos],
     evidence: [
       { query: "icao standard photo", clicks: 6, impressions: 477, position: 4.38 },
@@ -191,7 +231,7 @@ export const globalPages: LandingPage[] = [
     motif: "dots",
     sections: ["tool", "specs", "how", "useCase", "unique", "trust", "faq", "related", "final"],
     hero: {
-      variant: "phone",
+      variant: "split",
       eyebrow: "Online photo checker",
       h1: "Passport Photo Checker Online: 60+ Countries, Check and Fix in One Step",
       subheading:
@@ -205,13 +245,13 @@ export const globalPages: LandingPage[] = [
       ],
     },
     tool: {
-      variant: "card",
+      variant: "studio",
       heading: "Check a passport or visa photo for any country",
       subheading: "Select the issuing country, then upload the photo you want to test.",
       ctaLabel: "Check my photo",
     },
     useCase: {
-      variant: "cards",
+      variant: "split",
       eyebrow: "When to use it",
       heading: "Test the photo before the government form rejects it",
       body:
@@ -228,15 +268,15 @@ export const globalPages: LandingPage[] = [
       caveat:
         "A clean check covers measurable properties only. Expression, likeness, glasses and photo age remain your responsibility, and the issuing office decides acceptance.",
     },
-    specsVariant: "strip",
-    howVariant: "cards",
+    specsVariant: "card",
+    howVariant: "steps",
     how: [
       { title: "Pick the country", text: "Choose from the supported list; each has its own spec." },
       { title: "Upload your photo", text: "JPG, PNG and HEIC from a phone all work." },
       { title: "Read the report", text: "See pass, review or fail on each measured check, plus the corrected file." },
     ],
     trust: {
-      variant: "panels",
+      variant: "band",
       eyebrow: "Why trust the result",
       heading: "The engine that makes the photo is the one that checks it",
       guaranteeTitle: "No fake scores",
@@ -244,7 +284,7 @@ export const globalPages: LandingPage[] = [
       privacyText: sharedPrivacy,
       acceptanceText: "No checker can promise acceptance. We show what was measured and what you still need to check by eye.",
     },
-    faqVariant: "split",
+    faqVariant: "accordion",
     faqs: [
       {
         question: "Is the passport photo checker free?",
@@ -279,7 +319,7 @@ export const globalPages: LandingPage[] = [
       ],
     },
     final: {
-      variant: "compact",
+      variant: "bold",
       eyebrow: "Check it now",
       heading: "Check your passport photo before you upload it to the form",
       body: "Pick the country, check the photo and fix it in under a minute.",
@@ -309,7 +349,7 @@ export const globalPages: LandingPage[] = [
     motif: "sun",
     sections: ["tool", "specs", "how", "useCase", "unique", "trust", "faq", "related", "final"],
     hero: {
-      variant: "print",
+      variant: "split",
       eyebrow: "Indian passport photo",
       h1: "Indian Passport Size Photo Maker for Australia: Size, Crop and Print Sheet",
       subheading:
@@ -324,13 +364,13 @@ export const globalPages: LandingPage[] = [
       ],
     },
     tool: {
-      variant: "print",
+      variant: "studio",
       heading: "Make an Indian passport size photo from your portrait",
       subheading: "India is already selected. Upload a front-facing photo against a plain light wall.",
       ctaLabel: "Make my photo",
     },
     useCase: {
-      variant: "editorial",
+      variant: "split",
       eyebrow: "For Indians in Australia",
       heading: "Get an Indian passport size photo without a studio trip",
       body:
@@ -347,15 +387,15 @@ export const globalPages: LandingPage[] = [
       caveat:
         "Indian application routes do not all use the same photo size. Check the current checklist from the High Commission or its service partner before you print.",
     },
-    specsVariant: "table",
-    howVariant: "timeline",
+    specsVariant: "card",
+    howVariant: "steps",
     how: [
       { title: "Upload a clear portrait", text: "Front-on, eyes open, mouth closed, plain light background, no glasses glare." },
       { title: "The India spec is applied", text: "The engine crops to the India size and checks head height and background." },
       { title: "Download or print", text: "Save the JPEG, or print the 4 × 6 sheet on photo paper at 100%." },
     ],
     trust: {
-      variant: "statement",
+      variant: "band",
       eyebrow: "Accuracy",
       heading: "Built on the live India photo configuration",
       guaranteeTitle: "Measured output",
@@ -398,7 +438,7 @@ export const globalPages: LandingPage[] = [
       ],
     },
     final: {
-      variant: "split",
+      variant: "bold",
       eyebrow: "Indian passport photo",
       heading: "Upload once and download an Indian passport size photo",
       body: "No account, and ready in under a minute.",
@@ -427,7 +467,7 @@ export const globalPages: LandingPage[] = [
     motif: "wave",
     sections: ["tool", "specs", "how", "useCase", "unique", "trust", "faq", "related", "final"],
     hero: {
-      variant: "frame",
+      variant: "split",
       eyebrow: "Sri Lanka passport photo",
       h1: "Sri Lankan Passport Size Photo Maker: Make the Right Size Online",
       subheading:
@@ -442,7 +482,7 @@ export const globalPages: LandingPage[] = [
       ],
     },
     tool: {
-      variant: "minimal",
+      variant: "studio",
       heading: "Make a Sri Lankan passport size photo from your phone",
       subheading: "Sri Lanka is already selected. Use a front-facing photo against a plain light wall.",
       ctaLabel: "Make my photo",
@@ -481,7 +521,7 @@ export const globalPages: LandingPage[] = [
       privacyText: sharedPrivacy,
       acceptanceText: "If your application route requires an approved studio, a home photo will not be accepted however well it is cropped.",
     },
-    faqVariant: "cards",
+    faqVariant: "accordion",
     faqs: [
       {
         question: "What is the Sri Lankan passport photo size?",
@@ -545,7 +585,7 @@ export const globalPages: LandingPage[] = [
     motif: "stripes",
     sections: ["tool", "specs", "how", "useCase", "unique", "trust", "faq", "related", "final"],
     hero: {
-      variant: "editorial",
+      variant: "split",
       eyebrow: "British passport photo",
       h1: "UK Passport Photo Requirements Checker: Make a British Passport Photo from Australia",
       subheading:
@@ -560,13 +600,13 @@ export const globalPages: LandingPage[] = [
       ],
     },
     tool: {
-      variant: "editorial",
+      variant: "studio",
       heading: "Check and make a UK passport photo",
       subheading: "United Kingdom is already selected. Use a photo taken in the last month against a plain light wall.",
       ctaLabel: "Make my photo",
     },
     useCase: {
-      variant: "cards",
+      variant: "split",
       eyebrow: "For British citizens in Australia",
       heading: "Prepare the digital photo for your GOV.UK passport renewal",
       body:
@@ -583,15 +623,15 @@ export const globalPages: LandingPage[] = [
       caveat:
         "HM Passport Office runs its own photo check during the application and makes the final decision. Read the GOV.UK photo rules before you submit.",
     },
-    specsVariant: "table",
-    howVariant: "timeline",
+    specsVariant: "card",
+    howVariant: "steps",
     how: [
       { title: "Take a fresh photo", text: "GOV.UK wants a recent photo: plain light background, no glasses, neutral expression." },
       { title: "Upload and check", text: "The UK spec is applied and each measured requirement is reported." },
       { title: "Use it on GOV.UK", text: "Upload the JPEG to the online application, or print the sheet if asked for paper photos." },
     ],
     trust: {
-      variant: "statement",
+      variant: "band",
       eyebrow: "UK requirements",
       heading: "Checked against the UK spec, caveats included",
       guaranteeTitle: "What we measure",
@@ -599,7 +639,7 @@ export const globalPages: LandingPage[] = [
       privacyText: sharedPrivacy,
       acceptanceText: "GOV.UK's own photo check and HM Passport Office have the final say.",
     },
-    faqVariant: "split",
+    faqVariant: "accordion",
     faqs: [
       {
         question: "What are the UK passport photo requirements?",
@@ -633,13 +673,13 @@ export const globalPages: LandingPage[] = [
       ],
     },
     final: {
-      variant: "split",
+      variant: "bold",
       eyebrow: "UK passport photo",
       heading: "Make a UK passport photo before you start the GOV.UK form",
       body: "Private, no account and ready in under a minute.",
       ctaLabel: "Make my UK photo",
     },
-    related: ["passport-photo-checker", "icao-standard-photograph", "new-zealand-passport-photo-checker", "australian-passport-photo"],
+    related: ["passport-photo-checker", "icao-standard-photograph", "new-zealand-passport-photo-checker", "australian-passport-photo-checker"],
     sources: [GLOBAL_SOURCE.ukPhotos],
     evidence: [
       { query: "uk passport photo requirements", impressions: 162, position: 5.69 },
@@ -663,7 +703,7 @@ export const globalPages: LandingPage[] = [
     motif: "rings",
     sections: ["tool", "specs", "how", "useCase", "unique", "trust", "faq", "related", "final"],
     hero: {
-      variant: "strip",
+      variant: "split",
       eyebrow: "New Zealand passport photo",
       h1: "NZ Passport Photo Checker: Test and Fix Your Photo Before You Renew",
       subheading:
@@ -678,13 +718,13 @@ export const globalPages: LandingPage[] = [
       ],
     },
     tool: {
-      variant: "card",
+      variant: "studio",
       heading: "Check your New Zealand passport photo",
       subheading: "New Zealand is already selected. Upload the photo you plan to use.",
       ctaLabel: "Check my photo",
     },
     useCase: {
-      variant: "stack",
+      variant: "split",
       eyebrow: "For New Zealanders in Australia",
       heading: "Catch photo problems before the online renewal does",
       body:
@@ -701,15 +741,15 @@ export const globalPages: LandingPage[] = [
       caveat:
         "The Department of Internal Affairs reviews every photo and makes the final decision. Check its photo rules on glasses, expression and background before you submit.",
     },
-    specsVariant: "strip",
-    howVariant: "cards",
+    specsVariant: "card",
+    howVariant: "steps",
     how: [
       { title: "Upload your photo", text: "A recent, front-on photo against a plain light wall." },
       { title: "See the NZ checks", text: "Each measured value is compared with the New Zealand spec." },
       { title: "Fix or download", text: "Retake if the background or head size is off, or download the corrected file." },
     ],
     trust: {
-      variant: "panels",
+      variant: "band",
       eyebrow: "How the check works",
       heading: "Real measurements against the NZ passport photo spec",
       guaranteeTitle: "No invented score",
@@ -749,7 +789,7 @@ export const globalPages: LandingPage[] = [
       ],
     },
     final: {
-      variant: "compact",
+      variant: "bold",
       eyebrow: "NZ passport photo",
       heading: "Check your NZ passport photo now",
       body: "Upload, check and download the fixed file.",
@@ -778,7 +818,7 @@ export const globalPages: LandingPage[] = [
     motif: "arc",
     sections: ["tool", "specs", "how", "useCase", "unique", "trust", "faq", "related", "final"],
     hero: {
-      variant: "playful",
+      variant: "split",
       eyebrow: "NZ visa photo",
       h1: "New Zealand Visa Photo Maker: Size, Crop and Check for INZ",
       subheading:
@@ -793,7 +833,7 @@ export const globalPages: LandingPage[] = [
       ],
     },
     tool: {
-      variant: "playful",
+      variant: "studio",
       heading: "Make your New Zealand visa photo",
       subheading: "New Zealand is already selected. Use a recent, front-facing photo against a plain wall.",
       ctaLabel: "Make my photo",
@@ -832,7 +872,7 @@ export const globalPages: LandingPage[] = [
       privacyText: sharedPrivacy,
       acceptanceText: "Immigration New Zealand decides acceptance; check the photo guidance in your application.",
     },
-    faqVariant: "cards",
+    faqVariant: "accordion",
     faqs: [
       {
         question: "What size is a New Zealand visa photo?",
@@ -894,7 +934,7 @@ export const globalPages: LandingPage[] = [
     motif: "confetti",
     sections: ["tool", "specs", "how", "useCase", "unique", "trust", "faq", "related", "final"],
     hero: {
-      variant: "print",
+      variant: "split",
       eyebrow: "Nepal passport photo",
       h1: "Nepali Passport Size Photo Maker: Make the Right Size Online",
       subheading:
@@ -909,13 +949,13 @@ export const globalPages: LandingPage[] = [
       ],
     },
     tool: {
-      variant: "print",
+      variant: "studio",
       heading: "Make a Nepali passport size photo from your portrait",
       subheading: "Nepal is already selected. Upload a front-facing photo against a plain light wall.",
       ctaLabel: "Make my photo",
     },
     useCase: {
-      variant: "editorial",
+      variant: "split",
       eyebrow: "For Nepalis in Australia",
       heading: "Make passport size photos for Nepali documents at home",
       body:
@@ -932,15 +972,15 @@ export const globalPages: LandingPage[] = [
       caveat:
         "Requirements can differ between a passport application, a visa and other embassy services. Check the Embassy of Nepal's current checklist before you print.",
     },
-    specsVariant: "table",
-    howVariant: "timeline",
+    specsVariant: "card",
+    howVariant: "steps",
     how: [
       { title: "Upload a portrait", text: "Front-on, eyes open, mouth closed, plain light background." },
       { title: "Nepal spec applied", text: "The crop, head height and background are checked against the Nepal values." },
       { title: "Download or print", text: "Save the JPEG, or print the 4 × 6 sheet at actual size." },
     ],
     trust: {
-      variant: "statement",
+      variant: "band",
       eyebrow: "Accuracy",
       heading: "Built on the live Nepal photo configuration",
       guaranteeTitle: "Measured output",
@@ -980,7 +1020,7 @@ export const globalPages: LandingPage[] = [
       ],
     },
     final: {
-      variant: "split",
+      variant: "bold",
       eyebrow: "Nepali passport photo",
       heading: "Upload once and download a Nepali passport size photo",
       body: "No account, and ready in under a minute.",

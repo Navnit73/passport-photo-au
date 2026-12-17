@@ -10,6 +10,7 @@ import { ToolSection } from "@/components/sections/ToolSection";
 import { TrustSection } from "@/components/sections/TrustSection";
 import { UniqueSection } from "@/components/sections/UniqueSection";
 import { UseCaseSection } from "@/components/sections/UseCaseSection";
+import { VisualGuidesSection } from "@/components/sections/VisualGuidesSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import type { LandingPage, SectionKey } from "@/content/types";
 import { landingPageSchema } from "@/lib/schema";
@@ -28,6 +29,8 @@ function sectionFor(
       return <UseCaseSection page={page} />;
     case "specs":
       return <SpecSection page={page} spec={spec} />;
+    case "visuals":
+      return <VisualGuidesSection page={page} />;
     case "how":
       return <HowItWorks page={page} />;
     case "trust":

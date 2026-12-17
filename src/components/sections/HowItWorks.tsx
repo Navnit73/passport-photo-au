@@ -47,7 +47,7 @@ export function HowItWorks({ page }: { page: LandingPage }) {
           <ol className="relative mt-9 space-y-4 border-l border-[var(--line)] pl-6 sm:pl-8">
             {page.how.map((step, index) => (
               <li key={step.title} className="relative">
-                <span className="absolute -left-[3.05rem] top-0 flex h-9 w-9 items-center justify-center rounded-full border border-[var(--line)] bg-white text-xs font-semibold text-[var(--accent)] sm:-left-[3.8rem]">
+                <span className="absolute -left-[3.05rem] top-0 flex h-9 w-9 items-center justify-center rounded-full bg-white text-xs font-semibold text-[var(--accent)] sm:-left-[3.8rem]">
                   0{index + 1}
                 </span>
                 <div className="rounded-2xl bg-[var(--paper)] p-4 sm:p-5">

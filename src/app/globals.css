@@ -152,7 +152,7 @@ p {
   --accent: #1A3D8F;
   --accent-2: #F2C14E;
   --on-accent: #ffffff;
-  --soft: color-mix(in oklab, var(--accent) 9%, white);
+  --soft: #ffffff; /* tinted bands retired: white sections, grey cards */
   --muted: color-mix(in oklab, var(--ink) 64%, var(--paper));
   --line: color-mix(in oklab, var(--ink) 15%, transparent);
   --deep: color-mix(in oklab, var(--ink) 84%, var(--accent));
@@ -670,4 +670,24 @@ details[open] > .faq-summary .faq-plus {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Apple look, site-wide: Apple-grey cards on white, no borders, no shadows. Wins over the per-variant tool frames above. */
+.site-page .photo-tool:not(.photo-tool--dark) {
+  border: 0;
+  border-radius: 28px;
+  background: var(--paper);
+  box-shadow: none;
+  padding: clamp(1rem, 3.2vw, 2rem);
+}
+
+.site-page .photo-tool:not(.photo-tool--dark) .country-select,
+.site-page .photo-tool:not(.photo-tool--dark) .dropzone {
+  border-color: transparent;
+  background-color: #ffffff;
+}
+
+.site-page .glass-tile {
+  border: 0;
+  background: var(--paper);
 }

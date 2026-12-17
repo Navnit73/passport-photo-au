@@ -167,10 +167,7 @@ export const familyPages: LandingPage[] = [
       ctaLabel: "Make my baby's photo",
     },
     related: [
-      "newborn-passport-photo-australia",
       "child-passport-photo-australia",
-      "australian-passport-photo",
-      "passport-photo-from-phone-australia",
       "australian-passport-photo-checker",
     ],
     sources: [SOURCE.passportPhotos, SOURCE.passportGuidelines],
@@ -179,184 +176,6 @@ export const familyPages: LandingPage[] = [
       { query: "australian baby passport photo", impressions: 4, position: 3.2 },
       { query: "infant passport photo australia", impressions: 10, position: 44.3 },
       { query: "baby passport photos", impressions: 6, position: 66.0 },
-    ],
-  },
-  {
-    slug: "newborn-passport-photo-australia",
-    cluster: "family",
-    primaryKeyword: "newborn passport photo australia",
-    h1: "Newborn Passport Photo Australia",
-    metaTitle: "Newborn Passport Photo Australia | First Passport, Less Fuss",
-    metaDescription:
-      "Preparing a newborn passport photo? Use a clear, front-facing image on a plain background, let the AU engine crop it, and download the result from home.",
-    ogKicker: "Newborn passport photo",
-    motif: "arc",
-    sections: ["useCase", "tool", "unique", "specs", "how", "trust", "faq", "related", "final"],
-    hero: {
-      variant: "minimal",
-      eyebrow: "First passport",
-      h1: "Newborn Passport Photo Australia",
-      subheading:
-        "A first passport photo, without a trip to a studio. Keep the setup safe and simple, upload the clearest frame, and let the engine handle the crop and checks.",
-      ctaLabel: "Make my newborn's photo",
-      photo: "baby",
-      chips: [
-        { label: "Print size", value: "{size}" },
-        { label: "Background", value: "{background}" },
-        { label: "Under 3", value: "Mouth may be open" },
-      ],
-    },
-    tool: {
-      variant: "minimal",
-      heading: "Upload your newborn's photo",
-      subheading:
-        "Use a soft, front-on photo where the whole face is visible. Take a few frames and pick the one with the clearest face and no hands or objects in view.",
-      ctaLabel: "Make my newborn's photo",
-    },
-    useCase: {
-      variant: "editorial",
-      eyebrow: "Who it is for",
-      heading: "For a newborn's first Australian passport",
-      body:
-        "This is for parents organising a first passport for a new baby. The photo rules are the same as for other child passports, but the practical challenge is different: you need a safe, calm setup and a frame where the face is visible and unobstructed.",
-      documentName: "Australian child passport (newborn)",
-      authority: "Australian Passport Office (DFAT)",
-      authorityUrl: SOURCE.passportPhotos.url,
-      audience: [
-        "Parents applying for a first passport",
-        "Families preparing both a digital upload and a print",
-        "Anyone who tried a studio photo and wants a simpler option",
-      ],
-      bullets: [
-        {
-          title: "Built around a real face",
-          text: "The engine needs to find a face before it can crop. The clearer and more central the face, the better the chance of a usable result.",
-        },
-        {
-          title: "Digital and print",
-          text: "The result comes with a JPEG and a 4 × 6 sheet with eight copies, so you can choose the format the application asks for.",
-        },
-        {
-          title: "A checked preview",
-          text: "Size, head position, eye line and background status are reported after processing. Expression and print quality remain manual checks.",
-        },
-      ],
-      caveat:
-        "The photo must be less than six months old and no other person or object can appear in the frame. Do not edit the background or retouch the image. Australian passport prints have their own dye-sublimation and paper requirements, so check how you intend to submit before relying on a home print.",
-    },
-    specsVariant: "strip",
-    howVariant: "cards",
-    how: [
-      {
-        title: "Prepare a safe, plain setup",
-        text: "Use a plain white or light grey backdrop and soft, even light. Have a helper nearby and keep anything that could obscure the face out of the frame.",
-      },
-      {
-        title: "Shoot from face level",
-        text: "Take a few frames from directly in front of your baby, with the face straight to the camera and enough space above the head.",
-      },
-      {
-        title: "Upload the clearest frame",
-        text: "Choose a photo with eyes open and a visible face. Review the preview and let the engine crop it.",
-      },
-    ],
-    trust: {
-      variant: "statement",
-      eyebrow: "The newborn-photo assurance",
-      heading: "Careful by default",
-      guaranteeTitle: "Reprocess if our side breaks",
-      guaranteeText:
-        "If the result file is malformed or the download fails, we will reprocess it free. If the engine cannot find a face, try a clearer frame first.",
-      privacyText:
-        "Nothing is uploaded until you choose a photo. We do not store a photo library, and we do not use images of children for anything other than the processing request you initiate.",
-      acceptanceText:
-        "Acceptance is decided by the Australian Passport Office. Its photo guidelines cover expression, image quality, editing and print method, and those are not fully represented by the processing metrics shown here.",
-    },
-    faqVariant: "accordion",
-    faqs: [
-      {
-        question: "Can my newborn keep their mouth open in the photo?",
-        answer:
-          "For children under three, the Passport Office accepts a photo where the mouth is open. The face still needs to be clear, straight to the camera and unobstructed, with no other person or object in the frame.",
-      },
-      {
-        question: "Do my newborn's eyes need to be open?",
-        answer:
-          "The official photo guidance asks for eyes open and clearly visible. Take several frames and choose one where both eyes are open and not shadowed by hair or hands.",
-      },
-      {
-        question: "Can someone support my baby for the photo?",
-        answer:
-          "Another person cannot be visible in the photo, and hands or arms should be out of frame. If your baby needs support, check the Passport Office's current infant photo guidance for a setup that works.",
-      },
-      {
-        question: "Can I use a photo from the birth suite?",
-        answer:
-          "Only if it meets every requirement: clear, unedited, well lit, against a plain light background, with no medical equipment, people or objects in the frame. A purpose-taken photo is usually easier to pass than a candid one.",
-      },
-    ],
-    unique: {
-      kind: "family",
-      eyebrow: "Newborn, practically",
-      heading: "What is different about a newborn photo",
-      intro:
-        "You do not need a professional studio. You do need a plain background, soft light, a face that is easy to detect, and the patience to take a few frames and choose the best one.",
-      items: [
-        {
-          title: "Keep it safe and supervised",
-          text: "Another adult should be nearby the whole time. Do not balance your baby on an unsafe surface or leave them unattended for a photo.",
-          meta: "Safety",
-          tone: "warning",
-        },
-        {
-          title: "Use a smooth, light backdrop",
-          text: "A white or light grey sheet or wall is ideal. Remove patterned blankets and anything that adds texture behind the head.",
-          meta: "Background",
-          tone: "good",
-        },
-        {
-          title: "Take the camera above the face",
-          text: "Hold the camera at your baby's face level or slightly above, straight on. Avoid a steep angle that distorts the face or hides the chin.",
-          meta: "Angle",
-          tone: "good",
-        },
-        {
-          title: "Choose the frame with no hands",
-          text: "A helper's fingers holding the head or a hand in the corner will make a frame unusable. Take enough photos to pick one that is clean at the edges.",
-          meta: "Edges",
-          tone: "warning",
-        },
-      ],
-      aside: {
-        title: "The six-month rule",
-        text: "Passport photos must be less than six months old. For a newborn, that is plenty of time, but do not use a photo that was taken before a major change in appearance unless it still looks like your child today.",
-        bullets: [
-          "Photo must be recent",
-          "No background editing or retouching",
-          "Check print quality if you are submitting paper photos",
-        ],
-      },
-    },
-    final: {
-      variant: "compact",
-      eyebrow: "First passport",
-      heading: "Make your newborn's passport photo",
-      body: "Upload the frame with the clearest face and download the prepared result.",
-      ctaLabel: "Make my newborn's photo",
-    },
-    related: [
-      "baby-passport-photo-australia",
-      "child-passport-photo-australia",
-      "australian-passport-photo",
-      "australian-passport-photo-checker",
-      "passport-photo-from-phone-australia",
-    ],
-    sources: [SOURCE.passportPhotos, SOURCE.passportGuidelines],
-    evidence: [
-      { query: "newborn passport photo australia", impressions: 18, position: 18.8 },
-      { query: "australian passport newborn photo", impressions: 5, position: 2.0 },
-      { query: "newborn australian passport", impressions: 2, position: 11.0 },
-      { query: "newborn passport photo", impressions: 5, position: 19.8 },
     ],
   },
   {
@@ -525,10 +344,7 @@ export const familyPages: LandingPage[] = [
     },
     related: [
       "baby-passport-photo-australia",
-      "newborn-passport-photo-australia",
-      "australian-passport-photo",
       "australian-passport-photo-checker",
-      "passport-photo-from-phone-australia",
     ],
     sources: [SOURCE.passportPhotos, SOURCE.passportGuidelines],
     evidence: [

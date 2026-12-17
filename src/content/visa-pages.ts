@@ -175,7 +175,6 @@ export const visaPages: LandingPage[] = [
       "australia-visa-482-photo",
       "australia-189-visa-photo",
       "australian-citizenship-photo",
-      "australian-passport-photo",
     ],
     sources: [SOURCE.visaListing, SOURCE.facialImage, SOURCE.homeAffairsAttach],
     evidence: [
@@ -1059,7 +1058,6 @@ export const visaPages: LandingPage[] = [
       "australia-189-visa-photo",
       "immicard-photo",
       "australia-visa-photo",
-      "australian-passport-photo",
       "australian-passport-photo-checker",
     ],
     sources: [
