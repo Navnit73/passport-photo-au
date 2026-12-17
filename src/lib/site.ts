@@ -8,7 +8,7 @@
 const normalizeUrl = (value: string) => value.replace(/\/+$/, "");
 
 export const siteUrl = normalizeUrl(
-  process.env.NEXT_PUBLIC_SITE_URL || "https://passport-photo.au",
+  process.env.NEXT_PUBLIC_SITE_URL || "https://ausipix.com",
 );
 
 export const site = {

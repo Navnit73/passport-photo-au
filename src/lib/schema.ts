@@ -23,7 +23,7 @@ export function organizationSchema() {
     url: siteUrl,
     logo: {
       "@type": "ImageObject",
-      url: `${siteUrl}/logo.svg`,
+      url: `${siteUrl}/logo.png`,
     },
     description: site.description,
     areaServed: {

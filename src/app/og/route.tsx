@@ -103,7 +103,7 @@ export function GET(request: Request) {
                 fontWeight: 600,
               }}
             >
-              passport-photo.au
+              ausipix.com
             </span>
           </div>
         </div>

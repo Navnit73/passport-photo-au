@@ -65,12 +65,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-[#0B1D3A] text-[#F8F7F3]">
       <div className="shell flex h-16 items-center justify-between gap-4">
-        <div className="sm:hidden">
-          <BrandMark compact />
-        </div>
-        <div className="hidden sm:block">
-          <BrandMark />
-        </div>
+        <BrandMark />
 
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
           {navGroups.map((group) => (

@@ -750,7 +750,7 @@ function MinimalHero({ page, spec }: HeroProps) {
 
 function FrameHero({ page, spec }: HeroProps) {
   const hero = page.hero;
-  const path = `passport-photo.au/${page.slug}`;
+  const path = `ausipix.com/${page.slug}`;
   return (
     <section aria-labelledby="page-title" className="relative overflow-hidden">
       <div className="shell relative py-12 sm:py-16 lg:py-20">
@@ -838,7 +838,7 @@ function PhoneHero({ page, spec }: HeroProps) {
                 <span>5G</span>
               </div>
               <div className="mx-4 mt-3 flex items-center justify-between rounded-full bg-white/75 px-3 py-1.5 text-[11px] font-bold text-[var(--muted)]">
-                <span>passport-photo.au</span>
+                <span>ausipix.com</span>
                 <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent)]" aria-hidden="true" />
               </div>
               <div className="relative mx-3 mt-3 aspect-[4/5] overflow-hidden rounded-2xl border border-[var(--line)]">
