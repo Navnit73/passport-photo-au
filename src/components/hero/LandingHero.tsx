@@ -175,12 +175,7 @@ function SplitHero({ page, spec }: HeroProps) {
                 </div>
               </>
             ) : (
-              <div className="absolute right-3 top-3 max-w-[9rem] rounded-xl bg-white p-3 text-[11px] leading-4 text-[var(--ink)]">
-                <ScanFace className="mb-1 h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
-                <span className="font-bold">Face-based crop</span>
-                <br />
-                The engine measures before export.
-              </div>
+              <div className="hidden"></div>
             )}
           </div>
           {!hasSecond ? (
