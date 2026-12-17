@@ -600,7 +600,7 @@ export const visaPages: LandingPage[] = [
         },
         {
           title: "A print sheet if needed",
-          text: "If a form asks for prints, the 4 × 6 sheet gives four copies. Online applications will usually need the JPEG.",
+          text: "If a form asks for prints, the 4 × 6 sheet gives eight copies. Online applications will usually need the JPEG.",
         },
       ],
       caveat:

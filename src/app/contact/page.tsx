@@ -33,7 +33,7 @@ export default function ContactPage() {
       prose={false}
     >
       <div className="grid gap-3 sm:grid-cols-2">
-        <a href={`mailto:${business.email}`} className="group rounded-2xl bg-[#F8F7F3] p-5 transition-colors">
+        <a href={`mailto:${business.email}`} className="group rounded-2xl bg-[#F5F5F7] p-5 transition-colors">
           <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#EEF2F8] text-[#1A3D8F]">
             <Mail className="h-5 w-5" aria-hidden="true" />
           </span>
@@ -41,7 +41,7 @@ export default function ContactPage() {
           <p className="mt-1 break-all text-base font-semibold text-[#111B2E] group-hover:text-[#1A3D8F]">{business.email}</p>
           <p className="mt-2 text-xs leading-5 text-[#5B6475]">Best for photo issues, corrections and privacy requests.</p>
         </a>
-        <a href={`tel:${tel}`} className="group rounded-2xl bg-[#F8F7F3] p-5 transition-colors">
+        <a href={`tel:${tel}`} className="group rounded-2xl bg-[#F5F5F7] p-5 transition-colors">
           <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#EEF2F8] text-[#1A3D8F]">
             <Phone className="h-5 w-5" aria-hidden="true" />
           </span>
@@ -49,7 +49,7 @@ export default function ContactPage() {
           <p className="mt-1 text-base font-semibold text-[#111B2E] group-hover:text-[#1A3D8F]">{business.phone}</p>
           <p className="mt-2 text-xs leading-5 text-[#5B6475]">During support hours. Email is usually faster for photo-specific issues.</p>
         </a>
-        <div className="rounded-2xl bg-[#F8F7F3] p-5">
+        <div className="rounded-2xl bg-[#F5F5F7] p-5">
           <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#EEF2F8] text-[#1A3D8F]">
             <MapPin className="h-5 w-5" aria-hidden="true" />
           </span>
@@ -57,7 +57,7 @@ export default function ContactPage() {
           <p className="mt-1 text-sm font-semibold leading-6 text-[#111B2E]">{business.address}</p>
           <p className="mt-1 text-xs leading-5 text-[#5B6475]">Postal: {business.postalAddress}</p>
         </div>
-        <div className="rounded-2xl bg-[#F8F7F3] p-5">
+        <div className="rounded-2xl bg-[#F5F5F7] p-5">
           <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#EEF2F8] text-[#1A3D8F]">
             <Clock3 className="h-5 w-5" aria-hidden="true" />
           </span>
@@ -107,7 +107,7 @@ export default function ContactPage() {
             <li>Accessibility problems with this site</li>
           </ul>
         </div>
-        <div className="rounded-2xl bg-[#F8F7F3] p-4">
+        <div className="rounded-2xl bg-[#F5F5F7] p-4">
           <p className="flex items-center gap-2 text-xs font-semibold text-[#111B2E]">
             <ShieldAlert className="h-4 w-4 text-[#8A4418]" aria-hidden="true" />
             What we cannot do

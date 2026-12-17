@@ -62,7 +62,7 @@ function FeatureItem({ item, compact = false }: { item: UniqueItem; compact?: bo
     return (
       <Link
         href={item.href}
-        className="group block rounded-2xl bg-white/75 p-5 transition-[border-color,transform,background-color] hover:bg-white"
+        className="group block rounded-2xl bg-[var(--paper)] p-5 transition-[border-color,transform,background-color] hover:bg-[#EBEBEF]"
       >
         {inner}
       </Link>
@@ -70,7 +70,7 @@ function FeatureItem({ item, compact = false }: { item: UniqueItem; compact?: bo
   }
 
   return (
-    <div className={`rounded-2xl bg-white/75 ${compact ? "p-4" : "p-5"}`}>
+    <div className={`rounded-2xl bg-[var(--paper)] ${compact ? "p-4" : "p-5"}`}>
       {inner}
     </div>
   );
@@ -115,21 +115,21 @@ function Visual({
           <span>4 × 6 in</span>
           <span>300 DPI</span>
         </div>
-        <div className="grid grid-cols-2 gap-2">
-          {[0, 1, 2, 3].map((i) => (
-            <div key={i} className="relative aspect-[35/45] overflow-hidden bg-[#E9ECEF]">
+        <div className="grid grid-cols-4 border-l border-t border-dashed border-[#A3ABBD]">
+          {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
+            <div key={i} className="relative aspect-[35/45] overflow-hidden border-b border-r border-dashed border-[#A3ABBD] bg-[#E9ECEF]">
               <Image
                 src={photo.src}
                 alt={`Demo print-sheet copy ${i + 1}`}
                 fill
-                sizes="(max-width: 768px) 40vw, 220px"
+                sizes="(max-width: 768px) 20vw, 110px"
                 className="object-cover"
               />
             </div>
           ))}
         </div>
         <p className="mt-3 text-center text-[11px] leading-4 text-[var(--muted)]">
-          Four copies · cut marks on the real sheet
+          Eight copies · cut lines on the real sheet
         </p>
       </div>
     );
@@ -142,7 +142,7 @@ function Visual({
       ? `${spec.digital_requirements.required_resolution_px.width} × ${spec.digital_requirements.required_resolution_px.height}`
       : "413 × 531";
     return (
-      <div className="rounded-[1.5rem] bg-white/80 p-5">
+      <div className="rounded-[1.5rem] bg-[var(--paper)] p-5">
         <div className="flex items-stretch gap-3">
           <div className="flex w-8 flex-col items-center justify-between py-2 text-[11px] font-semibold text-[var(--accent)]">
             <span>{height} mm</span>
@@ -180,7 +180,7 @@ function Visual({
 
   if (kind === "background") {
     return (
-      <div className="rounded-[1.5rem] bg-white/80 p-5">
+      <div className="rounded-[1.5rem] bg-[var(--paper)] p-5">
         <p className="text-[11px] font-semibold text-[var(--muted)]">
           The background rule, visually
         </p>
@@ -282,7 +282,7 @@ export function UniqueSection({
           {heading}
           <div className="mt-8 grid gap-3 md:grid-cols-2 xl:grid-cols-4">
             {data.items.map((item, index) => (
-              <div key={item.title} className="rounded-[1.35rem] bg-white/75 p-5">
+              <div key={item.title} className="rounded-[1.35rem] bg-[var(--paper)] p-5">
                 <span className="text-xs font-semibold text-[var(--accent)]">
                   {String(index + 1).padStart(2, "0")}
                 </span>

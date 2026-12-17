@@ -49,7 +49,7 @@ const homeFaqs: FaqItem[] = [
   {
     question: "Can I print the photo at home?",
     answer:
-      "The result includes a 4 × 6 sheet with four copies. That is useful for forms that accept an ordinary photo print. Australian passport printed photos must use dye-sublimation on heavy glossy paper, so use a professional printer for those.",
+      "The result includes a 4 × 6 sheet with as many copies as fit: eight for a 35 × 45 mm photo, two for a US 2 × 2 in photo. That is useful for forms that accept an ordinary photo print. Australian passport printed photos must use dye-sublimation on heavy glossy paper, so use a professional printer for those.",
   },
 ];
 
@@ -119,21 +119,9 @@ const stateLinks = [
   { href: "/nt-driver-licence-photo", label: "NT" },
 ];
 
-/** Gold crop marks: the same corner brackets as the logo, framing the example result. */
-function CropMarks() {
-  return (
-    <span aria-hidden="true" className="pointer-events-none absolute -inset-2">
-      <span className="absolute left-0 top-0 h-4 w-4 border-l-2 border-t-2 border-[#C9961F]" />
-      <span className="absolute right-0 top-0 h-4 w-4 border-r-2 border-t-2 border-[#C9961F]" />
-      <span className="absolute bottom-0 left-0 h-4 w-4 border-b-2 border-l-2 border-[#C9961F]" />
-      <span className="absolute bottom-0 right-0 h-4 w-4 border-b-2 border-r-2 border-[#C9961F]" />
-    </span>
-  );
-}
-
 function HomeHero({ spec, countries }: { spec: AuPhotoSpec | null; countries: CountryOption[] }) {
   return (
-    <section className="bg-[var(--paper)] text-[var(--ink)]">
+    <section className="bg-white text-[var(--ink)]">
       <div className="shell grid gap-8 pb-10 pt-8 sm:pb-16 sm:pt-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:items-center lg:gap-16 lg:py-20 xl:grid-cols-[minmax(0,1fr)_minmax(0,32rem)]">
         <div>
           <p className="flex items-center gap-2 text-sm text-[var(--muted)]">
@@ -149,29 +137,26 @@ function HomeHero({ spec, countries }: { spec: AuPhotoSpec | null; countries: Co
             under a minute.
           </p>
 
-          <figure className="mt-10 hidden items-end gap-6 sm:flex">
-            <div className="relative h-36 w-36 shrink-0 overflow-hidden rounded-xl">
+          <figure className="mt-10 hidden flex-wrap items-center gap-6 sm:flex">
+            <div className="relative h-[9.9rem] w-[9.9rem] shrink-0 overflow-hidden rounded-xl">
               <Image
                 src={sampleBefore.src}
                 alt={sampleBefore.alt}
                 fill
-                sizes="144px"
+                sizes="158px"
                 className="object-cover"
               />
             </div>
-            <ArrowRight className="mb-16 h-5 w-5 shrink-0 text-[var(--muted)]" aria-hidden="true" />
-            <div className="relative shrink-0">
-              <div className="relative h-[10.4rem] w-[8.1rem] overflow-hidden rounded-md bg-[#EEF2F8] ring-1 ring-[var(--line)]">
-                <Image
-                  src={sampleAfter.src}
-                  alt={sampleAfter.alt}
-                  fill
-                  priority
-                  sizes="130px"
-                  className="object-cover"
-                />
-              </div>
-              <CropMarks />
+            <ArrowRight className="h-5 w-5 shrink-0 text-[var(--muted)]" aria-hidden="true" />
+            <div className="relative h-[17.6rem] w-[17.6rem] shrink-0">
+              <Image
+                src={sampleAfter.src}
+                alt={sampleAfter.alt}
+                fill
+                priority
+                sizes="282px"
+                className="object-contain mix-blend-multiply"
+              />
             </div>
             <figcaption className="mb-1 min-w-0 text-sm leading-6 text-[var(--muted)]">
               <span className="block font-medium text-[var(--ink)]">Example result</span>
@@ -242,7 +227,7 @@ export function HomePage({ spec, countries }: { spec: AuPhotoSpec | null; countr
               <li key={title}>
                 <Link
                   href={href}
-                  className="group flex h-full gap-4 rounded-2xl bg-white p-5 transition-colors"
+                  className="group flex h-full gap-4 rounded-2xl bg-[var(--paper)] p-5 transition-colors"
                 >
                   <Icon className="mt-0.5 h-5 w-5 shrink-0 text-[var(--muted)] transition-colors group-hover:text-[var(--accent)]" aria-hidden="true" />
                   <span className="min-w-0 flex-1">

@@ -233,7 +233,7 @@ export default async function FaqHubPage() {
           <a
             key={group.id}
             href={`#${group.id}`}
-            className="rounded-full border border-[#111B2E]/10 bg-[#F8F7F3] px-3.5 py-2 text-xs font-bold text-[#111B2E] transition-colors hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
+            className="rounded-full border border-[#111B2E]/10 bg-[#F5F5F7] px-3.5 py-2 text-xs font-bold text-[#111B2E] transition-colors hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
           >
             {group.label}
           </a>
@@ -252,7 +252,7 @@ export default async function FaqHubPage() {
                 <p className="mt-2 max-w-2xl text-sm leading-6 text-[#5B6475]">{group.intro}</p>
               </div>
             </div>
-            <div className="mt-4 divide-y divide-[#111B2E]/10 rounded-2xl bg-[#F8F7F3] px-4 sm:px-5">
+            <div className="mt-4 divide-y divide-[#111B2E]/10 rounded-2xl bg-[#F5F5F7] px-4 sm:px-5">
               {group.faqs.map((faq) => (
                 <details key={faq.question} className="faq-item">
                   <summary className="faq-summary">

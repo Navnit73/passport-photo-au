@@ -50,7 +50,7 @@ export default function AboutPage() {
     >
       <div className="grid gap-3 sm:grid-cols-3">
         {principles.map(({ Icon, title, copy }) => (
-          <div key={title} className="rounded-2xl bg-[#F8F7F3] p-4">
+          <div key={title} className="rounded-2xl bg-[#F5F5F7] p-4">
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#1A3D8F]">
               <Icon className="h-4 w-4" aria-hidden="true" />
             </span>
@@ -111,7 +111,7 @@ export default function AboutPage() {
         </p>
       </div>
 
-      <div className="mt-6 grid gap-3 rounded-2xl bg-[#F8F7F3] p-4 sm:grid-cols-2">
+      <div className="mt-6 grid gap-3 rounded-2xl bg-[#F5F5F7] p-4 sm:grid-cols-2">
         <div>
           <p className="text-[11px] font-semibold text-[#5B6475]">Legal entity</p>
           <p className="mt-1 text-sm font-bold text-[#111B2E]">{business.legalEntity}</p>

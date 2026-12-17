@@ -9,7 +9,7 @@ function Perks() {
     <ul className="space-y-2.5 text-sm leading-6">
       {[
         "Digital JPEG at the live AU size",
-        "4 × 6 print sheet with four copies",
+        "4 × 6 print sheet with eight copies",
         "No account, no watermark",
         "Engine checks shown before download",
       ].map((item) => (

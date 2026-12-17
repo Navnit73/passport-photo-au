@@ -28,7 +28,7 @@ export function SpecSection({
                 print size, pixels, DPI, background, head height, eye line, format and file
                 limits. If the API value changes, this section changes with it.
               </p>
-              <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white/70 px-3 py-1.5 text-xs font-semibold text-[var(--muted)]">
+              <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--paper)] px-3 py-1.5 text-xs font-semibold text-[var(--muted)]">
                 <ScanFace className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
                 Used automatically for your upload
               </div>
@@ -49,7 +49,7 @@ export function SpecSection({
                   the upload and download.
                 </p>
               </div>
-              <span className="w-fit rounded-full border border-[var(--line)] bg-white/70 px-3 py-1.5 text-xs font-semibold text-[var(--muted)]">
+              <span className="w-fit rounded-full border border-[var(--line)] bg-[var(--paper)] px-3 py-1.5 text-xs font-semibold text-[var(--muted)]">
                 Source: Countries API
               </span>
             </div>

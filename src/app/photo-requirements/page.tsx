@@ -97,7 +97,7 @@ export default async function PhotoRequirementsPage() {
           tool can output and check. Reading them side by side is the honest way to decide
           whether the file is right for your application.
         </p>
-        <div className="mt-5 overflow-x-auto rounded-2xl bg-[#F8F7F3]">
+        <div className="mt-5 overflow-x-auto rounded-2xl bg-[#F5F5F7]">
           <table className="w-full min-w-[46rem] border-collapse text-left text-sm">
             <thead className="bg-[#F7F3E9] text-[11px] text-[#5B6475]">
               <tr>
@@ -130,7 +130,7 @@ export default async function PhotoRequirementsPage() {
               <tr className="border-t border-[#111B2E]/10">
                 <td className="px-4 py-3 font-bold text-[#111B2E]">Print method</td>
                 <td className="px-4 py-3">Dye-sublimation on heavy glossy paper, minimum 200 gsm. Inkjet prints are not accepted.</td>
-                <td className="px-4 py-3">A 4 × 6 in sheet with four copies at 300 DPI. The file is useful, but a home inkjet print is not a passport print.</td>
+                <td className="px-4 py-3">A 4 × 6 in sheet with eight copies at 300 DPI. The file is useful, but a home inkjet print is not a passport print.</td>
               </tr>
               <tr className="border-t border-[#111B2E]/10">
                 <td className="px-4 py-3 font-bold text-[#111B2E]">Recency</td>
@@ -197,13 +197,13 @@ export default async function PhotoRequirementsPage() {
         </div>
       </section>
 
-      <section className="mt-10 rounded-[1.5rem] bg-[#F8F7F3] p-5 sm:p-6" aria-labelledby="guarantee-heading">
+      <section className="mt-10 rounded-[1.5rem] bg-[#F5F5F7] p-5 sm:p-6" aria-labelledby="guarantee-heading">
         <p className="eyebrow">Compliance guarantee</p>
         <h2 id="guarantee-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
           The guarantee we can make — and the one we cannot
         </h2>
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+          <div className="rounded-2xl bg-[#F5F5F7] p-4">
             <p className="flex items-center gap-2 text-sm font-semibold text-[#1A3D8F]">
               <ShieldCheck className="h-4 w-4" aria-hidden="true" />
               We will fix technical faults
@@ -232,7 +232,7 @@ export default async function PhotoRequirementsPage() {
           Visa, citizenship, licence and card photos are not all the same
         </h2>
         <div className="mt-5 grid gap-3 md:grid-cols-2">
-          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+          <div className="rounded-2xl bg-[#F5F5F7] p-4">
             <p className="flex items-center gap-2 text-sm font-semibold text-[#111B2E]">
               <Ruler className="h-4 w-4 text-[#1A3D8F]" aria-hidden="true" />
               Citizenship photos
@@ -243,7 +243,7 @@ export default async function PhotoRequirementsPage() {
               smaller file. Check the current requirement before using it.
             </p>
           </div>
-          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+          <div className="rounded-2xl bg-[#F5F5F7] p-4">
             <p className="flex items-center gap-2 text-sm font-semibold text-[#111B2E]">
               <Printer className="h-4 w-4 text-[#1A3D8F]" aria-hidden="true" />
               Licence and card photos
@@ -254,7 +254,7 @@ export default async function PhotoRequirementsPage() {
               renewal usually reuses the photo already on file.
             </p>
           </div>
-          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+          <div className="rounded-2xl bg-[#F5F5F7] p-4">
             <p className="text-sm font-semibold text-[#111B2E]">Visa applications</p>
             <p className="mt-2 text-xs leading-6 text-[#5B6475]">
               A facial image generally needs to be recent, full-face, colour and on a plain
@@ -262,7 +262,7 @@ export default async function PhotoRequirementsPage() {
               document checklist for your subclass.
             </p>
           </div>
-          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+          <div className="rounded-2xl bg-[#F5F5F7] p-4">
             <p className="text-sm font-semibold text-[#111B2E]">Privacy and photo retention</p>
             <p className="mt-2 text-xs leading-6 text-[#5B6475]">
               We do not have a database of uploads. The processing provider hosts the original

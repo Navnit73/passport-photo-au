@@ -39,7 +39,7 @@ export function RelatedTools({ page }: { page: LandingPage }) {
             <Link
               key={item.slug}
               href={`/${item.slug}`}
-              className="group flex flex-col rounded-[1.35rem] bg-white/70 p-5 transition-[transform,border-color,background-color] hover:bg-white"
+              className="group flex flex-col rounded-[1.35rem] bg-[var(--paper)] p-5 transition-[transform,border-color,background-color] hover:bg-[#EBEBEF]"
             >
               <div className="flex items-start justify-between gap-3">
                 <span className="text-[11px] font-semibold text-[var(--accent)]">

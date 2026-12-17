@@ -16,7 +16,7 @@ function AudienceList({ items, tone = "light" }: { items: string[]; tone?: "ligh
           key={item}
           className={
             tone === "card"
-              ? "rounded-2xl bg-white/80 p-4 text-sm font-semibold leading-6 text-[var(--ink)]"
+              ? "rounded-2xl bg-[var(--paper)] p-4 text-sm font-semibold leading-6 text-[var(--ink)]"
               : "flex items-start gap-2.5 text-sm leading-6 text-[var(--ink)]"
           }
         >
@@ -32,7 +32,7 @@ function AudienceList({ items, tone = "light" }: { items: string[]; tone?: "ligh
 
 function DocumentPanel({ data }: { data: UseCaseData }) {
   return (
-    <div className="rounded-[1.5rem] bg-white/85 p-5">
+    <div className="rounded-[1.5rem] bg-[var(--paper)] p-5">
       <div className="flex items-center gap-2 text-[11px] font-semibold text-[var(--accent)]">
         <FileText className="h-4 w-4" aria-hidden="true" />
         The exact document
@@ -76,7 +76,7 @@ function BulletCards({ data }: { data: UseCaseData }) {
   return (
     <div className="grid gap-3 md:grid-cols-3">
       {data.bullets.map((bullet) => (
-        <div key={bullet.title} className="rounded-2xl bg-white/70 p-4">
+        <div key={bullet.title} className="rounded-2xl bg-[var(--paper)] p-4">
           <h3 className="text-sm font-semibold text-[var(--ink)]">{bullet.title}</h3>
           <p className="mt-2 text-xs leading-5 text-[var(--muted)]">{bullet.text}</p>
         </div>

@@ -47,7 +47,7 @@ const steps = [
   {
     Icon: Download,
     title: "You review and download",
-    copy: "We show the measured checks and both formats: a 413 × 531 px JPEG and a 4 × 6 print sheet with four copies. You decide whether to use the result.",
+    copy: "We show the measured checks and both formats: a 413 × 531 px JPEG and a 4 × 6 print sheet with eight copies. You decide whether to use the result.",
   },
 ];
 
@@ -64,7 +64,7 @@ export default async function HowItWorksPage() {
     >
       <div className="grid gap-3 sm:grid-cols-2">
         {steps.map(({ Icon, title, copy }, index) => (
-          <div key={title} className="rounded-2xl bg-[#F8F7F3] p-5">
+          <div key={title} className="rounded-2xl bg-[#F5F5F7] p-5">
             <div className="flex items-center justify-between">
               <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#1A3D8F]">
                 <Icon className="h-5 w-5" aria-hidden="true" />
@@ -127,7 +127,7 @@ export default async function HowItWorksPage() {
             "Print quality, paper weight or dye-sublimation",
             "The full document checklist for a visa or licence",
           ].map((item) => (
-            <div key={item} className="rounded-2xl bg-[#F8F7F3] px-4 py-3 text-xs leading-5 text-[#5B6475]">
+            <div key={item} className="rounded-2xl bg-[#F5F5F7] px-4 py-3 text-xs leading-5 text-[#5B6475]">
               {item}
             </div>
           ))}

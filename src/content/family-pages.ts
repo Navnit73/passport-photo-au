@@ -234,7 +234,7 @@ export const familyPages: LandingPage[] = [
         },
         {
           title: "Digital and print",
-          text: "The result comes with a JPEG and a 4 × 6 sheet with four copies, so you can choose the format the application asks for.",
+          text: "The result comes with a JPEG and a 4 × 6 sheet with eight copies, so you can choose the format the application asks for.",
         },
         {
           title: "A checked preview",

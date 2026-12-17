@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import sharp from "sharp";
 
+import { layoutSheet, sizeLabel, SHEET_DPI } from "@/lib/print-sheet";
 import { fetchResultImage, ResultFileError } from "@/lib/result-files";
 
 type CompositeInput = Parameters<ReturnType<typeof sharp>["composite"]>[0];
@@ -8,16 +9,13 @@ type CompositeInput = Parameters<ReturnType<typeof sharp>["composite"]>[0];
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const SHEET_WIDTH = 1200; // 4 inches at 300 DPI
-const SHEET_HEIGHT = 1800; // 6 inches at 300 DPI
-
 function numberParam(value: string | null, fallback: number, min: number, max: number) {
   const parsed = Number(value);
   if (!Number.isFinite(parsed)) return fallback;
   return Math.max(min, Math.min(max, Math.round(parsed)));
 }
 
-/** Compose a 4x6 inch, 300 DPI print sheet with as many copies (up to four) as fit. */
+/** Compose a 4x6 inch, 300 DPI print sheet with as many copies as fit, and cut lines on every photo edge. */
 export async function GET(request: Request) {
   const params = new URL(request.url).searchParams;
   const width = numberParam(params.get("w"), 413, 200, 1100);
@@ -31,51 +29,13 @@ export async function GET(request: Request) {
       .jpeg({ quality: 95 })
       .toBuffer();
 
-    const gap = 42;
-    const edge = 60; // keep cut marks and the footer text clear of the paper edge
-    const columns = 2 * width + gap <= SHEET_WIDTH - 2 * edge ? 2 : 1;
-    const rows = 2 * height + gap <= SHEET_HEIGHT - 2 * edge - 80 ? 2 : 1;
-    const marginX = Math.round(
-      (SHEET_WIDTH - columns * width - (columns - 1) * gap) / 2,
-    );
-    const marginY = Math.round(
-      (SHEET_HEIGHT - rows * height - (rows - 1) * gap) / 2,
-    );
-
-    const composites: CompositeInput = [];
-    for (let row = 0; row < rows; row += 1) {
-      for (let column = 0; column < columns; column += 1) {
-        composites.push({
-          input: photo,
-          left: marginX + column * (width + gap),
-          top: marginY + row * (height + gap),
-        });
-      }
-    }
-
-    const marks = [];
-    for (let row = 0; row < rows; row += 1) {
-      for (let column = 0; column < columns; column += 1) {
-        const x = marginX + column * (width + gap);
-        const y = marginY + row * (height + gap);
-        const mark = 16;
-        const offset = 8;
-        marks.push(
-          `<path d="M${x - offset - mark} ${y - offset}H${x - offset}M${x - offset} ${y - offset - mark}V${y - offset}" />`,
-          `<path d="M${x + width + offset} ${y - offset - mark}V${y - offset}H${x + width + offset + mark}" />`,
-          `<path d="M${x - offset - mark} ${y + height + offset}H${x - offset}M${x - offset} ${y + height + offset}V${y + height + offset + mark}" />`,
-          `<path d="M${x + width + offset} ${y + height + offset + mark}V${y + height + offset}H${x + width + offset + mark}" />`,
-        );
-      }
-    }
+    const layout = layoutSheet(width, height);
+    const composites: CompositeInput = layout.slots.map((slot) => ({ input: photo, ...slot }));
 
     const overlay = Buffer.from(
-      `<svg width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" xmlns="http://www.w3.org/2000/svg">
-        <g fill="none" stroke="#1B2333" stroke-opacity="0.45" stroke-width="2">${marks.join("")}</g>
-        <text x="${SHEET_WIDTH / 2}" y="${SHEET_HEIGHT - 66}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1B2333">${
-          `Photo size: ${Math.round((width / 300) * 25.4)} x ${Math.round((height / 300) * 25.4)} mm`
-        }</text>
-        <text x="${SHEET_WIDTH / 2}" y="${SHEET_HEIGHT - 30}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#56645e">Print at 100% on 4 x 6 in paper • 300 DPI • passport-photo.au</text>
+      `<svg width="${layout.width}" height="${layout.height}" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#A3ABBD" stroke-width="2" stroke-dasharray="8 6"><path d="${layout.cuts.join("")}" /></g>
+        <text x="${layout.width / 2}" y="${layout.footerY}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#8A93A6">4 × 6 in (10 × 15 cm) · 300 DPI · ${sizeLabel(width, height)} (${layout.slots.length} ${layout.slots.length === 1 ? "photo" : "photos"}) · Print at 100% scale</text>
       </svg>`,
     );
 
@@ -83,14 +43,14 @@ export async function GET(request: Request) {
 
     const sheet = await sharp({
       create: {
-        width: SHEET_WIDTH,
-        height: SHEET_HEIGHT,
+        width: layout.width,
+        height: layout.height,
         channels: 3,
         background: "#ffffff",
       },
     })
       .composite(composites)
-      .withMetadata({ density: 300 })
+      .withMetadata({ density: SHEET_DPI })
       .jpeg({ quality: 95 })
       .toBuffer();
 

@@ -85,15 +85,15 @@ export const demoPhotos: Record<PhotoKey, DemoPhoto> = {
 };
 
 export const sampleBefore = {
-  src: "/photos/sample-before.webp",
-  width: 1024,
-  height: 1024,
-  alt: "Original demo portrait before processing",
+  src: "/photos/au-passport-photo-before.webp",
+  width: 1254,
+  height: 1254,
+  alt: "Original demo portrait on a white background before processing",
 } as const;
 
 export const sampleAfter = {
-  src: "/photos/sample-after.webp",
-  width: 413,
-  height: 531,
-  alt: "Processed demo passport photo with a plain light background and 35 by 45 millimetre crop",
+  src: "/photos/au-passport-photo-after.webp",
+  width: 1026,
+  height: 1040,
+  alt: "Processed Australian passport photo cropped to 35 by 45 mm, annotated with a 31.5 to 36 mm head height and 22.5 to 29.2 mm eye line, marked as meeting requirements",
 } as const;

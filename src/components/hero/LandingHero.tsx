@@ -639,13 +639,13 @@ function PrintHero({ page, spec }: HeroProps) {
               <span>4 × 6 in</span>
               <span>300 DPI</span>
             </div>
-            <div className="grid grid-cols-2 gap-2">
-              {[0, 1, 2, 3].map((index) => (
-                <div key={index} className="relative aspect-[35/45] overflow-hidden bg-[var(--soft)]">
+            <div className="grid grid-cols-4 border-l border-t border-dashed border-[#A3ABBD]">
+              {[0, 1, 2, 3, 4, 5, 6, 7].map((index) => (
+                <div key={index} className="relative aspect-[35/45] overflow-hidden border-b border-r border-dashed border-[#A3ABBD] bg-[var(--soft)]">
                   <Photo
                     name={hero.photo}
                     priority={index === 0}
-                    sizes="(max-width: 1024px) 40vw, 210px"
+                    sizes="(max-width: 1024px) 20vw, 100px"
                     alt={`Demo photo repeated in position ${index + 1} on a 4 by 6 print sheet`}
                   />
                   {index === 0 ? <span className="demo-badge bottom-2 left-2 top-auto">Demo</span> : null}
@@ -653,7 +653,7 @@ function PrintHero({ page, spec }: HeroProps) {
               ))}
             </div>
             <p className="mt-3 text-center text-[11px] font-bold text-[var(--muted)]">
-              Four copies · cut marks on the download
+              Eight copies · cut lines on the download
             </p>
           </div>
           <div className="tape absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 text-[11px] font-semibold text-[#3B2A05]">

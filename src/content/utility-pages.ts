@@ -366,9 +366,9 @@ export const utilityPages: LandingPage[] = [
     cluster: "tool",
     primaryKeyword: "passport photo 4x6 template",
     h1: "Passport Photo Print Sheet (4 × 6)",
-    metaTitle: "4x6 Passport Photo Print Sheet Australia | Print Four Copies",
+    metaTitle: "4x6 Passport Photo Print Sheet Australia | Print Eight Copies",
     metaDescription:
-      "Download a 4 × 6 inch sheet with four Australian passport-size photos at 300 DPI. Includes cut marks and a print-quality check for passport applications.",
+      "Download a 4 × 6 inch sheet with eight Australian passport-size photos at 300 DPI. Includes cut lines and a print-quality check for passport applications.",
     ogKicker: "4 × 6 print sheet",
     motif: "diagonal",
     sections: ["specs", "tool", "unique", "useCase", "how", "trust", "faq", "related", "final"],
@@ -377,12 +377,12 @@ export const utilityPages: LandingPage[] = [
       eyebrow: "Print at home, carefully",
       h1: "Passport Photo Print Sheet (4 × 6)",
       subheading:
-        "Get four Australian passport-size copies on one 4 × 6 inch sheet at 300 DPI, with cut marks. Then check the print rule for the document you are lodging.",
+        "Get eight Australian passport-size copies on one 4 × 6 inch sheet at 300 DPI, with cut lines. Then check the print rule for the document you are lodging.",
       ctaLabel: "Make my print sheet",
       photo: "studio",
       chips: [
         { label: "Sheet", value: "4 × 6 in" },
-        { label: "Copies", value: "4" },
+        { label: "Copies", value: "8" },
         { label: "Resolution", value: "300 DPI" },
       ],
     },
@@ -390,7 +390,7 @@ export const utilityPages: LandingPage[] = [
       variant: "print",
       heading: "Make the photo and download the sheet",
       subheading:
-        "Process a portrait first. The result screen includes a 4 × 6 sheet with four copies and cut marks, generated at print resolution.",
+        "Process a portrait first. The result screen includes a 4 × 6 sheet with eight copies and cut lines, generated at print resolution.",
       ctaLabel: "Make my print sheet",
     },
     useCase: {
@@ -409,8 +409,8 @@ export const utilityPages: LandingPage[] = [
       ],
       bullets: [
         {
-          title: "Four copies",
-          text: "One 4 × 6 inch sheet holds four 35 × 45 mm copies with cut marks, so a mistake with the scissors does not ruin the whole sheet.",
+          title: "Eight copies",
+          text: "One 4 × 6 inch sheet holds eight 35 × 45 mm copies with a dashed cut line on every edge, so a mistake with the scissors does not ruin the whole sheet.",
         },
         {
           title: "300 DPI",
@@ -433,7 +433,7 @@ export const utilityPages: LandingPage[] = [
       },
       {
         title: "Download the 4 × 6 sheet",
-        text: "The sheet contains four copies with cut marks. Print at 100% on 4 × 6 photo paper if your form accepts a home print.",
+        text: "The sheet contains eight copies with cut lines. Print at 100% on 4 × 6 photo paper if your form accepts a home print.",
       },
       {
         title: "Cut and check the scale",
@@ -462,7 +462,7 @@ export const utilityPages: LandingPage[] = [
       {
         question: "How many passport photos fit on a 4 × 6 sheet?",
         answer:
-          "This sheet holds four 35 × 45 mm photos. That is a comfortable fit with cut marks; it also means a cutting mistake does not ruin all the copies.",
+          "This sheet holds eight 35 × 45 mm photos, edge to edge with dashed cut lines; a cutting mistake does not ruin all the copies.",
       },
       {
         question: "What paper should I use?",
@@ -480,17 +480,17 @@ export const utilityPages: LandingPage[] = [
       eyebrow: "Inside the sheet",
       heading: "What you get on one 4 × 6 inch page",
       intro:
-        "The sheet is designed to be boring in the best way: four identical photos, four sets of cut marks, a scale reminder and a resolution that matches the spec.",
+        "The sheet is designed to be boring in the best way: eight identical photos, dashed cut lines on every edge, a scale reminder and a resolution that matches the spec.",
       items: [
         {
           title: "Four identical copies",
           text: "Each copy uses the processed JPEG resized to the live print dimensions. The fourth copy is a spare.",
-          meta: "4 copies",
+          meta: "8 copies",
           tone: "good",
         },
         {
-          title: "Cut marks",
-          text: "Corner marks sit outside each photo so you can trim accurately without drawing on the image.",
+          title: "Cut lines",
+          text: "A dashed line runs along every photo edge, so one straight cut separates two copies.",
           meta: "Ready to trim",
           tone: "good",
         },
@@ -795,7 +795,7 @@ export const utilityPages: LandingPage[] = [
       },
       {
         title: "Download the finished layout",
-        text: "Save the JPEG for a form or the 4 × 6 sheet if you need a print layout with four copies.",
+        text: "Save the JPEG for a form or the 4 × 6 sheet if you need a print layout with eight copies.",
       },
     ],
     trust: {

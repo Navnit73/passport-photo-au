@@ -8,7 +8,6 @@ import { legalLinks, trustPageLinks, business, site, siteUrl } from "@/lib/site"
 import { breadcrumbSchema } from "@/lib/schema";
 
 const trustTheme = {
-  "--paper": "#F6F5F1",
   "--ink": "#0F1A2E",
   "--accent": "#1A3D8F",
   "--accent-2": "#F2C14E",
@@ -80,7 +79,7 @@ export function TrustPageShell({
                   className={`flex shrink-0 items-center justify-between gap-2 rounded-full px-3.5 py-2 text-xs font-bold transition-colors lg:rounded-xl lg:px-3 ${
                     active
                       ? "bg-[#0B1D3A] text-[#F6F5F1]"
-                      : "border border-[#111B2E]/10 bg-white/60 text-[#4A5B51] hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
+                      : "border border-[#111B2E]/10 bg-[var(--paper)] text-[#4A5B51] hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
                   }`}
                 >
                   {link.label}
@@ -92,7 +91,7 @@ export function TrustPageShell({
               );
             })}
           </nav>
-          <div className="mt-6 hidden rounded-2xl bg-white/60 p-4 lg:block">
+          <div className="mt-6 hidden rounded-2xl bg-[var(--paper)] p-4 lg:block">
             <p className="text-[11px] font-semibold text-[#5B6475]">
               Need a hand?
             </p>

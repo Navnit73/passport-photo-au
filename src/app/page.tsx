@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
   description:
     "Online passport photo maker for Australia and 60+ countries. Upload a portrait, we crop and check it to the live spec, then download a JPEG or 4 × 6 print sheet.",
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", languages: { "en-AU": "/", "x-default": "/" } },
   openGraph: {
     type: "website",
     locale: "en_AU",

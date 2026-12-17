@@ -26,7 +26,7 @@ export function trustMetadata({
   return {
     title,
     description,
-    alternates: { canonical },
+    alternates: { canonical, languages: { "en-AU": canonical, "x-default": canonical } },
     openGraph: {
       type: "website",
       locale: "en_AU",

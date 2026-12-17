@@ -93,7 +93,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <Link
             href="/#photo-tool"
-            className="hidden items-center gap-2 rounded-full bg-[#F2C14E] px-4 py-2.5 text-xs font-semibold text-[#0B1D3A] transition-transform sm:inline-flex"
+            className="hidden items-center gap-2 rounded-full bg-[#FF9500] hover:bg-[#E68600] px-4 py-2.5 text-xs font-semibold text-[#0B1D3A] transition-transform sm:inline-flex"
           >
             Upload photo
           </Link>

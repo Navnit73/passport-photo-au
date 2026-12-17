@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: { absolute: title },
     description,
     keywords: [page.primaryKeyword, page.h1],
-    alternates: { canonical },
+    alternates: { canonical, languages: { "en-AU": canonical, "x-default": canonical } },
     openGraph: {
       type: "website",
       locale: "en_AU",

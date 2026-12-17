@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Manrope } from "next/font/google";
+import { Manrope } from "next/font/google";
 
 import "./globals.css";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -11,14 +11,6 @@ import { absoluteUrl, site, siteUrl } from "@/lib/site";
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-manrope",
-  display: "swap",
-});
-
-const instrument = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: "normal",
-  variable: "--font-instrument",
   display: "swap",
 });
 
@@ -80,9 +72,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en-AU"
-      className={`${manrope.variable} ${instrument.variable} h-full antialiased`}
+      className={`${manrope.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-[#F6F5F1] text-[#111B2E]">
+      <body className="min-h-full bg-white text-[#111B2E]">
         <a href="#main-content" className="skip-link">
           Skip to content
         </a>
