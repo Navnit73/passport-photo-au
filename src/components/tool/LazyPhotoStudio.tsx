@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import { LoaderCircle } from "lucide-react";
 
-import type { AuPhotoSpec, CountryOption } from "@/lib/photo-types";
+import type { CountryOption } from "@/lib/photo-types";
 import type { ToolVariant } from "@/content/types";
 
 const PhotoProcessor = dynamic(
@@ -26,8 +26,8 @@ function ToolSkeleton({ variant = "card" }: { variant?: ToolVariant }) {
 }
 
 type Props = {
-  spec: AuPhotoSpec | null;
   countries?: CountryOption[];
+  defaultCountry?: string;
   uploaderHeading?: string;
   uploaderSubheading?: string;
   variant?: ToolVariant;

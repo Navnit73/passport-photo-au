@@ -7,6 +7,7 @@ export type Cluster =
   | "licence"
   | "card"
   | "family"
+  | "international"
   | "tool";
 
 export type HeroVariant =
@@ -23,7 +24,8 @@ export type HeroVariant =
   | "minimal"
   | "frame"
   | "phone"
-  | "blueprint";
+  | "blueprint"
+  | "tool";
 
 export type Motif =
   | "grid"
@@ -72,14 +74,6 @@ export type UniqueKind =
   | "workflow"
   | "digital"
   | "formSteps";
-
-export type Palette = {
-  accent: string;
-  accent2: string;
-  ink: string;
-  paper: string;
-  onAccent: string;
-};
 
 export type Chip = { label: string; value: string };
 
@@ -187,7 +181,6 @@ export type LandingPage = {
   metaTitle: string;
   metaDescription: string;
   ogKicker: string;
-  theme: Palette;
   motif: Motif;
   sections: SectionKey[];
   hero: HeroData;
@@ -206,4 +199,6 @@ export type LandingPage = {
   evidence: Evidence[];
   gapNote?: string;
   noindex?: boolean;
+  /** Countries API code the tool and spec start on. Defaults to AU. */
+  countryCode?: string;
 };

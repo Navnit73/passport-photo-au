@@ -11,17 +11,10 @@ export const passportPages: LandingPage[] = [
     metaDescription:
       "Make an Australian passport photo online: upload a portrait, get the right 35 × 45 mm crop, check the background, then download a JPEG or 4 × 6 print sheet.",
     ogKicker: "Australian passport photo",
-    theme: {
-      accent: "#0F5D46",
-      accent2: "#D9F0B0",
-      ink: "#10251E",
-      paper: "#F5F1E6",
-      onAccent: "#FFFFFF",
-    },
     motif: "grid",
     sections: ["tool", "specs", "useCase", "how", "unique", "trust", "faq", "related", "final"],
     hero: {
-      variant: "split",
+      variant: "tool",
       eyebrow: "Australian passport photos",
       h1: "Australian Passport Photo, Made to the Current Spec",
       subheading:
@@ -198,13 +191,6 @@ export const passportPages: LandingPage[] = [
     metaDescription:
       "Check an Australian passport photo against the live AU spec. Upload a portrait to see size, head height, eye line and background results, then fix it.",
     ogKicker: "Passport photo checker",
-    theme: {
-      accent: "#0B3B66",
-      accent2: "#BFE3F2",
-      ink: "#0B1D2A",
-      paper: "#F2F7FA",
-      onAccent: "#FFFFFF",
-    },
     motif: "halftone",
     sections: ["unique", "tool", "specs", "useCase", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -292,7 +278,7 @@ export const passportPages: LandingPage[] = [
       {
         question: "Is the Australian passport photo checker free?",
         answer:
-          "Yes. There is no charge to upload, check and download the processed result during launch. You do not need an account or a card.",
+          "No. The price for your country, in your local currency, is shown on the preview page after your photo is processed. There is no account or subscription.",
       },
       {
         question: "What does the checker measure?",
@@ -362,6 +348,7 @@ export const passportPages: LandingPage[] = [
       "passport-photo-background-remover-australia",
       "australian-passport-photo-maker",
       "australian-passport-photo-online",
+      "passport-photo-checker",
     ],
     sources: [SOURCE.passportPhotos, SOURCE.passportGuidelines],
     evidence: [
@@ -379,13 +366,6 @@ export const passportPages: LandingPage[] = [
     metaDescription:
       "Make an Australian passport photo online in your browser. Upload from your phone or computer, preview the crop, and download a JPEG or 4 × 6 print sheet.",
     ogKicker: "Online passport photo",
-    theme: {
-      accent: "#075A77",
-      accent2: "#BDE9F3",
-      ink: "#0A2430",
-      paper: "#F0FAFC",
-      onAccent: "#FFFFFF",
-    },
     motif: "rings",
     sections: ["specs", "tool", "useCase", "how", "unique", "trust", "faq", "related", "final"],
     hero: {
@@ -563,13 +543,6 @@ export const passportPages: LandingPage[] = [
     metaDescription:
       "Use an app-style passport photo tool for Australia without the download: shoot on your phone, upload, preview and save a correctly sized JPEG or print sheet.",
     ogKicker: "Passport photo app",
-    theme: {
-      accent: "#4B1F4D",
-      accent2: "#E6C0E8",
-      ink: "#200C21",
-      paper: "#FAF3FA",
-      onAccent: "#FFFFFF",
-    },
     motif: "dots",
     sections: ["useCase", "specs", "tool", "unique", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -583,7 +556,7 @@ export const passportPages: LandingPage[] = [
       chips: [
         { label: "On mobile", value: "Camera capture" },
         { label: "HEIC", value: "Converted" },
-        { label: "Price", value: "Free" },
+        { label: "Account", value: "Not needed" },
       ],
     },
     tool: {
@@ -741,19 +714,12 @@ export const passportPages: LandingPage[] = [
   {
     slug: "australian-passport-photo-maker",
     cluster: "passport",
-    primaryKeyword: "australian passport size photo maker free",
+    primaryKeyword: "australian passport photo maker",
     h1: "Australian Passport Photo Maker",
-    metaTitle: "Australian Passport Photo Maker | Free and No Watermark",
+    metaTitle: "Australian Passport Photo Maker | No Watermark, No Studio",
     metaDescription:
       "Make an Australian passport photo in minutes. Upload a portrait, let the AU engine crop and check it, then download a watermark-free JPEG and 4 × 6 sheet.",
     ogKicker: "Passport photo maker",
-    theme: {
-      accent: "#23281F",
-      accent2: "#D7F171",
-      ink: "#12150E",
-      paper: "#F5F5EF",
-      onAccent: "#FFFFFF",
-    },
     motif: "diagonal",
     sections: ["tool", "unique", "useCase", "specs", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -762,10 +728,10 @@ export const passportPages: LandingPage[] = [
       h1: "Australian Passport Photo Maker",
       subheading:
         "Upload a portrait. The engine sets the crop, checks the face and background, and gives you a clean JPEG and print sheet without a watermark.",
-      ctaLabel: "Make my photo free",
+      ctaLabel: "Make my photo",
       photo: "senior",
       chips: [
-        { label: "Cost", value: "Free" },
+        { label: "Account", value: "Not needed" },
         { label: "Watermark", value: "None" },
         { label: "Output", value: "{size} · {pixels}" },
       ],
@@ -775,7 +741,7 @@ export const passportPages: LandingPage[] = [
       heading: "Make your photo in the darkroom",
       subheading:
         "Same live AU spec, same checks. The dark studio layout is just for focus — nothing is uploaded until you choose a photo.",
-      ctaLabel: "Make my photo free",
+      ctaLabel: "Make my photo",
     },
     useCase: {
       variant: "cards",
@@ -793,8 +759,8 @@ export const passportPages: LandingPage[] = [
       ],
       bullets: [
         {
-          title: "Free to use",
-          text: "There is no charge, no trial limit and no watermark to remove after download.",
+          title: "No watermark",
+          text: "There is no watermark to remove after download and no subscription to cancel.",
         },
         {
           title: "Automatic crop",
@@ -827,10 +793,10 @@ export const passportPages: LandingPage[] = [
     trust: {
       variant: "band",
       eyebrow: "The maker promise",
-      heading: "Free does not mean a watermark or a catch",
-      guaranteeTitle: "No watermark, no upsell",
+      heading: "No watermark and no subscription",
+      guaranteeTitle: "Clean files, one price",
       guaranteeText:
-        "The downloaded JPEG and print sheet are clean files. There is no paywall between the check and the download, and no subscription to cancel.",
+        "The downloaded JPEG and print sheet are clean files. You see the price on the preview page before you download, and there is no subscription to cancel.",
       privacyText:
         "No account or gallery. The preview is local, the original is not stored by us, and the provider holds the result only for the download flow.",
       acceptanceText:
@@ -841,7 +807,7 @@ export const passportPages: LandingPage[] = [
       {
         question: "Is this Australian passport photo maker free?",
         answer:
-          "Yes. Upload, process and download are free during launch, and there is no watermark on the JPEG or print sheet.",
+          "No. The price for your country, in your local currency, is shown on the preview page after your photo is processed. There is no account or subscription.",
       },
       {
         question: "Can I make a passport photo for my baby or child?",
@@ -904,9 +870,9 @@ export const passportPages: LandingPage[] = [
     final: {
       variant: "bold",
       eyebrow: "Make the photo",
-      heading: "Use the free Australian passport photo maker",
+      heading: "Use the Australian passport photo maker",
       body: "Upload a clear portrait and get a clean, sized JPEG and print sheet.",
-      ctaLabel: "Make my photo free",
+      ctaLabel: "Make my photo",
     },
     related: [
       "australian-passport-photo",

@@ -11,13 +11,6 @@ export const familyPages: LandingPage[] = [
     metaDescription:
       "Take a baby passport photo at home with less fuss. Upload a clear portrait, let the AU engine crop it to spec, and download a JPEG or 4 × 6 sheet.",
     ogKicker: "Baby passport photo",
-    theme: {
-      accent: "#8B3A28",
-      accent2: "#F7C9AF",
-      ink: "#2D140D",
-      paper: "#FFF5EF",
-      onAccent: "#FFFFFF",
-    },
     motif: "confetti",
     sections: ["tool", "useCase", "unique", "specs", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -197,13 +190,6 @@ export const familyPages: LandingPage[] = [
     metaDescription:
       "Preparing a newborn passport photo? Use a clear, front-facing image on a plain background, let the AU engine crop it, and download the result from home.",
     ogKicker: "Newborn passport photo",
-    theme: {
-      accent: "#1C6A5B",
-      accent2: "#B9E8D9",
-      ink: "#0B251F",
-      paper: "#F1F9F5",
-      onAccent: "#FFFFFF",
-    },
     motif: "arc",
     sections: ["useCase", "tool", "unique", "specs", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -382,13 +368,6 @@ export const familyPages: LandingPage[] = [
     metaDescription:
       "Make a child passport photo for Australia at home. Upload a clear portrait, check the crop and background, and download a digital JPEG or printable sheet.",
     ogKicker: "Child passport photo",
-    theme: {
-      accent: "#73540A",
-      accent2: "#F4DD92",
-      ink: "#261D04",
-      paper: "#FBF7E9",
-      onAccent: "#FFFFFF",
-    },
     motif: "stripes",
     sections: ["useCase", "specs", "tool", "how", "unique", "trust", "faq", "related", "final"],
     hero: {

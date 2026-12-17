@@ -1,5 +1,6 @@
 import { cardPages } from "@/content/card-pages";
 import { familyPages } from "@/content/family-pages";
+import { globalPages } from "@/content/global-pages";
 import { licencePages } from "@/content/licence-pages";
 import { passportPages } from "@/content/passport-pages";
 import { utilityPages } from "@/content/utility-pages";
@@ -13,6 +14,7 @@ export const landingPages: LandingPage[] = [
   ...visaPages,
   ...licencePages,
   ...cardPages,
+  ...globalPages,
 ];
 
 export const landingPageBySlug = new Map(

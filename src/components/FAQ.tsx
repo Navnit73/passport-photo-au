@@ -14,13 +14,13 @@ type Props = {
 
 function FaqList({ faqs, twoColumn = false }: { faqs: FaqItem[]; twoColumn?: boolean }) {
   return (
-    <div className={twoColumn ? "grid gap-3 md:grid-cols-2" : "divide-y divide-[var(--line)] rounded-2xl border border-[var(--line)] bg-white/80 px-5"}>
+    <div className={twoColumn ? "grid gap-3 md:grid-cols-2" : "divide-y divide-[var(--line)] rounded-2xl bg-white/80 px-5"}>
       {faqs.map((faq) => (
         <details
           key={faq.question}
           className={
             twoColumn
-              ? "faq-item rounded-2xl border border-[var(--line)] bg-white/80 px-4"
+              ? "faq-item rounded-2xl bg-white/80 px-4"
               : "faq-item group"
           }
         >

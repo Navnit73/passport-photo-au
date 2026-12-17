@@ -68,10 +68,10 @@ export default function TermsPage() {
 
       <h2>4. Pricing and payment</h2>
       <p>
-        The photo tool is currently free to use during launch. No payment is collected. If we
-        introduce paid features, prices will be shown in Australian dollars (AUD) and
-        applicable GST, and the relevant terms will be presented before purchase. The{" "}
-        <Link href="/refund-policy">refund policy</Link> will apply to any paid feature.
+        The photo service is paid. The price is shown on the preview page after your photo is
+        processed and before you download, in AUD, GBP or USD depending on the country we
+        detect from your connection. The{" "}
+        <Link href="/refund-policy">refund policy</Link> applies to every purchase.
       </p>
 
       <h2>5. Third-party processing</h2>

@@ -27,17 +27,17 @@ export function TrustBadges({
         <li
           key={label}
           className={`inline-flex items-center gap-1.5 text-xs font-semibold ${
-            tone === "dark" ? "text-[#D9E8D2]" : "text-[var(--muted)]"
+            tone === "dark" ? "text-[#D6DEEA]" : "text-[var(--muted)]"
           }`}
         >
           {Icon ? (
             <Icon
-              className={`h-3.5 w-3.5 ${tone === "dark" ? "text-[#D7F171]" : "text-[var(--accent)]"}`}
+              className={`h-3.5 w-3.5 ${tone === "dark" ? "text-[#F2C14E]" : "text-[var(--accent)]"}`}
               aria-hidden="true"
             />
           ) : (
             <ShieldCheck
-              className={`h-3.5 w-3.5 ${tone === "dark" ? "text-[#D7F171]" : "text-[var(--accent)]"}`}
+              className={`h-3.5 w-3.5 ${tone === "dark" ? "text-[#F2C14E]" : "text-[var(--accent)]"}`}
               aria-hidden="true"
             />
           )}

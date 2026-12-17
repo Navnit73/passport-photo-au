@@ -1,24 +1,23 @@
 "use client";
 
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { LoaderCircle } from "lucide-react";
 
-import { DownloadPanel } from "@/components/tool/DownloadPanel";
-import { PhotoPreview } from "@/components/tool/PhotoPreview";
 import { PhotoUploader } from "@/components/tool/PhotoUploader";
 import type { PhotoSelection } from "@/components/tool/types";
-import type { AuPhotoSpec, CountryOption, ProcessResult } from "@/lib/photo-types";
+import type { CountryOption, ProcessResult } from "@/lib/photo-types";
 
-type Phase = "idle" | "processing" | "success";
+type Phase = "idle" | "processing";
 type ToolVariant = "card" | "editorial" | "studio" | "minimal" | "playful" | "print" | "dark";
 
 type Props = {
-  spec: AuPhotoSpec | null;
   countries?: CountryOption[];
   uploaderHeading?: string;
   uploaderSubheading?: string;
   variant?: ToolVariant;
+  defaultCountry?: string;
 };
 
 type ErrorResponse = {
@@ -28,18 +27,18 @@ type ErrorResponse = {
 };
 
 export function PhotoProcessor({
-  spec,
   countries = [{ code: "AU", name: "Australia" }],
   uploaderHeading,
   uploaderSubheading,
   variant = "card",
+  defaultCountry = "AU",
 }: Props) {
+  const router = useRouter();
   const [selection, setSelection] = useState<PhotoSelection | null>(null);
   const [phase, setPhase] = useState<Phase>("idle");
-  const [result, setResult] = useState<ProcessResult | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [elapsed, setElapsed] = useState(0);
-  const [country, setCountry] = useState("AU");
+  const [country, setCountry] = useState(defaultCountry);
   const toolRef = useRef<HTMLDivElement>(null);
   const countryName = countries.find((option) => option.code === country)?.name ?? "Australia";
   const abortRef = useRef<AbortController | null>(null);
@@ -70,11 +69,11 @@ export function PhotoProcessor({
     return () => window.clearInterval(timer);
   }, [phase]);
 
-  // Keep the tool in view as it changes height: the result always opens at its top.
+  // Keep the tool in view as it changes height.
   useEffect(() => {
     if (phase === "idle") return;
     const node = toolRef.current;
-    if (node && (phase === "success" || node.getBoundingClientRect().top < 0)) {
+    if (node && node.getBoundingClientRect().top < 0) {
       node.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }, [phase]);
@@ -86,19 +85,7 @@ export function PhotoProcessor({
   function handleSelect(next: PhotoSelection) {
     revokeSelection(selection);
     setSelection(next);
-    setResult(null);
     void handleSubmit(next);
-  }
-
-  function handleReset() {
-    abortRef.current?.abort();
-    abortRef.current = null;
-    revokeSelection(selection);
-    setSelection(null);
-    setError(null);
-    setResult(null);
-    setElapsed(0);
-    setPhase("idle");
   }
 
   async function handleSubmit(target: PhotoSelection | null = selection) {
@@ -150,8 +137,8 @@ export function PhotoProcessor({
       }
 
       if (!mountedRef.current) return;
-      setResult(data);
-      setPhase("success");
+      // Stay in "processing" until the preview page (which reads the saved record) replaces this one.
+      router.push(`/preview/${encodeURIComponent(data.result_id)}`);
     } catch (requestError) {
       if (!mountedRef.current) return;
       if (controller.signal.aborted) {
@@ -175,8 +162,6 @@ export function PhotoProcessor({
     }
   }
 
-  const activeSpec = result && result.spec !== undefined ? result.spec : spec;
-
   return (
     <div
       ref={toolRef}
@@ -185,13 +170,9 @@ export function PhotoProcessor({
       aria-busy={phase === "processing"}
     >
       <div className={variant === "dark" ? "rounded-2xl bg-white p-4 sm:p-6" : ""}>
-        {phase === "success" && result && selection ? (
-          <PhotoPreview beforeUrl={selection.previewUrl} result={result} spec={activeSpec}>
-            <DownloadPanel result={result} spec={activeSpec} onReset={handleReset} />
-          </PhotoPreview>
-        ) : phase === "processing" && selection ? (
+        {phase === "processing" && selection ? (
           <div aria-live="polite" className="flex flex-col items-center py-8 text-center">
-            <div className="relative h-48 w-36 overflow-hidden rounded-xl border border-[var(--line)] bg-[var(--soft)]">
+            <div className="relative h-48 w-36 overflow-hidden rounded-xl bg-[var(--soft)]">
               <Image
                 src={selection.previewUrl}
                 alt="Your photo being processed"

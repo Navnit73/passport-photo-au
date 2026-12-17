@@ -64,33 +64,33 @@ export default async function HowItWorksPage() {
     >
       <div className="grid gap-3 sm:grid-cols-2">
         {steps.map(({ Icon, title, copy }, index) => (
-          <div key={title} className="rounded-2xl border border-[#14261f]/10 bg-[#F8F5EC] p-5">
+          <div key={title} className="rounded-2xl bg-[#F8F7F3] p-5">
             <div className="flex items-center justify-between">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#0F5D46]">
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#1A3D8F]">
                 <Icon className="h-5 w-5" aria-hidden="true" />
               </span>
-              <span className="font-mono text-[11px] font-bold text-[#5C6B63]">0{index + 1}</span>
+              <span className="font-mono text-[11px] font-bold text-[#5B6475]">0{index + 1}</span>
             </div>
-            <h2 className="mt-4 text-base font-semibold text-[#14261F]">{title}</h2>
-            <p className="mt-2 text-sm leading-6 text-[#5C6B63]">{copy}</p>
+            <h2 className="mt-4 text-base font-semibold text-[#111B2E]">{title}</h2>
+            <p className="mt-2 text-sm leading-6 text-[#5B6475]">{copy}</p>
           </div>
         ))}
       </div>
 
-      <div className="mt-6 rounded-2xl border border-[#14261f]/10 bg-[#0B2E25] p-5 text-[#F4EFE3] sm:p-6">
-        <p className="text-[11px] font-semibold text-[#D7F171]">
+      <div className="mt-6 rounded-2xl bg-[#0B1D3A] p-5 text-[#F6F5F1] sm:p-6">
+        <p className="text-[11px] font-semibold text-[#F2C14E]">
           The security boundary
         </p>
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
           <div className="flex items-start gap-3">
-            <LockKeyhole className="mt-0.5 h-5 w-5 shrink-0 text-[#D7F171]" aria-hidden="true" />
+            <LockKeyhole className="mt-0.5 h-5 w-5 shrink-0 text-[#F2C14E]" aria-hidden="true" />
             <p className="text-sm leading-6 text-white/70">
               The photo API key is never bundled into the browser. The browser talks to our
               route handler; the route handler talks to the photo service.
             </p>
           </div>
           <div className="flex items-start gap-3">
-            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#D7F171]" aria-hidden="true" />
+            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#F2C14E]" aria-hidden="true" />
             <p className="text-sm leading-6 text-white/70">
               We have no account system or upload database. The photo is processed for the
               request you start, then the provider hosts the result for download.
@@ -101,10 +101,10 @@ export default async function HowItWorksPage() {
 
       <div className="mt-8">
         <p className="eyebrow">The live spec</p>
-        <h2 className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#14261F] sm:text-3xl">
+        <h2 className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
           What the engine is checking against
         </h2>
-        <p className="mt-2 max-w-2xl text-sm leading-6 text-[#5C6B63]">
+        <p className="mt-2 max-w-2xl text-sm leading-6 text-[#5B6475]">
           These values are read from the Countries API. The engine uses them for every photo
           processed by the tool.
         </p>
@@ -115,7 +115,7 @@ export default async function HowItWorksPage() {
 
       <div className="mt-8">
         <p className="eyebrow">The honest limits</p>
-        <h2 className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#14261F] sm:text-3xl">
+        <h2 className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
           What the engine cannot see
         </h2>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -127,7 +127,7 @@ export default async function HowItWorksPage() {
             "Print quality, paper weight or dye-sublimation",
             "The full document checklist for a visa or licence",
           ].map((item) => (
-            <div key={item} className="rounded-2xl border border-[#14261f]/10 bg-[#F8F5EC] px-4 py-3 text-xs leading-5 text-[#5C6B63]">
+            <div key={item} className="rounded-2xl bg-[#F8F7F3] px-4 py-3 text-xs leading-5 text-[#5B6475]">
               {item}
             </div>
           ))}

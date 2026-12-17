@@ -11,13 +11,6 @@ export const visaPages: LandingPage[] = [
     metaDescription:
       "Prepare an Australian visa photo for a visa application. Upload a portrait, let the AU engine crop to the live spec, and download the JPEG or print sheet.",
     ogKicker: "Australian visa photo",
-    theme: {
-      accent: "#8A3A1E",
-      accent2: "#F5C08B",
-      ink: "#2A160E",
-      paper: "#FAF3EA",
-      onAccent: "#FFFFFF",
-    },
     motif: "sun",
     sections: ["specs", "useCase", "tool", "unique", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -201,13 +194,6 @@ export const visaPages: LandingPage[] = [
     metaDescription:
       "Prepare a photo for a Subclass 500 student visa application. Upload a portrait, get the AU spec crop and checks, and download a JPEG or print sheet.",
     ogKicker: "Student visa 500",
-    theme: {
-      accent: "#8A5A00",
-      accent2: "#F6D36B",
-      ink: "#2A2008",
-      paper: "#FBF7E8",
-      onAccent: "#FFFFFF",
-    },
     motif: "rings",
     sections: ["unique", "specs", "tool", "useCase", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -387,13 +373,6 @@ export const visaPages: LandingPage[] = [
     metaDescription:
       "Prepare a Subclass 600 visitor visa photo. Upload a portrait, let the AU engine produce the live-spec crop and checks, then download a JPEG or print sheet.",
     ogKicker: "Visitor visa 600",
-    theme: {
-      accent: "#A3322A",
-      accent2: "#F8C3AE",
-      ink: "#2C130F",
-      paper: "#FFF4F0",
-      onAccent: "#FFFFFF",
-    },
     motif: "wave",
     sections: ["useCase", "unique", "specs", "tool", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -573,13 +552,6 @@ export const visaPages: LandingPage[] = [
     metaDescription:
       "Prepare a photo for a Subclass 482 Skills in Demand visa application. Upload a portrait and get the AU-engine crop, checks and downloadable JPEG.",
     ogKicker: "Skills in Demand 482",
-    theme: {
-      accent: "#102D5A",
-      accent2: "#C5D7F4",
-      ink: "#0A1730",
-      paper: "#F3F6FC",
-      onAccent: "#FFFFFF",
-    },
     motif: "grid",
     sections: ["unique", "tool", "useCase", "specs", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -758,13 +730,6 @@ export const visaPages: LandingPage[] = [
     metaDescription:
       "Prepare the photo for a Subclass 189 Skilled Independent visa application. Upload a portrait and get the AU crop and checks before downloading.",
     ogKicker: "Skilled Independent 189",
-    theme: {
-      accent: "#0D5A64",
-      accent2: "#C2EDF1",
-      ink: "#08252A",
-      paper: "#F1FAFB",
-      onAccent: "#FFFFFF",
-    },
     motif: "arc",
     sections: ["tool", "useCase", "unique", "how", "specs", "trust", "faq", "related", "final"],
     hero: {
@@ -942,13 +907,6 @@ export const visaPages: LandingPage[] = [
     metaDescription:
       "Prepare a photo for an Australian citizenship application and Form 1195. Upload a portrait, check the AU spec and file rules, and download the JPEG you need.",
     ogKicker: "Citizenship photo + Form 1195",
-    theme: {
-      accent: "#2F3A4A",
-      accent2: "#CAD7E6",
-      ink: "#101720",
-      paper: "#F4F6F9",
-      onAccent: "#FFFFFF",
-    },
     motif: "grid",
     sections: ["useCase", "unique", "tool", "how", "trust", "specs", "faq", "related", "final"],
     hero: {

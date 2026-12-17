@@ -6,7 +6,6 @@ import { buildComplianceSummary } from "@/lib/compliance";
 import type { AuPhotoSpec, ProcessResult } from "@/lib/photo-types";
 
 type Props = {
-  beforeUrl: string;
   result: ProcessResult;
   spec: AuPhotoSpec | null;
   children?: ReactNode;
@@ -23,7 +22,7 @@ function sizeOf(dimensions: string) {
   return match ? { width: Number(match[1]), height: Number(match[2]) } : { width: 413, height: 531 };
 }
 
-export function PhotoPreview({ beforeUrl, result, spec, children }: Props) {
+export function PhotoPreview({ result, spec, children }: Props) {
   const summary = buildComplianceSummary(spec, result);
   const afterUrl = result.preview_url || result.image_url;
   const dims = result.dimensions.replace("x", " × ");
@@ -31,35 +30,25 @@ export function PhotoPreview({ beforeUrl, result, spec, children }: Props) {
 
   return (
     <div>
-      <h2 className="text-xl font-semibold tracking-tight text-[var(--ink)] sm:text-2xl">
+      <h1 className="text-xl font-semibold tracking-tight text-[var(--ink)] sm:text-2xl">
         Your photo is ready
-      </h2>
+      </h1>
       <p className="mt-1 font-mono text-xs text-[var(--muted)] tabular-nums">
         {spec ? `${spec.country.name} passport · ` : ""}
         {dims} px · {result.format.toUpperCase()} · {result.size_kb} KB
       </p>
 
       <div className="mt-5 grid gap-6 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:items-start">
-        <figure className="relative mx-auto w-full max-w-[15rem] md:max-w-none">
+        <figure className="mx-auto w-full max-w-sm md:max-w-none">
           {/* The preview may be an annotated guide wider than the photo, so keep its natural ratio. */}
           <Image
             src={afterUrl}
             alt="Your processed passport photo, cropped to size with a plain background"
             {...sizeOf(result.dimensions)}
             unoptimized
-            className="h-auto w-full rounded-xl border border-[var(--line)] bg-[var(--soft)]"
+            priority
+            className="h-auto w-full rounded-xl bg-[var(--soft)]"
           />
-          <div className="absolute -bottom-3 -left-3 h-16 w-12 sm:h-20 sm:w-16 overflow-hidden rounded-lg border-2 border-white bg-[var(--soft)] shadow-sm">
-            <Image
-              src={beforeUrl}
-              alt="Your original photo"
-              fill
-              unoptimized
-              sizes="64px"
-              className="object-cover"
-            />
-          </div>
-          <figcaption className="sr-only">Processed photo, with your original shown in the corner</figcaption>
         </figure>
 
         <div className="min-w-0">
@@ -81,7 +70,7 @@ export function PhotoPreview({ beforeUrl, result, spec, children }: Props) {
       </div>
 
       <details
-        className="group mt-8 rounded-xl border border-[var(--line)] bg-white"
+        className="group mt-8 rounded-xl bg-[var(--paper)]"
         open={summary.tone !== "ready"}
       >
         <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm font-medium text-[var(--ink)] [&::-webkit-details-marker]:hidden">

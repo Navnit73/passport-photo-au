@@ -11,13 +11,6 @@ export const utilityPages: LandingPage[] = [
     metaDescription:
       "Turn a phone portrait into an Australian passport photo. Upload from your camera roll, preview the crop, and download a correctly sized JPEG or 4 × 6 sheet.",
     ogKicker: "Passport photo from a phone",
-    theme: {
-      accent: "#0A4D57",
-      accent2: "#A5E3DB",
-      ink: "#0A2326",
-      paper: "#F0F8F6",
-      onAccent: "#FFFFFF",
-    },
     motif: "wave",
     sections: ["useCase", "unique", "tool", "specs", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -197,13 +190,6 @@ export const utilityPages: LandingPage[] = [
     metaDescription:
       "Clean up a portrait for an identity photo, and see when a background change is allowed. Australian passport and visa photos generally must stay unedited.",
     ogKicker: "Background remover + rules",
-    theme: {
-      accent: "#3C4F1C",
-      accent2: "#DDE9A8",
-      ink: "#1B220C",
-      paper: "#F7F7EA",
-      onAccent: "#FFFFFF",
-    },
     motif: "halftone",
     sections: ["tool", "unique", "specs", "useCase", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -384,13 +370,6 @@ export const utilityPages: LandingPage[] = [
     metaDescription:
       "Download a 4 × 6 inch sheet with four Australian passport-size photos at 300 DPI. Includes cut marks and a print-quality check for passport applications.",
     ogKicker: "4 × 6 print sheet",
-    theme: {
-      accent: "#7A3E13",
-      accent2: "#F0C59A",
-      ink: "#2A170A",
-      paper: "#FBF4EB",
-      onAccent: "#FFFFFF",
-    },
     motif: "diagonal",
     sections: ["specs", "tool", "unique", "useCase", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -571,13 +550,6 @@ export const utilityPages: LandingPage[] = [
     metaDescription:
       "Get the right Australian passport photo size. Upload a portrait and the AU engine crops it to the live millimetre, centimetre and pixel spec for print or online.",
     ogKicker: "Passport photo size",
-    theme: {
-      accent: "#12398A",
-      accent2: "#C0D5FF",
-      ink: "#0A1838",
-      paper: "#F2F6FF",
-      onAccent: "#FFFFFF",
-    },
     motif: "grid",
     sections: ["specs", "tool", "useCase", "unique", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -752,17 +724,10 @@ export const utilityPages: LandingPage[] = [
     cluster: "tool",
     primaryKeyword: "australian passport photo template",
     h1: "Australian Passport Photo Template",
-    metaTitle: "Australian Passport Photo Template | Free Online Tool",
+    metaTitle: "Australian Passport Photo Template | Online Crop Tool",
     metaDescription:
-      "Use a free Australian passport photo template without Photoshop. Upload a portrait and the AU engine builds the crop, checks it and returns a JPEG or 4 × 6 sheet.",
+      "Use an Australian passport photo template without Photoshop. Upload a portrait and the AU engine builds the crop, checks it and returns a JPEG or 4 × 6 sheet.",
     ogKicker: "Passport photo template",
-    theme: {
-      accent: "#1E4D34",
-      accent2: "#C6E8C2",
-      ink: "#0D2117",
-      paper: "#F4F8F1",
-      onAccent: "#FFFFFF",
-    },
     motif: "rings",
     sections: ["tool", "specs", "useCase", "unique", "how", "trust", "faq", "related", "final"],
     hero: {

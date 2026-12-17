@@ -24,7 +24,7 @@ export function SpecSection({
                 The numbers, pulled from the Countries API
               </h2>
               <p className="mt-4 text-sm leading-7 text-[var(--muted)]">
-                These are the values the photo engine uses for the Australian configuration:
+                These are the values the photo engine uses for the {spec?.country.name ?? "selected"} configuration:
                 print size, pixels, DPI, background, head height, eye line, format and file
                 limits. If the API value changes, this section changes with it.
               </p>

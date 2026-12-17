@@ -36,10 +36,8 @@ export function organizationSchema() {
   if (hasRealValue(business.address)) {
     organization.address = {
       "@type": "PostalAddress",
+      // the env address is one free-text line, so don't invent locality/postcode fields
       streetAddress: business.address,
-      addressLocality: "Sydney",
-      addressRegion: "NSW",
-      postalCode: "2000",
       addressCountry: "AU",
     };
   }
@@ -73,14 +71,8 @@ export function landingPageSchema(page: LandingPage) {
       operatingSystem: "Web browser",
       browserRequirements: "Requires JavaScript and a modern browser.",
       inLanguage: "en-AU",
-      isAccessibleForFree: true,
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "AUD",
-      },
       featureList: [
-        "Country API-driven Australian photo specifications",
+        "Country API-driven photo specifications",
         "Automatic face, background and crop checks",
         "JPEG download and 4 x 6 in print sheet",
         "Server-side processing with no account required",

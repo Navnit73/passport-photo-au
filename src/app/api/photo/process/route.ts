@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 
 import { prepareUpload, UploadError } from "@/lib/image-validation";
 import { asApiError, getCountries, getCountrySpec, processPhoto } from "@/lib/photo-api";
+import { safeReturnPath, savePhotoRecord } from "@/lib/photo-records";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -62,6 +63,12 @@ export async function POST(request: Request) {
       ),
       getCountrySpec(requested),
     ]);
+    // Saved before replying: the browser goes straight to /preview/<id>, which reads this record.
+    await savePhotoRecord(
+      result,
+      requested,
+      safeReturnPath(request.headers.get("referer")),
+    );
 
     return NextResponse.json({ ...result, spec }, {
       status: 200,

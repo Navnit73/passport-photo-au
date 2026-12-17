@@ -41,9 +41,6 @@ export const metadata: Metadata = {
     "Australian citizenship photo",
     "Australian passport photo checker",
   ],
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     type: "website",
     locale: "en_AU",
@@ -65,17 +62,6 @@ export const metadata: Metadata = {
     title: "Passport Photo AU — Australian Passport, Visa & ID Photos",
     description: site.description,
   },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
-  },
   formatDetection: {
     telephone: false,
     address: false,
@@ -86,7 +72,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0B2E25",
+  themeColor: "#0B1D3A",
   colorScheme: "light",
 };
 
@@ -96,7 +82,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en-AU"
       className={`${manrope.variable} ${instrument.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-[#F4EFE3] text-[#14261F]">
+      <body className="min-h-full bg-[#F6F5F1] text-[#111B2E]">
         <a href="#main-content" className="skip-link">
           Skip to content
         </a>

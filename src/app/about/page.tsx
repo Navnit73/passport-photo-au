@@ -50,12 +50,12 @@ export default function AboutPage() {
     >
       <div className="grid gap-3 sm:grid-cols-3">
         {principles.map(({ Icon, title, copy }) => (
-          <div key={title} className="rounded-2xl border border-[#14261f]/10 bg-[#F8F5EC] p-4">
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#0F5D46]">
+          <div key={title} className="rounded-2xl bg-[#F8F7F3] p-4">
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#1A3D8F]">
               <Icon className="h-4 w-4" aria-hidden="true" />
             </span>
-            <h2 className="mt-3 text-sm font-semibold text-[#14261F]">{title}</h2>
-            <p className="mt-1.5 text-xs leading-5 text-[#5C6B63]">{copy}</p>
+            <h2 className="mt-3 text-sm font-semibold text-[#111B2E]">{title}</h2>
+            <p className="mt-1.5 text-xs leading-5 text-[#5B6475]">{copy}</p>
           </div>
         ))}
       </div>
@@ -111,25 +111,25 @@ export default function AboutPage() {
         </p>
       </div>
 
-      <div className="mt-6 grid gap-3 rounded-2xl border border-[#14261f]/10 bg-[#F8F5EC] p-4 sm:grid-cols-2">
+      <div className="mt-6 grid gap-3 rounded-2xl bg-[#F8F7F3] p-4 sm:grid-cols-2">
         <div>
-          <p className="text-[11px] font-semibold text-[#5C6B63]">Legal entity</p>
-          <p className="mt-1 text-sm font-bold text-[#14261F]">{business.legalEntity}</p>
+          <p className="text-[11px] font-semibold text-[#5B6475]">Legal entity</p>
+          <p className="mt-1 text-sm font-bold text-[#111B2E]">{business.legalEntity}</p>
         </div>
         <div>
-          <p className="text-[11px] font-semibold text-[#5C6B63]">ABN</p>
-          <p className="mt-1 text-sm font-bold text-[#14261F]">{business.abn}</p>
+          <p className="text-[11px] font-semibold text-[#5B6475]">ABN</p>
+          <p className="mt-1 text-sm font-bold text-[#111B2E]">{business.abn}</p>
         </div>
         <div>
-          <p className="text-[11px] font-semibold text-[#5C6B63]">Email</p>
-          <a href={`mailto:${business.email}`} className="mt-1 inline-flex items-center gap-1.5 text-sm font-bold text-[#0F5D46] underline underline-offset-4">
+          <p className="text-[11px] font-semibold text-[#5B6475]">Email</p>
+          <a href={`mailto:${business.email}`} className="mt-1 inline-flex items-center gap-1.5 text-sm font-bold text-[#1A3D8F] underline underline-offset-4">
             <Mail className="h-3.5 w-3.5" aria-hidden="true" />
             {business.email}
           </a>
         </div>
         <div>
-          <p className="text-[11px] font-semibold text-[#5C6B63]">Address</p>
-          <p className="mt-1 text-sm font-bold text-[#14261F]">{business.address}</p>
+          <p className="text-[11px] font-semibold text-[#5B6475]">Address</p>
+          <p className="mt-1 text-sm font-bold text-[#111B2E]">{business.address}</p>
         </div>
       </div>
 

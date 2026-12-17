@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useId, useRef, useState } from "react";
 import { AlertCircle, Camera, ImagePlus, LoaderCircle, RefreshCw, UploadCloud } from "lucide-react";
 
+import { CountryCombobox } from "@/components/tool/CountryCombobox";
 import type { PhotoSelection } from "@/components/tool/types";
 import type { CountryOption } from "@/lib/photo-types";
 
@@ -193,18 +194,12 @@ export function PhotoUploader({
           <label htmlFor="photo-country" className="text-sm font-medium text-[var(--ink)]">
             Country
           </label>
-          <select
+          <CountryCombobox
             id="photo-country"
+            countries={countries}
             value={country}
-            onChange={(event) => onCountryChange(event.target.value)}
-            className="mt-1 block h-12 w-full rounded-[10px] border border-[var(--line)] bg-white px-3 text-base text-[var(--ink)] focus-visible:outline-2 focus-visible:outline-[var(--accent)] sm:max-w-xs"
-          >
-            {countries.map((option) => (
-              <option key={option.code} value={option.code}>
-                {option.name}
-              </option>
-            ))}
-          </select>
+            onChange={onCountryChange}
+          />
         </div>
       ) : null}
 
@@ -241,7 +236,8 @@ export function PhotoUploader({
             setDragActive(false);
           }}
           onDrop={handleDrop}
-          className={`mt-4 flex min-h-[220px] cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed px-4 py-8 text-center transition-colors sm:min-h-[260px] ${
+          data-active={dragActive || undefined}
+          className={`dropzone mt-4 flex min-h-[220px] cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed px-4 py-8 text-center transition-colors sm:min-h-[260px] ${
             dragActive
               ? "border-[var(--accent)] bg-[var(--soft)]"
               : "border-[var(--line)] bg-[color-mix(in_oklab,var(--paper)_40%,white)] hover:border-[var(--accent)]"
@@ -276,7 +272,7 @@ export function PhotoUploader({
           </span>
         </label>
       ) : (
-        <div className="mt-4 flex items-center gap-4 rounded-2xl border border-[var(--line)] bg-white p-3 sm:p-4">
+        <div className="mt-4 flex items-center gap-4 rounded-2xl bg-[var(--paper)] p-3 sm:p-4">
           <div className="relative h-24 w-[4.5rem] shrink-0 overflow-hidden rounded-[10px] bg-[var(--soft)]">
             <Image
               src={selection.previewUrl}

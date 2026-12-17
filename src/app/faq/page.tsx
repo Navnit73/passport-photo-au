@@ -188,7 +188,7 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
         {
           question: "Is Passport Photo AU free?",
           answer:
-            "Yes. Upload, process and download are free during launch, with no watermark and no account. The site uses the live Australian configuration from the Countries API.",
+            "No. The price for your country, in your local currency, is shown on the preview page after your photo is processed. There is no account or subscription.",
         },
         {
           question: "Do you store my photo?",
@@ -233,7 +233,7 @@ export default async function FaqHubPage() {
           <a
             key={group.id}
             href={`#${group.id}`}
-            className="rounded-full border border-[#14261f]/10 bg-[#F8F5EC] px-3.5 py-2 text-xs font-bold text-[#14261F] transition-colors hover:border-[#0F5D46]/40 hover:text-[#0F5D46]"
+            className="rounded-full border border-[#111B2E]/10 bg-[#F8F7F3] px-3.5 py-2 text-xs font-bold text-[#111B2E] transition-colors hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
           >
             {group.label}
           </a>
@@ -246,28 +246,28 @@ export default async function FaqHubPage() {
             <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
               <div>
                 <p className="eyebrow">{group.label}</p>
-                <h2 className="mt-2 text-2xl font-semibold tracking-[-0.03em] text-[#14261F]">
+                <h2 className="mt-2 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E]">
                   {group.label}
                 </h2>
-                <p className="mt-2 max-w-2xl text-sm leading-6 text-[#5C6B63]">{group.intro}</p>
+                <p className="mt-2 max-w-2xl text-sm leading-6 text-[#5B6475]">{group.intro}</p>
               </div>
             </div>
-            <div className="mt-4 divide-y divide-[#14261f]/10 rounded-2xl border border-[#14261f]/10 bg-white px-4 sm:px-5">
+            <div className="mt-4 divide-y divide-[#111B2E]/10 rounded-2xl bg-[#F8F7F3] px-4 sm:px-5">
               {group.faqs.map((faq) => (
                 <details key={faq.question} className="faq-item">
                   <summary className="faq-summary">
-                    <span className="text-left text-sm font-bold leading-6 text-[#14261F]">
+                    <span className="text-left text-sm font-bold leading-6 text-[#111B2E]">
                       {faq.question}
                     </span>
-                    <Plus className="faq-plus h-5 w-5 shrink-0 text-[#0F5D46]" aria-hidden="true" />
+                    <Plus className="faq-plus h-5 w-5 shrink-0 text-[#1A3D8F]" aria-hidden="true" />
                   </summary>
-                  <div className="pb-5 pr-8 text-sm leading-7 text-[#5C6B63]">{faq.answer}</div>
+                  <div className="pb-5 pr-8 text-sm leading-7 text-[#5B6475]">{faq.answer}</div>
                 </details>
               ))}
             </div>
             <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
               {group.links.map((link) => (
-                <Link key={link.href} href={link.href} className="text-xs font-bold text-[#0F5D46] underline decoration-[#0F5D46]/30 underline-offset-4 hover:decoration-[#0F5D46]">
+                <Link key={link.href} href={link.href} className="text-xs font-bold text-[#1A3D8F] underline decoration-[#1A3D8F]/30 underline-offset-4 hover:decoration-[#1A3D8F]">
                   {link.label}
                 </Link>
               ))}
@@ -276,7 +276,7 @@ export default async function FaqHubPage() {
         ))}
       </div>
 
-      <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-[#0B2E25] p-5 text-[#F4EFE3] sm:p-6">
+      <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-[#0B1D3A] p-5 text-[#F6F5F1] sm:p-6">
         <div>
           <p className="text-sm font-semibold">Still need a photo?</p>
           <p className="mt-1 text-xs leading-5 text-white/60">

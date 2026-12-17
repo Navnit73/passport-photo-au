@@ -55,9 +55,9 @@ export const navGroups: NavGroup[] = [
     label: "Passport",
     links: [
       { href: "/australian-passport-photo", label: "Australian passport photo" },
-      { href: "/australian-passport-photo-online", label: "Passport photo online" },
-      { href: "/australian-passport-photo-maker", label: "Passport photo maker" },
-      { href: "/australian-passport-photo-checker", label: "Passport photo checker" },
+      { href: "/australian-passport-photo-online", label: "AU passport photo online" },
+      { href: "/australian-passport-photo-maker", label: "AU passport photo maker" },
+      { href: "/australian-passport-photo-checker", label: "AU passport photo checker" },
       { href: "/australian-passport-photo-app", label: "Passport photo app" },
       { href: "/passport-photo-from-phone-australia", label: "Photo from your phone" },
       { href: "/australian-passport-photo-size", label: "Photo size & pixels" },
@@ -94,6 +94,19 @@ export const navGroups: NavGroup[] = [
       { href: "/nt-driver-licence-photo", label: "NT driver licence" },
       { href: "/proof-of-age-card-photo", label: "Proof of Age card" },
       { href: "/working-with-children-check-photo", label: "WWCC photo" },
+    ],
+  },
+  {
+    label: "Other countries",
+    links: [
+      { href: "/passport-photo-checker", label: "Passport photo checker (any country)" },
+      { href: "/icao-standard-photograph", label: "ICAO standard photo" },
+      { href: "/uk-passport-photo-requirements-tool", label: "UK passport photo" },
+      { href: "/new-zealand-passport-photo-checker", label: "NZ passport photo checker" },
+      { href: "/new-zealand-visa-photo-editor", label: "NZ visa photo" },
+      { href: "/indian-passport-size-photograph", label: "Indian passport photo" },
+      { href: "/sri-lanka-passport-photo-editor", label: "Sri Lankan passport photo" },
+      { href: "/nepal-passport-photo-editor", label: "Nepali passport photo" },
     ],
   },
   {

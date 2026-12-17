@@ -1,8 +1,8 @@
 import type { AuPhotoSpec } from "@/lib/photo-types";
 
 const FALLBACK: Record<string, string> = {
-  size: "Current AU spec",
-  pixels: "Live AU pixels",
+  size: "Current spec",
+  pixels: "Live pixels",
   background: "Light grey",
   head: "Live target",
   eye: "Live target",

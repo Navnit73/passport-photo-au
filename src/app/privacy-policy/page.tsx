@@ -82,35 +82,35 @@ export default function PrivacyPolicyPage() {
       <div className="mt-4 overflow-x-auto">
         <table className="w-full min-w-[38rem] border-collapse text-left text-xs leading-5">
           <thead>
-            <tr className="border-b border-[#14261f]/15 text-[11px] text-[#5C6B63]">
+            <tr className="border-b border-[#111B2E]/15 text-[11px] text-[#5B6475]">
               <th className="py-2 pr-4 font-semibold">Where</th>
               <th className="py-2 pr-4 font-semibold">What happens</th>
               <th className="py-2 font-semibold">How long</th>
             </tr>
           </thead>
-          <tbody className="align-top text-[#3F4E46]">
-            <tr className="border-b border-[#14261f]/10">
-              <td className="py-3 pr-4 font-bold text-[#14261F]">Your browser</td>
+          <tbody className="align-top text-[#3E4757]">
+            <tr className="border-b border-[#111B2E]/10">
+              <td className="py-3 pr-4 font-bold text-[#111B2E]">Your browser</td>
               <td className="py-3 pr-4">Local preview using an object URL. The photo is uploaded for processing as soon as you choose it.</td>
               <td className="py-3">Until you replace or clear it, or close the tab. The tool revokes the local URL when you start over or leave.</td>
             </tr>
-            <tr className="border-b border-[#14261f]/10">
-              <td className="py-3 pr-4 font-bold text-[#14261F]">Our application</td>
-              <td className="py-3 pr-4">Holds the image in memory for the processing request and for a download or print-sheet request.</td>
-              <td className="py-3">The life of that server request. We do not write uploads to disk or a database.</td>
+            <tr className="border-b border-[#111B2E]/10">
+              <td className="py-3 pr-4 font-bold text-[#111B2E]">Our application</td>
+              <td className="py-3 pr-4">Holds the image in memory for the processing request and for a download or print-sheet request. Saves a record of each result in our database (its result ID, Cloudinary links, size, country and measured checks, but not the image) so your preview link keeps working.</td>
+              <td className="py-3">The image: the life of that server request, never written to disk. The result record: until you ask us to delete it.</td>
             </tr>
-            <tr className="border-b border-[#14261f]/10">
-              <td className="py-3 pr-4 font-bold text-[#14261F]">Processing API and Cloudinary</td>
+            <tr className="border-b border-[#111B2E]/10">
+              <td className="py-3 pr-4 font-bold text-[#111B2E]">Processing API and Cloudinary</td>
               <td className="py-3 pr-4">Receives the original, processes it, and hosts the original and result so a download URL can be returned.</td>
               <td className="py-3">Set by the provider, not by us. We do not have a deletion API and cannot promise a timeframe.</td>
             </tr>
-            <tr className="border-b border-[#14261f]/10">
-              <td className="py-3 pr-4 font-bold text-[#14261F]">Hosting logs</td>
+            <tr className="border-b border-[#111B2E]/10">
+              <td className="py-3 pr-4 font-bold text-[#111B2E]">Hosting logs</td>
               <td className="py-3 pr-4">Standard request metadata for security, diagnostics and delivery.</td>
               <td className="py-3">Set by the hosting provider. These logs do not contain the photo.</td>
             </tr>
             <tr>
-              <td className="py-3 pr-4 font-bold text-[#14261F]">Support email</td>
+              <td className="py-3 pr-4 font-bold text-[#111B2E]">Support email</td>
               <td className="py-3 pr-4">Message contents and address you send.</td>
               <td className="py-3">Only as long as needed to handle the request, unless a longer period is required by law.</td>
             </tr>
@@ -129,8 +129,8 @@ export default function PrivacyPolicyPage() {
 
       <h2>Deletion requests</h2>
       <p>
-        Because we do not store your photo, we cannot retrieve or delete it from our own
-        system. We can, however, forward a deletion request to the processing provider. Email{" "}
+        We do not store the photo itself, but we can delete the record of your result from
+        our database and forward a deletion request to the processing provider. Email{" "}
         <a href={`mailto:${business.email}?subject=Photo%20deletion%20request`}>
           {business.email}
         </a>{" "}

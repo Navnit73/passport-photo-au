@@ -4,6 +4,17 @@ const RESULT_HOST = "res.cloudinary.com";
 const RESULT_TIMEOUT_MS = 25_000;
 const MAX_RESULT_BYTES = 12 * 1024 * 1024;
 
+// The photo API stores results in this Cloudinary cloud.
+const CLOUD_NAME = process.env.CLOUDINARY_CLOUD_NAME || "ddxu2wqfm";
+const RESULT_BASE = `https://${RESULT_HOST}/${CLOUD_NAME}/image/upload/passport/results/`;
+const RESULT_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+/** Provider result URLs rebuilt from a result ID (Cloudinary serves them without the version segment). */
+export function resultUrlsFor(id: string) {
+  if (!RESULT_ID.test(id)) return null;
+  return { image: `${RESULT_BASE}${id}_photo.jpg`, preview: `${RESULT_BASE}${id}_preview.jpg` };
+}
+
 export class ResultFileError extends Error {
   constructor(message: string) {
     super(message);
@@ -26,7 +37,7 @@ export function assertAllowedResultUrl(value: string | null): URL {
   if (url.protocol !== "https:" || url.hostname !== RESULT_HOST) {
     throw new ResultFileError("Unsupported photo host.");
   }
-  if (!url.pathname.includes("/passport/results/")) {
+  if (!url.pathname.startsWith(`/${CLOUD_NAME}/`) || !url.pathname.includes("/passport/results/")) {
     throw new ResultFileError("Unsupported photo path.");
   }
   return url;

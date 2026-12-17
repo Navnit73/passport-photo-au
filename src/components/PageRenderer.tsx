@@ -1,9 +1,8 @@
-import type { CSSProperties } from "react";
-
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTASection } from "@/components/CTASection";
 import { FAQ } from "@/components/FAQ";
 import { LandingHero } from "@/components/hero/LandingHero";
+import { ToolHero } from "@/components/hero/ToolHero";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { RelatedTools } from "@/components/sections/RelatedTools";
 import { SpecSection } from "@/components/sections/SpecSection";
@@ -24,7 +23,7 @@ function sectionFor(
 ) {
   switch (key) {
     case "tool":
-      return <ToolSection page={page} spec={spec} countries={countries} />;
+      return <ToolSection page={page} countries={countries} />;
     case "useCase":
       return <UseCaseSection page={page} />;
     case "specs":
@@ -55,22 +54,19 @@ export function PageRenderer({
   spec: AuPhotoSpec | null;
   countries: CountryOption[];
 }) {
-  // The tool always follows the hero, so nobody scrolls past content to start.
-  const sections: SectionKey[] = page.sections.includes("tool")
-    ? ["tool", ...page.sections.filter((key) => key !== "tool")]
-    : page.sections;
-  const themeStyle = {
-    "--paper": page.theme.paper,
-    "--ink": page.theme.ink,
-    "--accent": page.theme.accent,
-    "--accent-2": page.theme.accent2,
-    "--on-accent": page.theme.onAccent,
-  } as CSSProperties;
-
+  const toolInHero = page.hero.variant === "tool";
+  // The tool always follows the hero (or sits in it), so nobody scrolls past content to start.
+  const rest = page.sections.filter((key) => key !== "tool");
+  const sections: SectionKey[] =
+    page.sections.includes("tool") && !toolInHero ? ["tool", ...rest] : rest;
   return (
-    <article className="site-page" style={themeStyle} data-page={page.slug}>
+    <article className="site-page" data-page={page.slug}>
       <Breadcrumbs label={page.h1} />
-      <LandingHero page={page} spec={spec} />
+      {toolInHero ? (
+        <ToolHero page={page} spec={spec} countries={countries} />
+      ) : (
+        <LandingHero page={page} spec={spec} />
+      )}
       {sections.map((key) => (
         <div key={key}>{sectionFor(key, page, spec, countries)}</div>
       ))}

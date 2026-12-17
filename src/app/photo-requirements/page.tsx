@@ -58,7 +58,7 @@ export default async function PhotoRequirementsPage() {
       wide
       prose={false}
     >
-      <div className="rounded-2xl border-2 border-[#D9A441] bg-[#FFF4D9] p-5">
+      <div className="rounded-2xl bg-[#FFF4D9] p-5">
         <p className="flex items-start gap-2.5 text-sm font-semibold leading-6 text-[#3B2904]">
           <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#9A5B00]" aria-hidden="true" />
           The one thing to read first
@@ -73,10 +73,10 @@ export default async function PhotoRequirementsPage() {
 
       <section className="mt-8" aria-labelledby="live-spec-heading">
         <p className="eyebrow">Live values</p>
-        <h2 id="live-spec-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#14261F] sm:text-3xl">
+        <h2 id="live-spec-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
           The specification the engine uses
         </h2>
-        <p className="mt-2 max-w-3xl text-sm leading-6 text-[#5C6B63]">
+        <p className="mt-2 max-w-3xl text-sm leading-6 text-[#5B6475]">
           These values come from the Countries API. The processing API currently exposes one
           Australian configuration, for a passport, so every page on this site uses that
           engine configuration for crop and checks. The individual document page explains the
@@ -89,63 +89,63 @@ export default async function PhotoRequirementsPage() {
 
       <section className="mt-10" aria-labelledby="compare-heading">
         <p className="eyebrow">Official vs engine</p>
-        <h2 id="compare-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#14261F] sm:text-3xl">
+        <h2 id="compare-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
           Australian passport rules vs this photo engine
         </h2>
-        <p className="mt-2 max-w-3xl text-sm leading-6 text-[#5C6B63]">
+        <p className="mt-2 max-w-3xl text-sm leading-6 text-[#5B6475]">
           The Passport Office sets the document requirements. The photo engine sets what this
           tool can output and check. Reading them side by side is the honest way to decide
           whether the file is right for your application.
         </p>
-        <div className="mt-5 overflow-x-auto rounded-2xl border border-[#14261f]/10 bg-white">
+        <div className="mt-5 overflow-x-auto rounded-2xl bg-[#F8F7F3]">
           <table className="w-full min-w-[46rem] border-collapse text-left text-sm">
-            <thead className="bg-[#F7F3E9] text-[11px] text-[#5C6B63]">
+            <thead className="bg-[#F7F3E9] text-[11px] text-[#5B6475]">
               <tr>
                 <th className="px-4 py-3 font-semibold">Topic</th>
                 <th className="px-4 py-3 font-semibold">Australian Passport Office</th>
                 <th className="px-4 py-3 font-semibold">This engine</th>
               </tr>
             </thead>
-            <tbody className="align-top text-[#3F4E46]">
-              <tr className="border-t border-[#14261f]/10">
-                <td className="px-4 py-3 font-bold text-[#14261F]">Print size</td>
+            <tbody className="align-top text-[#3E4757]">
+              <tr className="border-t border-[#111B2E]/10">
+                <td className="px-4 py-3 font-bold text-[#111B2E]">Print size</td>
                 <td className="px-4 py-3">35–40 mm wide and 45–50 mm high.</td>
                 <td className="px-4 py-3">{printSize} ({pixelSize}).</td>
               </tr>
-              <tr className="border-t border-[#14261f]/10">
-                <td className="px-4 py-3 font-bold text-[#14261F]">Face size</td>
+              <tr className="border-t border-[#111B2E]/10">
+                <td className="px-4 py-3 font-bold text-[#111B2E]">Face size</td>
                 <td className="px-4 py-3">Chin to crown 32–36 mm.</td>
                 <td className="px-4 py-3">Head height {headRange} of the image.</td>
               </tr>
-              <tr className="border-t border-[#14261f]/10">
-                <td className="px-4 py-3 font-bold text-[#14261F]">Background</td>
+              <tr className="border-t border-[#111B2E]/10">
+                <td className="px-4 py-3 font-bold text-[#111B2E]">Background</td>
                 <td className="px-4 py-3">Plain white or light grey; no shadows or texture. No removal or replacement of the background.</td>
                 <td className="px-4 py-3 capitalize">{background || "Live value"}; the engine can auto-correct and flags it. That edit is not suitable for an Australian passport.</td>
               </tr>
-              <tr className="border-t border-[#14261f]/10">
-                <td className="px-4 py-3 font-bold text-[#14261F]">Retouching</td>
+              <tr className="border-t border-[#111B2E]/10">
+                <td className="px-4 py-3 font-bold text-[#111B2E]">Retouching</td>
                 <td className="px-4 py-3">No retouching, filters or edits; moles, wrinkles and scars must not be removed.</td>
                 <td className="px-4 py-3">No face retouching. Background correction is the one edit the engine may apply, and it is reported.</td>
               </tr>
-              <tr className="border-t border-[#14261f]/10">
-                <td className="px-4 py-3 font-bold text-[#14261F]">Print method</td>
+              <tr className="border-t border-[#111B2E]/10">
+                <td className="px-4 py-3 font-bold text-[#111B2E]">Print method</td>
                 <td className="px-4 py-3">Dye-sublimation on heavy glossy paper, minimum 200 gsm. Inkjet prints are not accepted.</td>
                 <td className="px-4 py-3">A 4 × 6 in sheet with four copies at 300 DPI. The file is useful, but a home inkjet print is not a passport print.</td>
               </tr>
-              <tr className="border-t border-[#14261f]/10">
-                <td className="px-4 py-3 font-bold text-[#14261F]">Recency</td>
+              <tr className="border-t border-[#111B2E]/10">
+                <td className="px-4 py-3 font-bold text-[#111B2E]">Recency</td>
                 <td className="px-4 py-3">Less than six months old.</td>
                 <td className="px-4 py-3">Not checked by the engine. You must confirm the capture date.</td>
               </tr>
-              <tr className="border-t border-[#14261f]/10">
-                <td className="px-4 py-3 font-bold text-[#14261F]">Expression</td>
+              <tr className="border-t border-[#111B2E]/10">
+                <td className="px-4 py-3 font-bold text-[#111B2E]">Expression</td>
                 <td className="px-4 py-3">Neutral expression and eyes open; for under-threes an open mouth is acceptable.</td>
                 <td className="px-4 py-3">Not returned by the engine. Check the photo yourself.</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-xs leading-5 text-[#5C6B63]">
+        <p className="mt-3 text-xs leading-5 text-[#5B6475]">
           Official summary drawn from the linked Australian Passport Office pages and camera
           operator guidance. Engine values are live from the Countries API. Always use the
           official page for your application as the final check.
@@ -155,7 +155,7 @@ export default async function PhotoRequirementsPage() {
       <section className="mt-10 grid gap-4 lg:grid-cols-2" aria-labelledby="checks-heading">
         <div>
           <p className="eyebrow">Checked</p>
-          <h2 id="checks-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#14261F] sm:text-3xl">
+          <h2 id="checks-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
             What the engine measures
           </h2>
           <ul className="mt-4 space-y-2.5">
@@ -167,8 +167,8 @@ export default async function PhotoRequirementsPage() {
               "File size and output format",
               "Face detection for the crop",
             ].map((item) => (
-              <li key={item} className="flex items-start gap-2 text-sm leading-6 text-[#3F4E46]">
-                <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-[#0F5D46]" aria-hidden="true" />
+              <li key={item} className="flex items-start gap-2 text-sm leading-6 text-[#3E4757]">
+                <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-[#1A3D8F]" aria-hidden="true" />
                 {item}
               </li>
             ))}
@@ -176,7 +176,7 @@ export default async function PhotoRequirementsPage() {
         </div>
         <div>
           <p className="eyebrow">Not measured</p>
-          <h2 className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#14261F] sm:text-3xl">
+          <h2 className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
             What you still have to check
           </h2>
           <ul className="mt-4 space-y-2.5">
@@ -188,7 +188,7 @@ export default async function PhotoRequirementsPage() {
               "Paper type, dye-sublimation and print quality",
               "The full application checklist for a visa, licence or card",
             ].map((item) => (
-              <li key={item} className="flex items-start gap-2 text-sm leading-6 text-[#3F4E46]">
+              <li key={item} className="flex items-start gap-2 text-sm leading-6 text-[#3E4757]">
                 <Info className="mt-1 h-4 w-4 shrink-0 text-[#9A5B00]" aria-hidden="true" />
                 {item}
               </li>
@@ -197,23 +197,23 @@ export default async function PhotoRequirementsPage() {
         </div>
       </section>
 
-      <section className="mt-10 rounded-[1.5rem] border border-[#14261f]/10 bg-[#F8F5EC] p-5 sm:p-6" aria-labelledby="guarantee-heading">
+      <section className="mt-10 rounded-[1.5rem] bg-[#F8F7F3] p-5 sm:p-6" aria-labelledby="guarantee-heading">
         <p className="eyebrow">Compliance guarantee</p>
-        <h2 id="guarantee-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#14261F] sm:text-3xl">
+        <h2 id="guarantee-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
           The guarantee we can make — and the one we cannot
         </h2>
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          <div className="rounded-2xl border border-[#0F5D46]/20 bg-white p-4">
-            <p className="flex items-center gap-2 text-sm font-semibold text-[#0F5D46]">
+          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+            <p className="flex items-center gap-2 text-sm font-semibold text-[#1A3D8F]">
               <ShieldCheck className="h-4 w-4" aria-hidden="true" />
               We will fix technical faults
             </p>
-            <p className="mt-2 text-xs leading-5 text-[#5C6B63]">
+            <p className="mt-2 text-xs leading-5 text-[#5B6475]">
               If our processing or download breaks, produces malformed files or generates the
               wrong print sheet, we will redo it free. Email us with the result ID.
             </p>
           </div>
-          <div className="rounded-2xl border border-[#D9A441]/40 bg-[#FFF8E8] p-4">
+          <div className="rounded-2xl bg-[#FFF8E8] p-4">
             <p className="flex items-center gap-2 text-sm font-semibold text-[#6B4700]">
               <AlertTriangle className="h-4 w-4" aria-hidden="true" />
               We cannot guarantee acceptance
@@ -228,46 +228,46 @@ export default async function PhotoRequirementsPage() {
 
       <section className="mt-10" aria-labelledby="other-docs-heading">
         <p className="eyebrow">Beyond passports</p>
-        <h2 id="other-docs-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#14261F] sm:text-3xl">
+        <h2 id="other-docs-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
           Visa, citizenship, licence and card photos are not all the same
         </h2>
         <div className="mt-5 grid gap-3 md:grid-cols-2">
-          <div className="rounded-2xl border border-[#14261f]/10 bg-white p-4">
-            <p className="flex items-center gap-2 text-sm font-semibold text-[#14261F]">
-              <Ruler className="h-4 w-4 text-[#0F5D46]" aria-hidden="true" />
+          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+            <p className="flex items-center gap-2 text-sm font-semibold text-[#111B2E]">
+              <Ruler className="h-4 w-4 text-[#1A3D8F]" aria-hidden="true" />
               Citizenship photos
             </p>
-            <p className="mt-2 text-xs leading-6 text-[#5C6B63]">
+            <p className="mt-2 text-xs leading-6 text-[#5B6475]">
               Home Affairs prefers a 1200 × 1600 px JPEG for the online citizenship photograph
               and says it does not recommend online photo services. The engine outputs a
               smaller file. Check the current requirement before using it.
             </p>
           </div>
-          <div className="rounded-2xl border border-[#14261f]/10 bg-white p-4">
-            <p className="flex items-center gap-2 text-sm font-semibold text-[#14261F]">
-              <Printer className="h-4 w-4 text-[#0F5D46]" aria-hidden="true" />
+          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+            <p className="flex items-center gap-2 text-sm font-semibold text-[#111B2E]">
+              <Printer className="h-4 w-4 text-[#1A3D8F]" aria-hidden="true" />
               Licence and card photos
             </p>
-            <p className="mt-2 text-xs leading-6 text-[#5C6B63]">
+            <p className="mt-2 text-xs leading-6 text-[#5B6475]">
               Most state road authorities and card agencies capture the photo in person. Some
               offer limited photo-kit routes for people who cannot attend. A standard online
               renewal usually reuses the photo already on file.
             </p>
           </div>
-          <div className="rounded-2xl border border-[#14261f]/10 bg-white p-4">
-            <p className="text-sm font-semibold text-[#14261F]">Visa applications</p>
-            <p className="mt-2 text-xs leading-6 text-[#5C6B63]">
+          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+            <p className="text-sm font-semibold text-[#111B2E]">Visa applications</p>
+            <p className="mt-2 text-xs leading-6 text-[#5B6475]">
               A facial image generally needs to be recent, full-face, colour and on a plain
               light background. Some visa forms still ask for 45 × 35 mm prints. Use the
               document checklist for your subclass.
             </p>
           </div>
-          <div className="rounded-2xl border border-[#14261f]/10 bg-white p-4">
-            <p className="text-sm font-semibold text-[#14261F]">Privacy and photo retention</p>
-            <p className="mt-2 text-xs leading-6 text-[#5C6B63]">
+          <div className="rounded-2xl bg-[#F8F7F3] p-4">
+            <p className="text-sm font-semibold text-[#111B2E]">Privacy and photo retention</p>
+            <p className="mt-2 text-xs leading-6 text-[#5B6475]">
               We do not have a database of uploads. The processing provider hosts the original
               and result, and we do not control its retention. Read the{" "}
-              <Link href="/privacy-policy" className="font-bold text-[#0F5D46] underline underline-offset-4">
+              <Link href="/privacy-policy" className="font-bold text-[#1A3D8F] underline underline-offset-4">
                 privacy policy
               </Link>{" "}
               before uploading sensitive photos.
@@ -278,7 +278,7 @@ export default async function PhotoRequirementsPage() {
 
       <section className="mt-10" aria-labelledby="sources-heading">
         <p className="eyebrow">Sources</p>
-        <h2 id="sources-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#14261F] sm:text-3xl">
+        <h2 id="sources-heading" className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-[#111B2E] sm:text-3xl">
           Check the official pages yourself
         </h2>
         <ul className="mt-4 space-y-2">
@@ -288,7 +288,7 @@ export default async function PhotoRequirementsPage() {
                 href={source.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-start gap-1.5 text-sm font-semibold text-[#0F5D46] underline decoration-[#0F5D46]/30 underline-offset-4 hover:decoration-[#0F5D46]"
+                className="inline-flex items-start gap-1.5 text-sm font-semibold text-[#1A3D8F] underline decoration-[#1A3D8F]/30 underline-offset-4 hover:decoration-[#1A3D8F]"
               >
                 {source.label}
                 <ExternalLink className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />

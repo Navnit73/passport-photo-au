@@ -8,35 +8,35 @@ export const revalidate = 43_200;
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Australian Passport Photo Online | Passport Photo AU",
+    absolute: "Passport Photo Maker Online | Passport Photo AU",
   },
   description:
-    "Make an Australian passport, visa or ID photo online. Upload a portrait, let the AU engine crop and check it, and download a JPEG or 4 × 6 print sheet.",
+    "Online passport photo maker for Australia and 60+ countries. Upload a portrait, we crop and check it to the live spec, then download a JPEG or 4 × 6 print sheet.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_AU",
     url: siteUrl,
     siteName: "Passport Photo AU",
-    title: "Australian Passport Photo Online | Passport Photo AU",
+    title: "Passport Photo Maker Online | Passport Photo AU",
     description:
-      "Make an Australian passport, visa or ID photo online. Upload a portrait, let the AU engine crop and check it, and download a JPEG or 4 × 6 print sheet.",
+      "Online passport photo maker for Australia and 60+ countries. Upload a portrait, we crop and check it to the live spec, then download a JPEG or 4 × 6 print sheet.",
     images: [
       {
-        url: absoluteUrl("/og?title=Australian%20passport%20photos%2C%20made%20to%20spec.&kicker=Australia-only%20photo%20tools&accent=0F5D46"),
+        url: absoluteUrl("/og?title=Passport%20photo%20maker%2C%20checked%20to%20spec.&kicker=Australia%20%2B%2060%20countries"),
         width: 1200,
         height: 630,
-        alt: "Passport Photo AU — Australian passport and visa photo tools",
+        alt: "Passport Photo AU — online passport and visa photo maker",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Australian Passport Photo Online | Passport Photo AU",
+    title: "Passport Photo Maker Online | Passport Photo AU",
     description:
-      "Make an Australian passport, visa or ID photo online. Upload a portrait and download a JPEG or 4 × 6 print sheet.",
+      "Online passport photo maker for Australia and 60+ countries. Upload a portrait and download a JPEG or 4 × 6 print sheet.",
     images: [
-      absoluteUrl("/og?title=Australian%20passport%20photos%2C%20made%20to%20spec.&kicker=Australia-only%20photo%20tools&accent=0F5D46"),
+      absoluteUrl("/og?title=Passport%20photo%20maker%2C%20checked%20to%20spec.&kicker=Australia%20%2B%2060%20countries"),
     ],
   },
   robots: {

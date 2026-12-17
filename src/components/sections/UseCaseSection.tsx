@@ -16,7 +16,7 @@ function AudienceList({ items, tone = "light" }: { items: string[]; tone?: "ligh
           key={item}
           className={
             tone === "card"
-              ? "rounded-2xl border border-[var(--line)] bg-white/80 p-4 text-sm font-semibold leading-6 text-[var(--ink)]"
+              ? "rounded-2xl bg-white/80 p-4 text-sm font-semibold leading-6 text-[var(--ink)]"
               : "flex items-start gap-2.5 text-sm leading-6 text-[var(--ink)]"
           }
         >
@@ -32,7 +32,7 @@ function AudienceList({ items, tone = "light" }: { items: string[]; tone?: "ligh
 
 function DocumentPanel({ data }: { data: UseCaseData }) {
   return (
-    <div className="rounded-[1.5rem] border border-[var(--line)] bg-white/85 p-5">
+    <div className="rounded-[1.5rem] bg-white/85 p-5">
       <div className="flex items-center gap-2 text-[11px] font-semibold text-[var(--accent)]">
         <FileText className="h-4 w-4" aria-hidden="true" />
         The exact document
@@ -62,7 +62,7 @@ function DocumentPanel({ data }: { data: UseCaseData }) {
 
 function Caveat({ text }: { text: string }) {
   return (
-    <div className="rounded-[1.5rem] border border-[#E4C26D] bg-[#FFF7E4] p-5 text-[#3B2A05]">
+    <div className="rounded-[1.5rem] bg-[#FFF7E4] p-5 text-[#3B2A05]">
       <p className="flex items-center gap-2 text-[11px] font-semibold text-[#7A5400]">
         <Info className="h-4 w-4" aria-hidden="true" />
         Read this before uploading
@@ -76,7 +76,7 @@ function BulletCards({ data }: { data: UseCaseData }) {
   return (
     <div className="grid gap-3 md:grid-cols-3">
       {data.bullets.map((bullet) => (
-        <div key={bullet.title} className="rounded-2xl border border-[var(--line)] bg-white/70 p-4">
+        <div key={bullet.title} className="rounded-2xl bg-white/70 p-4">
           <h3 className="text-sm font-semibold text-[var(--ink)]">{bullet.title}</h3>
           <p className="mt-2 text-xs leading-5 text-[var(--muted)]">{bullet.text}</p>
         </div>
@@ -174,7 +174,7 @@ export function UseCaseSection({ page }: { page: LandingPage }) {
     return (
       <section id="use-case" aria-labelledby="use-case-heading" className="scroll-mt-24 py-16 sm:py-20">
         <div className="shell">
-          <div className="rounded-[1.75rem] border border-[var(--line)] bg-white/65 p-6 sm:p-8">
+          <div className="rounded-[1.75rem] bg-white/65 p-6 sm:p-8">
             <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
               <div>
                 <p className="eyebrow">{data.eyebrow}</p>

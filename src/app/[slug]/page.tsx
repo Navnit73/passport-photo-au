@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 
 import { PageRenderer } from "@/components/PageRenderer";
 import { getLandingPage, landingPages } from "@/content";
-import { getAustraliaSpec, getCountries } from "@/lib/photo-api";
+import { getCountries, getCountrySpec } from "@/lib/photo-api";
 import { absoluteUrl } from "@/lib/site";
 import { resolveSpecText } from "@/lib/spec-format";
 
@@ -23,12 +23,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = getLandingPage(slug);
   if (!page) return {};
 
-  const spec = await getAustraliaSpec();
+  const spec = await getCountrySpec(page.countryCode ?? "AU");
   const title = resolveSpecText(page.metaTitle, spec);
   const description = resolveSpecText(page.metaDescription, spec);
   const canonical = `/${page.slug}`;
   const ogImage = absoluteUrl(
-    `/og?title=${encodeURIComponent(page.h1)}&kicker=${encodeURIComponent(page.ogKicker)}&accent=${encodeURIComponent(page.theme.accent.replace("#", ""))}`,
+    `/og?title=${encodeURIComponent(page.h1)}&kicker=${encodeURIComponent(page.ogKicker)}`,
   );
 
   return {
@@ -77,6 +77,9 @@ export default async function LandingPageRoute({ params }: Props) {
   const page = getLandingPage(slug);
   if (!page) notFound();
 
-  const [spec, countries] = await Promise.all([getAustraliaSpec(), getCountries()]);
+  const [spec, countries] = await Promise.all([
+    getCountrySpec(page.countryCode ?? "AU"),
+    getCountries(),
+  ]);
   return <PageRenderer page={page} spec={spec} countries={countries} />;
 }

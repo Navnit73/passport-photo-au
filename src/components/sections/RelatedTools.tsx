@@ -11,6 +11,7 @@ const clusterLabels: Record<string, string> = {
   licence: "Licence",
   card: "Card",
   family: "Family",
+  international: "International",
   tool: "Photo tool",
 };
 
@@ -25,7 +26,7 @@ export function RelatedTools({ page }: { page: LandingPage }) {
           <div>
             <p className="eyebrow">Keep going</p>
             <h2 id="related-heading" className="mt-3 text-3xl font-semibold tracking-[-0.03em] text-[var(--ink)]">
-              Related Australian photo tools
+              Related photo tools
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-6 text-[var(--muted)]">
@@ -38,7 +39,7 @@ export function RelatedTools({ page }: { page: LandingPage }) {
             <Link
               key={item.slug}
               href={`/${item.slug}`}
-              className="group flex flex-col rounded-[1.35rem] border border-[var(--line)] bg-white/70 p-5 transition-[transform,border-color,background-color] hover:border-[var(--accent)] hover:bg-white"
+              className="group flex flex-col rounded-[1.35rem] bg-white/70 p-5 transition-[transform,border-color,background-color] hover:bg-white"
             >
               <div className="flex items-start justify-between gap-3">
                 <span className="text-[11px] font-semibold text-[var(--accent)]">

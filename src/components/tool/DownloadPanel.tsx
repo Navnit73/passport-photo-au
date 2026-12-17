@@ -1,5 +1,4 @@
-"use client";
-
+import Link from "next/link";
 import { Download, Printer, RotateCcw } from "lucide-react";
 
 import type { AuPhotoSpec, ProcessResult } from "@/lib/photo-types";
@@ -7,7 +6,8 @@ import type { AuPhotoSpec, ProcessResult } from "@/lib/photo-types";
 type Props = {
   result: ProcessResult;
   spec: AuPhotoSpec | null;
-  onReset: () => void;
+  /** Where "New photo" goes: the page the photo was made on. */
+  resetHref: string;
 };
 
 /** Print size in pixels at 300 DPI, from the spec's physical size in millimetres. */
@@ -19,7 +19,7 @@ function getSheetDimensions(spec: AuPhotoSpec | null) {
   };
 }
 
-export function DownloadPanel({ result, spec, onReset }: Props) {
+export function DownloadPanel({ result, spec, resetHref }: Props) {
   const sheet = getSheetDimensions(spec);
   const digitalHref = `/api/photo/download?url=${encodeURIComponent(result.image_url)}`;
   const sheetHref = sheet
@@ -51,15 +51,15 @@ export function DownloadPanel({ result, spec, onReset }: Props) {
           : "The print sheet needs the live spec, which is unavailable right now."}
       </p>
 
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--line)] pt-3">
-        <p className="text-[11px] leading-5 text-[var(--muted)]">
+      <div className="mt-4 flex flex-col items-start gap-1 border-t border-[var(--line)] pt-3 lg:flex-row lg:items-center lg:justify-between lg:gap-4">
+        <p className="min-w-0 text-[11px] leading-5 text-[var(--muted)]">
           Support reference{" "}
           <span className="break-all font-mono text-[var(--ink)]">{result.result_id}</span>
         </p>
-        <button type="button" onClick={onReset} className="btn-ghost -mr-2">
+        <Link href={resetHref} className="btn-ghost -ml-2 shrink-0 lg:ml-0 lg:-mr-2">
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           New photo
-        </button>
+        </Link>
       </div>
     </section>
   );

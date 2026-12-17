@@ -8,7 +8,7 @@ import { trustMetadata } from "@/lib/trust-seo";
 export const metadata: Metadata = trustMetadata({
   title: "Refund policy",
   description:
-    "Passport Photo AU is currently free, so there is no purchase to refund. Read the refund position, the technical-error promise and Australian Consumer Law rights.",
+    "How refunds work for Passport Photo AU photos: the technical-error promise, duplicate charges and your Australian Consumer Law rights.",
   path: "/refund-policy",
   kicker: "Refund policy",
 });
@@ -18,13 +18,14 @@ export default function RefundPolicyPage() {
     <TrustPageShell
       current="/refund-policy"
       title="Refund Policy"
-      intro="The photo tool is free right now. This policy explains the refund position today and how a future paid feature would be handled."
+      intro="This policy explains when we reprocess a photo, when we refund, and the rights you keep under Australian Consumer Law."
     >
-      <h2>Current position</h2>
+      <h2>Pricing</h2>
       <p>
-        Passport Photo AU does not currently charge for its photo tool. You can upload,
-        process and download the digital JPEG and 4 × 6 print sheet without payment or an
-        account. Because no payment is collected, there is no purchase to refund.
+        Passport Photo AU is a paid service. The price is shown on the preview page after your
+        photo is processed, before you download, in Australian dollars (AUD), British pounds
+        (GBP) or US dollars (USD) depending on the country we detect from your connection.
+        There is no account or subscription.
       </p>
 
       <h2>Technical errors</h2>
@@ -37,12 +38,8 @@ export default function RefundPolicyPage() {
         document choice.
       </p>
 
-      <h2>If paid features are introduced</h2>
-      <p>
-        If we introduce a paid feature, prices will be displayed in Australian dollars (AUD)
-        with applicable GST. The checkout will state the price and the feature before you pay.
-        The following will apply unless the checkout says otherwise:
-      </p>
+      <h2>Refunds</h2>
+      <p>The following applies unless the checkout says otherwise:</p>
       <ul>
         <li>A failed or substantially incorrect download will be reprocessed or refunded.</li>
         <li>Duplicate charges caused by a technical fault will be refunded.</li>

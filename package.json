@@ -6,12 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:content": "tsx scripts/check-content.ts",
+    "check:pricing": "tsx scripts/check-pricing.ts"
   },
   "dependencies": {
     "heic-convert": "^2.1.0",
     "heic2any": "^0.0.4",
     "lucide-react": "^1.93.0",
+    "mongodb": "^7.10.1",
     "next": "16.5.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",

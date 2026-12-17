@@ -10,11 +10,11 @@ const copy = {
   },
   timeline: {
     heading: "A straight line from upload to download",
-    intro: "No design choices to make. The AU engine handles the size, crop and checks; you decide which file to save.",
+    intro: "No design choices to make. The photo engine handles the size, crop and checks; you decide which file to save.",
   },
   cards: {
     heading: "Three steps. No studio queue.",
-    intro: "The same product workflow runs for every document on this site, with the live AU spec doing the measuring.",
+    intro: "The same product workflow runs for every document on this site, with the live country spec doing the measuring.",
   },
 };
 
@@ -50,7 +50,7 @@ export function HowItWorks({ page }: { page: LandingPage }) {
                 <span className="absolute -left-[3.05rem] top-0 flex h-9 w-9 items-center justify-center rounded-full border border-[var(--line)] bg-white text-xs font-semibold text-[var(--accent)] sm:-left-[3.8rem]">
                   0{index + 1}
                 </span>
-                <div className="rounded-2xl border border-[var(--line)] bg-white/80 p-4 sm:p-5">
+                <div className="rounded-2xl bg-white/80 p-4 sm:p-5">
                   <h3 className="text-base font-semibold text-[var(--ink)]">{step.title}</h3>
                   <p className="mt-1.5 text-sm leading-6 text-[var(--muted)]">{step.text}</p>
                 </div>
@@ -60,7 +60,7 @@ export function HowItWorks({ page }: { page: LandingPage }) {
         ) : variant === "cards" ? (
           <div className="mt-9 grid gap-4 md:grid-cols-3">
             {page.how.map((step, index) => (
-              <div key={step.title} className="relative overflow-hidden rounded-[1.5rem] border border-[var(--line)] bg-white/80 p-6">
+              <div key={step.title} className="relative overflow-hidden rounded-[1.5rem] bg-white/80 p-6">
                 <span className="text-6xl font-semibold leading-none tracking-[-0.03em] text-[var(--accent-2)]" aria-hidden="true">
                   0{index + 1}
                 </span>
@@ -72,7 +72,7 @@ export function HowItWorks({ page }: { page: LandingPage }) {
         ) : (
           <div className="mt-9 grid gap-4 md:grid-cols-3">
             {page.how.map((step, index) => (
-              <div key={step.title} className="relative rounded-[1.5rem] border border-[var(--line)] bg-white/70 p-5">
+              <div key={step.title} className="relative rounded-[1.5rem] bg-white/70 p-5">
                 <div className="flex items-center gap-2">
                   <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[var(--accent)] text-xs font-semibold text-[var(--on-accent)]">
                     0{index + 1}

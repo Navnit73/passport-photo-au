@@ -8,12 +8,12 @@
 
 :root {
   color-scheme: light;
-  --brand-green: #0b2e25;
-  --brand-green-deep: #071f18;
-  --brand-cream: #f4efe3;
-  --brand-gold: #d7f171;
-  --brand-ink: #14261f;
-  --brand-muted: #5c6b63;
+  --brand-green: #0B1D3A;
+  --brand-green-deep: #061328;
+  --brand-cream: #F6F5F1;
+  --brand-gold: #F2C14E;
+  --brand-ink: #111B2E;
+  --brand-muted: #5B6475;
 }
 
 * {
@@ -45,8 +45,8 @@ p {
 }
 
 ::selection {
-  background: #d7f171;
-  color: #0b2e25;
+  background: #F2C14E;
+  color: #0B1D3A;
 }
 
 :focus-visible {
@@ -67,8 +67,8 @@ p {
   top: -4rem;
   z-index: 100;
   border-radius: 9999px;
-  background: #d7f171;
-  color: #0b2e25;
+  background: #F2C14E;
+  color: #0B1D3A;
   padding: 0.75rem 1.1rem;
   font-size: 0.875rem;
   font-weight: 600;
@@ -84,10 +84,10 @@ p {
 /* ------------------------------------------------------------------ */
 
 .site-page {
-  --paper: #f5f1e6;
-  --ink: #10251e;
-  --accent: #0f5d46;
-  --accent-2: #d9f0b0;
+  --paper: #F6F5F1;
+  --ink: #0F1A2E;
+  --accent: #1A3D8F;
+  --accent-2: #F2C14E;
   --on-accent: #ffffff;
   --soft: color-mix(in oklab, var(--accent) 9%, white);
   --muted: color-mix(in oklab, var(--ink) 64%, var(--paper));
@@ -124,7 +124,6 @@ p {
 .glass-tile {
   border: 1px solid color-mix(in oklab, var(--ink) 14%, transparent);
   background: color-mix(in oklab, white 74%, var(--paper));
-  backdrop-filter: blur(14px);
 }
 
 .glass-tile--dark {
@@ -140,7 +139,8 @@ p {
   .btn-primary,
   .btn-secondary,
   .btn-ghost,
-  .btn-light {
+  .btn-light,
+  .btn-gold {
     display: inline-flex;
     min-height: 2.8rem;
     align-items: center;
@@ -163,7 +163,8 @@ p {
 
   .btn-primary:active,
   .btn-secondary:active,
-  .btn-light:active {
+  .btn-light:active,
+  .btn-gold:active {
     transform: scale(0.98);
   }
 
@@ -202,6 +203,16 @@ p {
     border: 1px solid transparent;
     background: var(--paper);
     color: var(--ink);
+  }
+
+  .btn-gold {
+    border: 1px solid transparent;
+    background: #f2c14e;
+    color: #0b1d3a;
+  }
+
+  .btn-gold:hover {
+    background: #f5cd6a;
   }
 
   .btn-light:hover {
@@ -243,7 +254,7 @@ p {
   padding: 0.55rem 0.75rem;
   font-size: 0.875rem;
   font-weight: 500;
-  color: #edf3e8;
+  color: #EEF2F8;
   transition: background-color 0.15s ease;
 }
 
@@ -268,9 +279,17 @@ details[open] > .nav-summary .nav-chevron {
   width: min(21rem, 82vw);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 1.25rem;
-  background: #0f382d;
+  background: #13284D;
   padding: 0.65rem;
   box-shadow: 0 28px 70px -30px rgba(0, 0, 0, 0.7);
+}
+
+/* bridges the gap under the summary so hover-open doesn't close mid-move */
+.nav-panel::before {
+  content: "";
+  position: absolute;
+  inset: -0.6rem 0 auto 0;
+  height: 0.6rem;
 }
 
 .nav-panel a {
@@ -279,7 +298,7 @@ details[open] > .nav-summary .nav-chevron {
   padding: 0.55rem 0.65rem;
   font-size: 0.8125rem;
   line-height: 1.35;
-  color: #eaf2e3;
+  color: #EEF2F8;
   text-decoration: none;
   transition: background-color 0.15s ease;
 }
@@ -299,7 +318,31 @@ details[open] > .nav-summary .nav-chevron {
   background: #ffffff;
   color: var(--ink);
   padding: clamp(1rem, 3.2vw, 2rem);
-  box-shadow: 0 1px 2px color-mix(in oklab, var(--ink) 8%, transparent);
+  box-shadow:
+    0 1px 2px color-mix(in oklab, var(--ink) 6%, transparent),
+    0 12px 32px -16px color-mix(in oklab, var(--ink) 18%, transparent);
+}
+
+/* Apple-style card: flat white tile, no border, no shadow; inner surfaces are filled, not outlined. */
+.photo-tool--card {
+  border: 0;
+  border-radius: 28px;
+  box-shadow: none;
+}
+
+.photo-tool--card .country-select {
+  border-color: transparent;
+  background-color: var(--paper);
+}
+
+.photo-tool--card .dropzone {
+  border-color: transparent;
+  background-color: var(--paper);
+}
+
+.photo-tool--card .dropzone:hover,
+.photo-tool--card .dropzone[data-active] {
+  border-color: var(--accent);
 }
 
 .photo-tool--editorial {
@@ -419,12 +462,11 @@ details[open] > .nav-summary .nav-chevron {
   display: inline-flex;
   align-items: center;
   border-radius: 9999px;
-  background: rgba(8, 20, 16, 0.7);
+  background: rgba(11, 29, 58, 0.85);
   padding: 0.25rem 0.55rem;
   font-size: 0.6875rem;
   font-weight: 500;
   color: #fff;
-  backdrop-filter: blur(8px);
 }
 
 .print-sheet {
@@ -464,7 +506,7 @@ details[open] > .nav-summary .nav-chevron {
 .legal-prose li {
   font-size: 0.95rem;
   line-height: 1.8;
-  color: #3f4e46;
+  color: #3E4757;
 }
 
 .legal-prose ul,

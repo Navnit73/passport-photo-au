@@ -7,16 +7,10 @@ function clean(value: string | null, fallback: string, max: number) {
   return value.replace(/[<>]/g, "").slice(0, max);
 }
 
-function cleanAccent(value: string | null) {
-  if (!value || !/^[0-9a-f]{6}$/i.test(value)) return "0F5D46";
-  return value;
-}
-
 export function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const title = clean(searchParams.get("title"), "Australian passport photos, made to spec", 86);
   const kicker = clean(searchParams.get("kicker"), "Passport Photo AU", 44);
-  const accent = cleanAccent(searchParams.get("accent"));
 
   return new ImageResponse(
     (
@@ -26,20 +20,12 @@ export function GET(request: Request) {
           height: "100%",
           display: "flex",
           position: "relative",
-          background: "#071F18",
-          color: "#F4EFE3",
+          background: "#0B1D3A",
+          color: "#F6F5F1",
           padding: "64px",
           fontFamily: "sans-serif",
         }}
       >
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            display: "flex",
-            backgroundImage: `radial-gradient(circle at 86% 16%, #${accent} 0, transparent 42%), radial-gradient(circle at 12% 100%, rgba(215,241,113,0.18), transparent 34%)`,
-          }}
-        />
         <div
           style={{
             position: "relative",
@@ -48,7 +34,7 @@ export function GET(request: Request) {
             justifyContent: "space-between",
             width: "100%",
             height: "100%",
-            border: "1px solid rgba(244,239,227,0.2)",
+            border: "1px solid rgba(246,245,241,0.16)",
             borderRadius: "28px",
             padding: "44px",
           }}
@@ -59,23 +45,23 @@ export function GET(request: Request) {
                 width: "62px",
                 height: "62px",
                 borderRadius: "18px",
-                background: "#F4EFE3",
+                background: "#F6F5F1",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                color: "#0B2E25",
+                color: "#0B1D3A",
                 fontSize: "28px",
-                fontWeight: 900,
+                fontWeight: 700,
               }}
             >
               AU
             </div>
             <div style={{ display: "flex", flexDirection: "column" }}>
-              <span style={{ fontSize: "25px", fontWeight: 800, letterSpacing: "-0.01em" }}>
+              <span style={{ fontSize: "25px", fontWeight: 600, letterSpacing: "-0.01em" }}>
                 Passport Photo AU
               </span>
-              <span style={{ fontSize: "13px", letterSpacing: "0.22em", color: "#A9C2AD" }}>
-                AUSTRALIAN PHOTO TOOLS
+              <span style={{ fontSize: "16px", color: "#AEB8C8" }}>
+                Australian passport, visa and ID photos
               </span>
             </div>
           </div>
@@ -84,10 +70,8 @@ export function GET(request: Request) {
             <span
               style={{
                 fontSize: "20px",
-                fontWeight: 700,
-                letterSpacing: "0.13em",
-                color: "#D7F171",
-                textTransform: "uppercase",
+                fontWeight: 500,
+                color: "#F2C14E",
               }}
             >
               {kicker}
@@ -96,8 +80,8 @@ export function GET(request: Request) {
               style={{
                 fontSize: "64px",
                 lineHeight: 1.02,
-                fontWeight: 800,
-                letterSpacing: "-0.045em",
+                fontWeight: 600,
+                letterSpacing: "-0.03em",
               }}
             >
               {title}
@@ -105,18 +89,18 @@ export function GET(request: Request) {
           </div>
 
           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-            <span style={{ fontSize: "22px", color: "#C8D8C1" }}>
+            <span style={{ fontSize: "22px", color: "#C5CEDC" }}>
               Upload · engine checks · JPEG or 4 × 6 print sheet
             </span>
             <span
               style={{
                 display: "flex",
                 padding: "14px 22px",
-                borderRadius: "9999px",
-                background: "#D7F171",
-                color: "#0B2E25",
+                borderRadius: "12px",
+                background: "#F2C14E",
+                color: "#0B1D3A",
                 fontSize: "20px",
-                fontWeight: 800,
+                fontWeight: 600,
               }}
             >
               passport-photo.au

@@ -1,6 +1,6 @@
 import { LazyPhotoStudio } from "@/components/tool/LazyPhotoStudio";
 import type { LandingPage } from "@/content/types";
-import type { AuPhotoSpec, CountryOption } from "@/lib/photo-types";
+import type { CountryOption } from "@/lib/photo-types";
 
 const backgroundByVariant: Record<string, string> = {
   card: "",
@@ -24,11 +24,9 @@ const widthByVariant: Record<string, string> = {
 
 export function ToolSection({
   page,
-  spec,
   countries,
 }: {
   page: LandingPage;
-  spec: AuPhotoSpec | null;
   countries: CountryOption[];
 }) {
   return (
@@ -39,8 +37,8 @@ export function ToolSection({
       <div className="shell">
         <div className={`mx-auto ${widthByVariant[page.tool.variant] ?? "max-w-4xl"}`}>
           <LazyPhotoStudio
-            spec={spec}
             countries={countries}
+            defaultCountry={page.countryCode}
             uploaderHeading={page.tool.heading}
             uploaderSubheading={page.tool.subheading}
             variant={page.tool.variant}

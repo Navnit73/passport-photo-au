@@ -15,13 +15,6 @@ export const licencePages: LandingPage[] = [
     metaDescription:
       "Need a photo for an NSW driver licence? See when a photo-kit photo can be supplied, when Service NSW takes it in branch, and how to prepare the file.",
     ogKicker: "NSW licence photo",
-    theme: {
-      accent: "#7D2A22",
-      accent2: "#F4B3A3",
-      ink: "#2A100D",
-      paper: "#FCF0EC",
-      onAccent: "#FFFFFF",
-    },
     motif: "diagonal",
     sections: ["useCase", "unique", "tool", "how", "specs", "trust", "faq", "related", "final"],
     hero: {
@@ -198,13 +191,6 @@ export const licencePages: LandingPage[] = [
     metaDescription:
       "VicRoads normally takes your licence photo in branch. If you are eligible for a photo kit, prepare the supplied photo to the passport-style standard here.",
     ogKicker: "VIC licence photo",
-    theme: {
-      accent: "#243B6B",
-      accent2: "#CBD8F5",
-      ink: "#0C1730",
-      paper: "#F3F6FD",
-      onAccent: "#FFFFFF",
-    },
     motif: "grid",
     sections: ["useCase", "tool", "specs", "how", "unique", "trust", "faq", "related", "final"],
     hero: {
@@ -381,13 +367,6 @@ export const licencePages: LandingPage[] = [
     metaDescription:
       "Queensland usually takes your licence photo at a TMR centre. If a renewal kit applies, prepare the two supplied photos to the passport-style standard here.",
     ogKicker: "QLD licence photo",
-    theme: {
-      accent: "#6F1D35",
-      accent2: "#F0B9C5",
-      ink: "#2A0D15",
-      paper: "#FBF1F4",
-      onAccent: "#FFFFFF",
-    },
     motif: "wave",
     sections: ["specs", "unique", "tool", "useCase", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -564,13 +543,6 @@ export const licencePages: LandingPage[] = [
     metaDescription:
       "WA licence photos are taken at a DoT centre or agent. If you are eligible for a postal photo kit, prepare the supplied photo here and check the form.",
     ogKicker: "WA licence photo",
-    theme: {
-      accent: "#0B4C63",
-      accent2: "#C7E8F1",
-      ink: "#09212B",
-      paper: "#F1F9FC",
-      onAccent: "#FFFFFF",
-    },
     motif: "rings",
     sections: ["specs", "useCase", "tool", "how", "unique", "trust", "faq", "related", "final"],
     hero: {
@@ -747,13 +719,6 @@ export const licencePages: LandingPage[] = [
     metaDescription:
       "SA driver licence photos are usually taken at a Service SA centre. If you are approved for a photo kit, prepare the supplied photo here before posting it.",
     ogKicker: "SA licence photo",
-    theme: {
-      accent: "#5F4420",
-      accent2: "#EAD1A3",
-      ink: "#251A0A",
-      paper: "#FBF6EA",
-      onAccent: "#FFFFFF",
-    },
     motif: "arc",
     sections: ["useCase", "specs", "unique", "tool", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -930,13 +895,6 @@ export const licencePages: LandingPage[] = [
     metaDescription:
       "Tasmania takes licence photos at service centres. If you renew from interstate or overseas with a photo kit, prepare the supplied photo here.",
     ogKicker: "TAS licence photo",
-    theme: {
-      accent: "#1D4030",
-      accent2: "#CBE6C9",
-      ink: "#0C1F16",
-      paper: "#F4F8F3",
-      onAccent: "#FFFFFF",
-    },
     motif: "dots",
     sections: ["unique", "useCase", "specs", "tool", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -1113,13 +1071,6 @@ export const licencePages: LandingPage[] = [
     metaDescription:
       "Access Canberra takes licence photos at service centres. Online renewals usually reuse the photo on file. See when a new photo is needed and what to prepare.",
     ogKicker: "ACT licence photo",
-    theme: {
-      accent: "#3B1855",
-      accent2: "#DCC6F0",
-      ink: "#180A24",
-      paper: "#F7F2FB",
-      onAccent: "#FFFFFF",
-    },
     motif: "diagonal",
     sections: ["tool", "useCase", "specs", "unique", "how", "trust", "faq", "related", "final"],
     hero: {
@@ -1296,13 +1247,6 @@ export const licencePages: LandingPage[] = [
     metaDescription:
       "NT licence photos are taken at MVR offices or participating Australia Post outlets. See when a new photo is needed and prepare for a supplied-photo form.",
     ogKicker: "NT licence photo",
-    theme: {
-      accent: "#8A4418",
-      accent2: "#F2C39A",
-      ink: "#2A170C",
-      paper: "#FCF3EA",
-      onAccent: "#FFFFFF",
-    },
     motif: "sun",
     sections: ["useCase", "unique", "specs", "how", "tool", "trust", "faq", "related", "final"],
     hero: {

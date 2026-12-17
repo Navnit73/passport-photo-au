@@ -11,13 +11,6 @@ export const cardPages: LandingPage[] = [
     metaDescription:
       "Most Australian proof-of-age cards take the photo at the application centre. Check limited photo-kit routes and prepare a supplied photo only if a form asks.",
     ogKicker: "Proof of Age card photo",
-    theme: {
-      accent: "#4A2C63",
-      accent2: "#E3CCF0",
-      ink: "#1F0F2B",
-      paper: "#F8F2FB",
-      onAccent: "#FFFFFF",
-    },
     motif: "confetti",
     sections: ["unique", "tool", "useCase", "how", "specs", "trust", "faq", "related", "final"],
     hero: {
@@ -196,13 +189,6 @@ export const cardPages: LandingPage[] = [
     metaDescription:
       "Victoria accepts a supplied photo for a Working with Children Check. Prepare a JPG that meets the pixel, background and lighting rules, and see state differences.",
     ogKicker: "WWCC photo",
-    theme: {
-      accent: "#0E4D3C",
-      accent2: "#C8E8DA",
-      ink: "#06211A",
-      paper: "#F2FAF6",
-      onAccent: "#FFFFFF",
-    },
     motif: "grid",
     sections: ["useCase", "unique", "specs", "tool", "trust", "how", "faq", "related", "final"],
     hero: {
@@ -380,13 +366,6 @@ export const cardPages: LandingPage[] = [
     metaDescription:
       "Prepare a passport-quality photo for an ImmiCard application. Upload a clear, unedited portrait, let the AU engine crop it, and download the JPEG you need.",
     ogKicker: "ImmiCard photo",
-    theme: {
-      accent: "#0D5A64",
-      accent2: "#C4E4E9",
-      ink: "#071D23",
-      paper: "#F1F8FA",
-      onAccent: "#FFFFFF",
-    },
     motif: "arc",
     sections: ["tool", "useCase", "specs", "unique", "trust", "how", "faq", "related", "final"],
     hero: {

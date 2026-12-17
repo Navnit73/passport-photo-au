@@ -49,7 +49,7 @@ export function CTASection({ page }: { page: LandingPage }) {
               </div>
               <TrustBadges tone="dark" className="mt-7" />
             </div>
-            <div className="rounded-3xl border border-white/20 bg-white/10 p-6 backdrop-blur-sm">
+            <div className="rounded-3xl bg-white/5 p-6">
               <p className="text-xs font-semibold text-white/65">
                 One upload, two useful files
               </p>
@@ -71,7 +71,7 @@ export function CTASection({ page }: { page: LandingPage }) {
     return (
       <section id="start" className="scroll-mt-24 py-16 sm:py-20">
         <div className="shell">
-          <div className="relative overflow-hidden rounded-[2.25rem] border border-[var(--line)] bg-[var(--ink)] p-7 text-[var(--paper)] sm:p-10">
+          <div className="relative overflow-hidden rounded-[2.25rem] bg-[var(--ink)] p-7 text-[var(--paper)] sm:p-10">
             <div className="relative grid items-center gap-8 lg:grid-cols-[1.1fr_0.9fr]">
               <div>
                 <p className="text-[11px] font-semibold text-[var(--accent-2)]">
@@ -82,7 +82,7 @@ export function CTASection({ page }: { page: LandingPage }) {
                 </h2>
                 <p className="mt-4 max-w-xl text-sm leading-7 text-white/70">{final.body}</p>
               </div>
-              <div className="rounded-2xl border border-white/15 bg-white/10 p-5 backdrop-blur-sm">
+              <div className="rounded-2xl bg-white/5 p-5">
                 <p className="text-sm font-bold">Ready to try it?</p>
                 <p className="mt-2 text-sm leading-6 text-white/65">
                   Nothing is uploaded until you choose a photo. There is no account
@@ -103,7 +103,7 @@ export function CTASection({ page }: { page: LandingPage }) {
   return (
     <section id="start" className="scroll-mt-24 py-16 sm:py-20">
       <div className="shell">
-        <div className="relative overflow-hidden rounded-[2rem] border border-[var(--line)] bg-[var(--soft)] px-6 py-10 text-center sm:px-10">
+        <div className="relative overflow-hidden rounded-[2rem] bg-[var(--soft)] px-6 py-10 text-center sm:px-10">
           <div className="relative">
             <p className="eyebrow justify-center">{final.eyebrow}</p>
             <h2 className="mx-auto mt-3 max-w-3xl text-3xl font-semibold tracking-[-0.025em] text-[var(--ink)] sm:text-4xl">

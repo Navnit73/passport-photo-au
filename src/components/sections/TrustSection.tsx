@@ -34,7 +34,7 @@ export function TrustSection({ page }: { page: LandingPage }) {
     return (
       <section id="trust" aria-labelledby={headingId} className="scroll-mt-24 py-16 sm:py-20">
         <div className="shell">
-          <div className="overflow-hidden rounded-[2rem] border border-[var(--line)] bg-white/75">
+          <div className="overflow-hidden rounded-[2rem] bg-white/75">
             <div className="grid gap-6 border-b border-[var(--line)] bg-[var(--ink)] p-6 text-[var(--paper)] sm:p-8 lg:grid-cols-[1fr_1fr] lg:items-end">
               <div>
                 <p className="text-[11px] font-semibold text-[var(--accent-2)]">
@@ -85,7 +85,7 @@ export function TrustSection({ page }: { page: LandingPage }) {
             </h2>
             <p className="mt-5 text-base leading-8 text-[var(--muted)]">{trust.acceptanceText}</p>
           </div>
-          <div className="mx-auto mt-9 max-w-4xl overflow-hidden rounded-[1.75rem] border border-[var(--line)] bg-white/75">
+          <div className="mx-auto mt-9 max-w-4xl overflow-hidden rounded-[1.75rem] bg-white/75">
             {items.map(({ key, label, Icon }) => (
               <div
                 key={key}
@@ -126,7 +126,7 @@ export function TrustSection({ page }: { page: LandingPage }) {
         </div>
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {items.map(({ key, label, Icon }) => (
-            <div key={key} className="rounded-[1.4rem] border border-[var(--line)] bg-white/75 p-5">
+            <div key={key} className="rounded-[1.4rem] bg-white/75 p-5">
               <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[var(--soft)] text-[var(--accent)]">
                 <Icon className="h-5 w-5" aria-hidden="true" />
               </span>

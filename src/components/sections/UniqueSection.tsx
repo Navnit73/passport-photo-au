@@ -62,7 +62,7 @@ function FeatureItem({ item, compact = false }: { item: UniqueItem; compact?: bo
     return (
       <Link
         href={item.href}
-        className="group block rounded-2xl border border-[var(--line)] bg-white/75 p-5 transition-[border-color,transform,background-color] hover:border-[var(--accent)] hover:bg-white"
+        className="group block rounded-2xl bg-white/75 p-5 transition-[border-color,transform,background-color] hover:bg-white"
       >
         {inner}
       </Link>
@@ -70,7 +70,7 @@ function FeatureItem({ item, compact = false }: { item: UniqueItem; compact?: bo
   }
 
   return (
-    <div className={`rounded-2xl border border-[var(--line)] bg-white/75 ${compact ? "p-4" : "p-5"}`}>
+    <div className={`rounded-2xl bg-white/75 ${compact ? "p-4" : "p-5"}`}>
       {inner}
     </div>
   );
@@ -78,7 +78,7 @@ function FeatureItem({ item, compact = false }: { item: UniqueItem; compact?: bo
 
 function Aside({ data }: { data: NonNullable<LandingPage["unique"]["aside"]> }) {
   return (
-    <div className="rounded-[1.5rem] border border-[var(--line)] bg-[var(--ink)] p-5 text-[var(--paper)] sm:p-6">
+    <div className="rounded-[1.5rem] bg-[var(--ink)] p-5 text-[var(--paper)] sm:p-6">
       <div className="flex items-center gap-2 text-[11px] font-semibold text-[var(--accent-2)]">
         <Info className="h-4 w-4" aria-hidden="true" />
         {data.title}
@@ -110,7 +110,7 @@ function Visual({
 
   if (kind === "printSheet") {
     return (
-      <div className="rounded-[1.5rem] border border-[var(--line)] bg-white p-4 shadow-[0_28px_60px_-40px_rgba(0,0,0,0.55)]">
+      <div className="rounded-[1.5rem] bg-white p-4">
         <div className="mb-3 flex items-center justify-between text-[11px] font-semibold text-[var(--muted)]">
           <span>4 × 6 in</span>
           <span>300 DPI</span>
@@ -142,7 +142,7 @@ function Visual({
       ? `${spec.digital_requirements.required_resolution_px.width} × ${spec.digital_requirements.required_resolution_px.height}`
       : "413 × 531";
     return (
-      <div className="rounded-[1.5rem] border border-[var(--line)] bg-white/80 p-5">
+      <div className="rounded-[1.5rem] bg-white/80 p-5">
         <div className="flex items-stretch gap-3">
           <div className="flex w-8 flex-col items-center justify-between py-2 text-[11px] font-semibold text-[var(--accent)]">
             <span>{height} mm</span>
@@ -180,7 +180,7 @@ function Visual({
 
   if (kind === "background") {
     return (
-      <div className="rounded-[1.5rem] border border-[var(--line)] bg-white/80 p-5">
+      <div className="rounded-[1.5rem] bg-white/80 p-5">
         <p className="text-[11px] font-semibold text-[var(--muted)]">
           The background rule, visually
         </p>
@@ -218,7 +218,7 @@ function Visual({
         />
         <span className="demo-badge absolute left-3 top-3">Demo photo</span>
       </div>
-      <div className="absolute -bottom-3 -right-2 max-w-[11rem] rounded-2xl border border-[var(--line)] bg-white p-3 shadow-lg sm:-right-5">
+      <div className="absolute -bottom-3 -right-2 max-w-[11rem] rounded-2xl bg-white p-3 sm:-right-5">
         <p className="text-[11px] font-semibold text-[var(--accent)]">
           {page.hero.eyebrow}
         </p>
@@ -282,7 +282,7 @@ export function UniqueSection({
           {heading}
           <div className="mt-8 grid gap-3 md:grid-cols-2 xl:grid-cols-4">
             {data.items.map((item, index) => (
-              <div key={item.title} className="rounded-[1.35rem] border border-[var(--line)] bg-white/75 p-5">
+              <div key={item.title} className="rounded-[1.35rem] bg-white/75 p-5">
                 <span className="text-xs font-semibold text-[var(--accent)]">
                   {String(index + 1).padStart(2, "0")}
                 </span>

@@ -71,8 +71,8 @@ export async function GET(request: Request) {
 
     const overlay = Buffer.from(
       `<svg width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" xmlns="http://www.w3.org/2000/svg">
-        <g fill="none" stroke="#1c2924" stroke-opacity="0.45" stroke-width="2">${marks.join("")}</g>
-        <text x="${SHEET_WIDTH / 2}" y="${SHEET_HEIGHT - 66}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c2924">${
+        <g fill="none" stroke="#1B2333" stroke-opacity="0.45" stroke-width="2">${marks.join("")}</g>
+        <text x="${SHEET_WIDTH / 2}" y="${SHEET_HEIGHT - 66}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1B2333">${
           `Photo size: ${Math.round((width / 300) * 25.4)} x ${Math.round((height / 300) * 25.4)} mm`
         }</text>
         <text x="${SHEET_WIDTH / 2}" y="${SHEET_HEIGHT - 30}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#56645e">Print at 100% on 4 x 6 in paper • 300 DPI • passport-photo.au</text>

@@ -144,7 +144,7 @@ function SplitHero({ page, spec }: HeroProps) {
 
   return (
     <section aria-labelledby="page-title" className="relative overflow-hidden">
-      <div className="shell relative grid gap-10 py-14 sm:py-20 lg:grid-cols-[1.06fr_0.94fr] lg:items-center lg:gap-14">
+      <div className="shell relative grid gap-10 py-12 sm:py-16 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-center lg:gap-16 xl:grid-cols-[minmax(0,1fr)_24rem]">
         <div>
           <p className="eyebrow">{hero.eyebrow}</p>
           <h1
@@ -161,17 +161,13 @@ function SplitHero({ page, spec }: HeroProps) {
           <SpecChips chips={hero.chips} spec={spec} className="mt-8 max-w-xl" />
         </div>
 
-        <div className="relative mx-auto w-full max-w-[27rem] lg:max-w-none">
-          <div
-            aria-hidden="true"
-            className="absolute -inset-5 rounded-[2.75rem] border border-[var(--accent)]/25"
-          />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[2.25rem] border border-[var(--line)] bg-[var(--soft)] shadow-[0_36px_90px_-46px_rgba(0,0,0,0.45)]">
-            <Photo name={hero.photo} priority sizes="(max-width: 768px) 88vw, 40vw" />
+        <div className="relative mx-auto w-full max-w-[18rem] sm:max-w-[20rem] lg:max-w-none">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--soft)] shadow-[0_24px_60px_-40px_rgba(0,0,0,0.45)]">
+            <Photo name={hero.photo} priority sizes="(max-width: 1024px) 320px, 384px" />
             <DemoTag label={hasSecond ? "Original" : "Demo photo"} />
             {hasSecond ? (
               <>
-                <div className="absolute bottom-4 left-4 aspect-[4/5] w-28 overflow-hidden rounded-2xl border-4 border-white shadow-xl sm:w-32">
+                <div className="absolute bottom-3 left-3 aspect-[4/5] w-20 overflow-hidden rounded-xl border-4 border-white shadow-xl sm:w-24">
                   <Photo name={hero.photoSecondary!} sizes="130px" alt="Demo image showing the processed or alternate result" />
                   <span className="absolute inset-x-0 bottom-0 bg-[var(--accent)] px-2 py-1 text-center text-[11px] font-bold text-[var(--on-accent)]">
                     Engine view
@@ -179,7 +175,7 @@ function SplitHero({ page, spec }: HeroProps) {
                 </div>
               </>
             ) : (
-              <div className="absolute right-4 top-4 max-w-[10rem] rounded-2xl border border-white/60 bg-white/85 p-3 text-[11px] leading-4 text-[var(--ink)] shadow-lg backdrop-blur">
+              <div className="absolute right-3 top-3 max-w-[9rem] rounded-xl bg-white p-3 text-[11px] leading-4 text-[var(--ink)]">
                 <ScanFace className="mb-1 h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
                 <span className="font-bold">Face-based crop</span>
                 <br />
@@ -188,7 +184,7 @@ function SplitHero({ page, spec }: HeroProps) {
             )}
           </div>
           {!hasSecond ? (
-            <div className="absolute -bottom-5 -left-4 hidden rounded-2xl border border-[var(--line)] bg-white p-3.5 shadow-xl sm:block">
+            <div className="absolute -bottom-5 -left-4 hidden rounded-2xl bg-white p-3.5 sm:block">
               <p className="text-[11px] font-semibold text-[var(--muted)]">
                 AU output
               </p>
@@ -255,7 +251,7 @@ function TicketHero({ page, spec }: HeroProps) {
   return (
     <section aria-labelledby="page-title" className="relative overflow-hidden">
       <div className="shell relative py-14 sm:py-20">
-        <div className="ticket-card relative mx-auto max-w-5xl rounded-[2.4rem] border-2 border-[var(--ink)] bg-white p-4 shadow-[0_35px_80px_-45px_rgba(0,0,0,0.45)] sm:p-7">
+        <div className="ticket-card relative mx-auto max-w-5xl rounded-[2.4rem] bg-white p-4 sm:p-7">
           <div className="flex items-center justify-between gap-4 border-b-2 border-dashed border-[var(--ink)]/25 pb-4 text-[11px] font-semibold text-[var(--muted)]">
             <span>Australian photo ticket</span>
             <span className="text-[var(--accent)]">{hero.stamp ?? "AU"}</span>
@@ -325,7 +321,7 @@ function PassportHero({ page, spec }: HeroProps) {
             <div className="pointer-events-none absolute inset-3 rounded-l-[0.9rem] rounded-r-[2rem] border border-white/10" aria-hidden="true" />
           </div>
           <span className="demo-badge absolute left-6 top-16">Demo photo</span>
-          <div className="absolute -bottom-5 -right-5 rounded-2xl border border-[var(--line)] bg-white px-4 py-3 shadow-xl">
+          <div className="absolute -bottom-5 -right-5 rounded-2xl bg-white px-4 py-3">
             <p className="text-[11px] font-semibold text-[var(--muted)]">
               Engine output
             </p>
@@ -397,7 +393,7 @@ function CameraHero({ page, spec }: HeroProps) {
             <span className="viewfinder-corner bottom-4 left-4 border-b-2 border-l-2" aria-hidden="true" />
             <span className="viewfinder-corner bottom-4 right-4 border-b-2 border-r-2" aria-hidden="true" />
           </div>
-          <div className="absolute -bottom-6 -left-5 hidden max-w-[12rem] rounded-2xl border border-white/15 bg-[#0B1D16] p-4 shadow-2xl sm:block">
+          <div className="absolute -bottom-6 -left-5 hidden max-w-[12rem] rounded-2xl bg-[#0B1D16] p-4 sm:block">
             <p className="text-[11px] font-semibold text-[var(--accent-2)]">
               Studio-dark, still private
             </p>
@@ -521,7 +517,7 @@ function PlayfulHero({ page, spec }: HeroProps) {
               <Photo name={hero.photoSecondary} sizes="150px" alt="Demo image of an older child used on the baby passport page" />
             </div>
           ) : null}
-          <div className="absolute -right-2 top-6 rounded-2xl border border-[var(--line)] bg-white px-3 py-2 text-center shadow-lg">
+          <div className="absolute -right-2 top-6 rounded-2xl bg-white px-3 py-2 text-center">
             <p className="text-[11px] font-semibold text-[var(--muted)]">
               No other person
             </p>
@@ -559,9 +555,9 @@ function DocumentHero({ page, spec }: HeroProps) {
         <div className="relative mx-auto w-full max-w-md">
           <div
             aria-hidden="true"
-            className="absolute -inset-4 rounded-[1.8rem] border border-[var(--ink)]/15 bg-white/40"
+            className="absolute -inset-4 rounded-[1.8rem] bg-white/40"
           />
-          <div className="relative rounded-[1.25rem] border border-[var(--line)] bg-white p-5 shadow-[0_35px_80px_-44px_rgba(0,0,0,0.5)] sm:p-6">
+          <div className="relative rounded-[1.25rem] bg-white p-5 sm:p-6">
             <div className="flex items-start justify-between gap-4 border-b border-[var(--line)] pb-4">
               <div>
                 <p className="text-[11px] font-semibold text-[var(--muted)]">
@@ -703,13 +699,13 @@ function StampHero({ page, spec }: HeroProps) {
               </div>
             </div>
           </div>
-          <div className="photo-stamp stamp-circle absolute right-0 top-6 flex h-28 w-28 flex-col items-center justify-center rounded-full bg-white/80 text-center text-[11px] font-semibold leading-4 backdrop-blur sm:h-32 sm:w-32">
+          <div className="photo-stamp stamp-circle absolute right-0 top-6 flex h-28 w-28 flex-col items-center justify-center rounded-full bg-white text-center text-[11px] font-semibold leading-4 sm:h-32 sm:w-32">
             <span>Australia</span>
             <span className="text-sm">Photo</span>
             <span>Checked</span>
             <span className="mt-1 h-px w-8 bg-current" aria-hidden="true" />
           </div>
-          <span className="absolute -bottom-1 -left-3 rounded-2xl border border-[var(--line)] bg-[var(--paper)] px-3 py-2 text-[11px] font-semibold text-[var(--muted)] shadow-sm">
+          <span className="absolute -bottom-1 -left-3 rounded-2xl bg-[var(--paper)] px-3 py-2 text-[11px] font-semibold text-[var(--muted)]">
             Demo · not a stamp
           </span>
         </div>
@@ -758,7 +754,7 @@ function FrameHero({ page, spec }: HeroProps) {
   return (
     <section aria-labelledby="page-title" className="relative overflow-hidden">
       <div className="shell relative py-12 sm:py-16 lg:py-20">
-        <div className="overflow-hidden rounded-[1.6rem] border border-[var(--ink)]/15 bg-white shadow-[0_35px_80px_-44px_rgba(0,0,0,0.5)]">
+        <div className="overflow-hidden rounded-[1.6rem] bg-white">
           <div className="flex items-center gap-3 border-b border-white/10 bg-[var(--ink)] px-4 py-3">
             <div className="flex gap-1.5" aria-hidden="true">
               <span className="h-2.5 w-2.5 rounded-full bg-[#E78A7A]" />
@@ -766,7 +762,7 @@ function FrameHero({ page, spec }: HeroProps) {
               <span className="h-2.5 w-2.5 rounded-full bg-[#96C48A]" />
             </div>
             <div className="mx-auto flex w-full max-w-md items-center justify-center gap-2 rounded-lg bg-white/10 px-3 py-1.5 text-[11px] text-white/60">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#D7F171]" aria-hidden="true" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#F2C14E]" aria-hidden="true" />
               {path}
             </div>
             <span className="hidden text-[11px] font-bold text-white/35 sm:block">
@@ -791,7 +787,7 @@ function FrameHero({ page, spec }: HeroProps) {
             <div className="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden rounded-[1.5rem] border border-[var(--line)] bg-[var(--soft)]">
               <Photo name={hero.photo} priority sizes="(max-width: 1024px) 70vw, 36vw" />
               <DemoTag />
-              <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-white/50 bg-white/85 px-3 py-2 text-[11px] font-bold text-[var(--ink)] shadow-lg backdrop-blur">
+              <div className="absolute inset-x-4 bottom-4 rounded-2xl bg-white px-3 py-2 text-[11px] font-bold text-[var(--ink)]">
                 <span className="flex items-center gap-1.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent)]" aria-hidden="true" />
                   Processed output · {resolveSpecText("{pixels}", spec)} JPEG
@@ -858,7 +854,7 @@ function PhoneHero({ page, spec }: HeroProps) {
               </div>
             </div>
           </div>
-          <div className="absolute -bottom-2 -left-6 hidden rounded-2xl border border-[var(--line)] bg-white px-3 py-2 shadow-xl sm:block">
+          <div className="absolute -bottom-2 -left-6 hidden rounded-2xl bg-white px-3 py-2 sm:block">
             <p className="text-[11px] font-semibold text-[var(--muted)]">
               Camera or camera roll
             </p>

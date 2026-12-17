@@ -8,10 +8,10 @@ import { legalLinks, trustPageLinks, business, site, siteUrl } from "@/lib/site"
 import { breadcrumbSchema } from "@/lib/schema";
 
 const trustTheme = {
-  "--paper": "#F4EFE3",
-  "--ink": "#10251E",
-  "--accent": "#0F5D46",
-  "--accent-2": "#D7F171",
+  "--paper": "#F6F5F1",
+  "--ink": "#0F1A2E",
+  "--accent": "#1A3D8F",
+  "--accent-2": "#F2C14E",
   "--on-accent": "#FFFFFF",
 } as CSSProperties;
 
@@ -43,15 +43,15 @@ export function TrustPageShell({
   return (
     <div className="site-page" style={trustTheme}>
       <Breadcrumbs label={title} />
-      <section className="bg-[#0B2E25] text-[#F4EFE3]">
+      <section className="bg-[#0B1D3A] text-[#F6F5F1]">
         <div className="shell py-12 sm:py-16">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
             <div className="max-w-3xl">
-              <p className="inline-flex items-center gap-2 text-[11px] font-semibold text-[#D7F171]">
+              <p className="inline-flex items-center gap-2 text-[11px] font-semibold text-[#F2C14E]">
                 <ShieldCheck className="h-4 w-4" aria-hidden="true" />
                 Trust &amp; transparency
               </p>
-              <h1 className="mt-4 text-4xl font-semibold tracking-[-0.03em] text-[#F7F1E5] sm:text-5xl">
+              <h1 className="mt-4 text-4xl font-semibold tracking-[-0.03em] text-[#F8F7F3] sm:text-5xl">
                 {title}
               </h1>
               <p className="mt-4 max-w-2xl text-base leading-7 text-white/65">{intro}</p>
@@ -79,29 +79,29 @@ export function TrustPageShell({
                   aria-current={active ? "page" : undefined}
                   className={`flex shrink-0 items-center justify-between gap-2 rounded-full px-3.5 py-2 text-xs font-bold transition-colors lg:rounded-xl lg:px-3 ${
                     active
-                      ? "bg-[#0B2E25] text-[#F4EFE3]"
-                      : "border border-[#14261f]/10 bg-white/60 text-[#4A5B51] hover:border-[#0F5D46]/40 hover:text-[#0F5D46]"
+                      ? "bg-[#0B1D3A] text-[#F6F5F1]"
+                      : "border border-[#111B2E]/10 bg-white/60 text-[#4A5B51] hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
                   }`}
                 >
                   {link.label}
                   <ChevronRight
-                    className={`hidden h-3.5 w-3.5 lg:block ${active ? "text-[#D7F171]" : "text-current opacity-40"}`}
+                    className={`hidden h-3.5 w-3.5 lg:block ${active ? "text-[#F2C14E]" : "text-current opacity-40"}`}
                     aria-hidden="true"
                   />
                 </Link>
               );
             })}
           </nav>
-          <div className="mt-6 hidden rounded-2xl border border-[#14261f]/10 bg-white/60 p-4 lg:block">
-            <p className="text-[11px] font-semibold text-[#5C6B63]">
+          <div className="mt-6 hidden rounded-2xl bg-white/60 p-4 lg:block">
+            <p className="text-[11px] font-semibold text-[#5B6475]">
               Need a hand?
             </p>
-            <p className="mt-2 text-xs leading-5 text-[#5C6B63]">
+            <p className="mt-2 text-xs leading-5 text-[#5B6475]">
               Email us and include the page URL and result ID where relevant.
             </p>
             <a
               href={`mailto:${business.email}`}
-              className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#0F5D46] underline underline-offset-4"
+              className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#1A3D8F] underline underline-offset-4"
             >
               <Mail className="h-3.5 w-3.5" aria-hidden="true" />
               {business.email}
@@ -110,15 +110,15 @@ export function TrustPageShell({
         </aside>
 
         <div className={`min-w-0 ${wide ? "max-w-5xl" : "max-w-3xl"}`}>
-          <div className={`rounded-[1.75rem] border border-[#14261f]/10 bg-white/75 p-5 sm:p-8 lg:p-10 ${prose ? "legal-prose" : ""}`}>
+          <div className={`rounded-[1.75rem] bg-white p-5 sm:p-8 lg:p-10 ${prose ? "legal-prose" : ""}`}>
             {children}
           </div>
-          <div className="mt-5 flex flex-col gap-2 text-xs leading-5 text-[#5C6B63] sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-5 flex flex-col gap-2 text-xs leading-5 text-[#5B6475] sm:flex-row sm:items-center sm:justify-between">
             <p>
               {site.name} is independent of the Australian Government. We do not provide
               migration, legal or document-verification advice.
             </p>
-            <Link href="/contact" className="font-bold text-[#0F5D46] underline underline-offset-4">
+            <Link href="/contact" className="font-bold text-[#1A3D8F] underline underline-offset-4">
               Contact us
             </Link>
           </div>
