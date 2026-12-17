@@ -47,16 +47,16 @@ export default async function PreviewPage({ params }: PageProps<"/preview/[id]">
 
   return (
     <Shell>
-      <PreviewResult id={id} price={price} imageUrl={urls.image} previewUrl={urls.preview} />
+      <PreviewResult id={id} price={price} imageUrl={urls.image} />
     </Shell>
   );
 }
 
 function Shell({ children }: { children: React.ReactNode }) {
   return (
-    <div className="site-page">
-      <div className="shell py-10 sm:py-14">
-        <div className="mx-auto max-w-4xl">{children}</div>
+    <div className="apple-page">
+      <div className="shell py-5 sm:py-8">
+        <div className="mx-auto max-w-6xl">{children}</div>
       </div>
     </div>
   );

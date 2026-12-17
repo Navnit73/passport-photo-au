@@ -13,7 +13,6 @@ type Props = {
   full?: { result: ProcessResult; spec: AuPhotoSpec | null; returnTo: string };
   /** Without a record, only the Cloudinary image is known. */
   imageUrl?: string;
-  previewUrl?: string;
 };
 
 const downloadHref = (url: string) => `/api/photo/download?url=${encodeURIComponent(url)}`;
@@ -31,46 +30,61 @@ function sizeOf(dimensions: string) {
   return match ? { width: Number(match[1]), height: Number(match[2]) } : { width: 413, height: 531 };
 }
 
-function Layout({ meta, image, children }: { meta: string | null; image: ReactNode; children: ReactNode }) {
+/**
+ * Built so the photo and the download button are both on screen without scrolling:
+ * the photo's height is capped to the viewport, and the buy panel sits right under it (phone) or beside it.
+ */
+function Layout({
+  src,
+  size,
+  status,
+  children,
+}: {
+  src: string;
+  size: { width: number; height: number };
+  status: ReactNode;
+  children: ReactNode;
+}) {
   return (
-    <div>
-      <h1 className="text-2xl font-semibold tracking-tight text-[var(--ink)] sm:text-3xl">
-        Your photo is ready
-      </h1>
-      {meta ? (
-        <p className="mt-2 font-mono text-xs tabular-nums text-[var(--muted)]">{meta}</p>
-      ) : null}
-      <div className="mt-8 grid gap-8 md:grid-cols-2 md:items-start md:gap-10">
-        <figure className="mx-auto w-full max-w-sm overflow-hidden rounded-2xl border border-[var(--line)] bg-white md:max-w-none">
-          {image}
-        </figure>
-        <div className="flex min-w-0 flex-col gap-5">{children}</div>
-      </div>
+    <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] md:items-start md:gap-x-8">
+      <header className="md:col-span-2">
+        <h1 className="text-[26px] font-semibold leading-tight tracking-[-0.02em] text-[var(--ink)] sm:text-[32px]">
+          Your photo is ready
+        </h1>
+        <div className="mt-1.5">{status}</div>
+      </header>
+      <figure className="flex min-w-0 justify-center rounded-[21px] bg-white p-4 sm:p-6">
+          <Image
+            src={src}
+            alt="Your processed passport photo"
+            {...size}
+            unoptimized
+            priority
+            className="h-[min(38svh,340px)] w-auto rounded-md shadow-[0_1px_3px_rgba(0,0,0,0.12)] md:h-[min(60svh,540px)]"
+          />
+      </figure>
+      <div className="flex min-w-0 flex-col gap-4">{children}</div>
     </div>
   );
 }
 
-export function PreviewResult({ id, price, full, imageUrl = "", previewUrl = "" }: Props) {
+export function PreviewResult({ id, price, full, imageUrl = "" }: Props) {
   if (full) {
     const { result, spec, returnTo } = full;
     const sheet = sheetHref(result.image_url, spec);
     const dims = result.dimensions.replace("x", " × ");
     return (
       <Layout
-        meta={`${spec ? `${spec.country.name} passport · ` : ""}${dims} px · ${result.format.toUpperCase()} · ${result.size_kb} KB`}
-        image={
-          // The preview is an annotated guide with its own ratio; h-auto keeps it.
-          <Image
-            src={result.preview_url || result.image_url}
-            alt="Your processed passport photo with its measured size guides"
-            {...sizeOf(result.dimensions)}
-            unoptimized
-            priority
-            className="h-auto w-full"
+        src={result.image_url}
+        size={sizeOf(result.dimensions)}
+        status={
+          <CheckStatus
+            result={result}
+            spec={spec}
+            meta={`${spec ? `${spec.country.name} passport · ` : ""}${dims} px`}
           />
         }
       >
-        <CheckStatus result={result} spec={spec} />
         <DownloadPanel
           title={sheet ? "Digital photo and print sheet" : "Digital photo"}
           price={price}
@@ -91,25 +105,16 @@ export function PreviewResult({ id, price, full, imageUrl = "", previewUrl = "" 
 
   return (
     <Layout
-      meta={null}
-      image={
-        <Image
-          src={previewUrl}
-          alt="Your processed passport photo with its measured size guides"
-          width={1026}
-          height={1040}
-          unoptimized
-          priority
-          className="h-auto w-full"
-        />
-      }
+      src={imageUrl}
+      size={{ width: 413, height: 531 }}
+      status={<p className="text-[15px] text-[var(--muted)]">Measured checks are unavailable for this photo</p>}
     >
       <DownloadPanel
         title="Digital photo"
         price={price}
         photoHref={downloadHref(imageUrl)}
         sheetHref={null}
-        note="A JPEG for online forms. The measured checks for this photo are unavailable."
+        note="A JPEG for online forms."
         resultId={id}
         resetHref="/"
       />
