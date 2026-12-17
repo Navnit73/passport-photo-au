@@ -55,7 +55,9 @@ export default async function PreviewPage({ params }: PageProps<"/preview/[id]">
 function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="site-page">
-      <div className="shell max-w-5xl py-10 sm:py-14">{children}</div>
+      <div className="shell py-10 sm:py-14">
+        <div className="mx-auto max-w-4xl">{children}</div>
+      </div>
     </div>
   );
 }
