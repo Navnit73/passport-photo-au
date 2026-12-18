@@ -8,18 +8,24 @@ import { resolveSpecText } from "@/lib/spec-format";
 /** Before → after example shown under hero copy (home page and tool heroes). */
 export function SampleResult({ spec, className = "" }: { spec: AuPhotoSpec | null; className?: string }) {
   return (
-    <figure className={`hidden flex-wrap items-center gap-6 sm:flex ${className}`}>
-      <div className="relative h-[9.9rem] w-[9.9rem] shrink-0 overflow-hidden rounded-xl">
-        <Image src={sampleBefore.src} alt={sampleBefore.alt} fill sizes="158px" className="object-cover" />
+    <figure className={`flex flex-wrap items-center gap-3 sm:gap-6 ${className}`}>
+      <div className="relative h-[6.5rem] w-[6.5rem] shrink-0 overflow-hidden rounded-xl sm:h-[9.9rem] sm:w-[9.9rem]">
+        <Image
+          src={sampleBefore.src}
+          alt={sampleBefore.alt}
+          fill
+          sizes="(min-width: 640px) 158px, 104px"
+          className="object-cover"
+        />
       </div>
       <ArrowRight className="h-5 w-5 shrink-0 text-[var(--muted)]" aria-hidden="true" />
-      <div className="relative h-[17.6rem] w-[17.6rem] shrink-0">
+      <div className="relative h-[11rem] w-[11rem] shrink-0 sm:h-[17.6rem] sm:w-[17.6rem]">
         <Image
           src={sampleAfter.src}
           alt={sampleAfter.alt}
           fill
           priority
-          sizes="282px"
+          sizes="(min-width: 640px) 282px, 176px"
           className="object-contain mix-blend-multiply"
         />
       </div>
