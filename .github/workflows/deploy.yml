@@ -1,0 +1,59 @@
+name: Deploy to VPS
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: ausipix-production
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy to VPS
+        uses: appleboy/ssh-action@v1.2.2
+        with:
+          host: ${{ secrets.HOST }}
+          username: ${{ secrets.USERNAME }}
+          key: ${{ secrets.SSH_KEY }}
+          script_stop: true
+          script: |
+            set -e
+            export COREPACK_ENABLE_DOWNLOAD_PROMPT=0
+
+            echo "📂 Go to project"
+            cd ~/apps/ausipix
+
+            echo "📥 Pull latest code"
+            git fetch origin
+            git reset --hard origin/main
+
+            echo "📦 Install dependencies"
+            corepack pnpm install --frozen-lockfile
+
+            echo "🏗️ Build Next.js"
+            corepack pnpm run build
+
+            echo "✅ Verify production build"
+            test -f .next/BUILD_ID
+
+            echo "🔄 Start or reload PM2 (ausipix on port 3007)"
+            pm2 startOrReload ecosystem.config.cjs --update-env
+            pm2 save
+
+            echo "🌐 Verify application"
+            for i in $(seq 1 15); do
+              if curl --fail --silent --output /dev/null http://127.0.0.1:3007; then
+                echo "✅ Deployment successful"
+                exit 0
+              fi
+              sleep 2
+            done
+            echo "❌ App did not respond on port 3007"
+            pm2 logs ausipix --lines 40 --nostream || true
+            exit 1
