@@ -1,4 +1,7 @@
 /** Layout for a 4 x 6 inch, 300 DPI print sheet: photos edge to edge, one dashed cut line per shared edge. */
+import sharp from "sharp";
+
+type CompositeInput = Parameters<ReturnType<typeof sharp>["composite"]>[0];
 
 export const SHEET_DPI = 300;
 const SHEET_SHORT = 1200; // 4 in
@@ -61,4 +64,49 @@ export function sizeLabel(photoW: number, photoH: number) {
   const hIn = photoH / SHEET_DPI;
   const quarter = (n: number) => Math.abs(n * 4 - Math.round(n * 4)) < 0.02;
   return quarter(wIn) && quarter(hIn) ? `${mm} (${trim(wIn)} × ${trim(hIn)} in)` : mm;
+}
+
+export function clampSheetDim(value: number, fallback: number, min: number, max: number) {
+  if (!Number.isFinite(value)) return fallback;
+  return Math.max(min, Math.min(max, Math.round(value)));
+}
+
+/** Compose a 4x6 inch, 300 DPI print sheet JPEG with cut guides on every photo edge. */
+export async function renderPrintSheet(
+  photoBytes: Buffer,
+  rawWidth: number,
+  rawHeight: number,
+): Promise<Buffer> {
+  const width = clampSheetDim(rawWidth, 413, 200, 1100);
+  const height = clampSheetDim(rawHeight, 531, 200, 1600);
+
+  const photo = await sharp(photoBytes)
+    .resize(width, height, { fit: "cover" })
+    .jpeg({ quality: 95 })
+    .toBuffer();
+
+  const layout = layoutSheet(width, height);
+  const composites: CompositeInput = layout.slots.map((slot) => ({ input: photo, ...slot }));
+
+  const overlay = Buffer.from(
+    `<svg width="${layout.width}" height="${layout.height}" xmlns="http://www.w3.org/2000/svg">
+      <g fill="none" stroke="#A3ABBD" stroke-width="2" stroke-dasharray="8 6"><path d="${layout.cuts.join("")}" /></g>
+      <text x="${layout.width / 2}" y="${layout.footerY}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#8A93A6">4 × 6 in (10 × 15 cm) · 300 DPI · ${sizeLabel(width, height)} (${layout.slots.length} ${layout.slots.length === 1 ? "photo" : "photos"}) · Print at 100% scale</text>
+    </svg>`,
+  );
+
+  composites.push({ input: overlay, left: 0, top: 0 });
+
+  return sharp({
+    create: {
+      width: layout.width,
+      height: layout.height,
+      channels: 3,
+      background: "#ffffff",
+    },
+  })
+    .composite(composites)
+    .withMetadata({ density: SHEET_DPI })
+    .jpeg({ quality: 95 })
+    .toBuffer();
 }
