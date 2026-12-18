@@ -69,7 +69,7 @@ function Layout({
           priority
           draggable={paid}
           onContextMenu={paid ? undefined : (e) => e.preventDefault()}
-          className={`h-[min(38svh,340px)] w-auto rounded-md shadow-[0_1px_3px_rgba(0,0,0,0.12)] md:h-[min(60svh,540px)] ${
+          className={`h-[min(38svh,340px)] w-auto md:h-[min(60svh,540px)] ${
             paid ? "" : "select-none"
           }`}
         />

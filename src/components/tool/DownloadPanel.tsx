@@ -250,8 +250,8 @@ export function DownloadPanel({
               Email for your files &amp; receipt
             </label>
             <div
-              className={`mt-1.5 flex items-center gap-2 rounded-xl border bg-white px-3 transition-colors focus-within:border-[#0b1d3a] ${
-                emailTouched && !emailValid ? "border-[#d70015]" : "border-[var(--line)]"
+              className={`mt-1.5 flex items-center gap-2 rounded-xl border bg-white px-3 transition-shadow focus-within:ring-2 focus-within:ring-[#5b21b6]/20 ${
+                emailTouched && !emailValid ? "border-[#d70015]" : "border-[#5b21b6]"
               }`}
             >
               <Mail className="h-4 w-4 shrink-0 text-[var(--muted)]" aria-hidden="true" />
@@ -266,7 +266,7 @@ export function DownloadPanel({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 onBlur={() => setEmailTouched(true)}
-                className="w-full bg-transparent py-2.5 text-[15px] text-[var(--ink)] outline-none placeholder:text-[var(--muted)]/60"
+                className="w-full bg-transparent py-2.5 text-[15px] text-[var(--ink)] outline-none! placeholder:text-[var(--muted)]/60"
                 required
               />
             </div>
