@@ -1,7 +1,6 @@
 import Link from "next/link";
 import {
   ArrowRight,
-  Baby,
   BookOpen,
   Car,
   CreditCard,
@@ -69,13 +68,6 @@ const documentCards = [
     href: "/australia-visa-photo",
     linkLabel: "Australian visa photo",
     Icon: Plane,
-  },
-  {
-    title: "Family",
-    copy: "Practical guides and the same engine for babies, newborns and children.",
-    href: "/child-passport-photo-australia",
-    linkLabel: "Child passport photo",
-    Icon: Baby,
   },
   {
     title: "Licence & cards",

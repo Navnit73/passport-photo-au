@@ -55,7 +55,6 @@ export const navGroups: NavGroup[] = [
     label: "Passport",
     links: [
       { href: "/australian-passport-photo-checker", label: "AU passport photo checker" },
-      { href: "/child-passport-photo-australia", label: "Child passport photo" },
     ],
   },
   {

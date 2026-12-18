@@ -8,13 +8,17 @@ export type PhotoKey =
   | "teenGirl"
   | "outdoor"
   | "baby"
-  | "child";
+  | "child"
+  | "icao"
+  | "uk";
 
 export type DemoPhoto = {
   src: string;
   width: number;
   height: number;
   alt: string;
+  /** Labelled diagram: show whole instead of cropping to fill. */
+  contain?: boolean;
 };
 
 /**
@@ -22,6 +26,20 @@ export type DemoPhoto = {
  * They are not customer photos. Credits are listed in README.md.
  */
 export const demoPhotos: Record<PhotoKey, DemoPhoto> = {
+  icao: {
+    src: "/photos/icao-standard-photograph/icao-standard-photograph-hero-image.webp",
+    width: 1240,
+    height: 1268,
+    alt: "ICAO 35 by 45 mm passport photo diagram showing 31.5 to 36 mm head height and 22.5 to 29.2 mm eye line, marked as meeting requirements",
+    contain: true,
+  },
+  uk: {
+    src: "/photos/uk-passport-photo-requirements-tool/uk-passport-photo-checker-hero.webp",
+    width: 1254,
+    height: 1254,
+    alt: "UK 35 by 45 mm passport photo diagram showing 28.8 to 34.2 mm head height and 22.5 to 29.2 mm eye line, marked as meeting requirements",
+    contain: true,
+  },
   woman: {
     src: "/photos/portrait-woman.webp",
     width: 900,

@@ -1,4 +1,3 @@
-import { familyPages } from "@/content/family-pages";
 import { globalPages } from "@/content/global-pages";
 import { licencePages } from "@/content/licence-pages";
 import { passportPages } from "@/content/passport-pages";
@@ -8,7 +7,6 @@ import type { LandingPage } from "@/content/types";
 
 export const landingPages: LandingPage[] = [
   ...passportPages,
-  ...familyPages,
   ...utilityPages,
   ...visaPages,
   ...licencePages,

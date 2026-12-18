@@ -81,9 +81,7 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
       id: "children",
       label: "Babies and children",
       intro: "The under-three allowance, no other people in frame, and why a clean backdrop matters.",
-      links: [
-        { href: "/child-passport-photo-australia", label: "Child passport photo" },
-      ],
+      links: [],
       faqs: [
         {
           question: "Can my baby's mouth be open in a passport photo?",

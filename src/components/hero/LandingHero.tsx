@@ -28,7 +28,7 @@ function Photo({
       fill
       priority={priority}
       sizes={sizes}
-      className={`object-cover ${className}`}
+      className={`${photo.contain ? "object-contain bg-white" : "object-cover"} ${className}`}
     />
   );
 }
@@ -164,7 +164,7 @@ function SplitHero({ page, spec }: HeroProps) {
         <div className="relative mx-auto w-full max-w-[18rem] sm:max-w-[20rem] lg:max-w-none">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-[var(--soft)]">
             <Photo name={hero.photo} priority sizes="(max-width: 1024px) 320px, 384px" />
-            <DemoTag label={hasSecond ? "Original" : "Demo photo"} />
+            {demoPhotos[hero.photo].contain ? null : <DemoTag label={hasSecond ? "Original" : "Demo photo"} />}
             {hasSecond ? (
               <>
                 <div className="absolute bottom-3 left-3 aspect-[4/5] w-20 overflow-hidden rounded-xl border-4 border-white sm:w-24">

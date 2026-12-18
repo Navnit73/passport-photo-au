@@ -58,7 +58,7 @@ export const globalPages: LandingPage[] = [
       subheading:
         "Photo rejected as not valid per ICAO standards? Upload one portrait, choose the country on your form, and get a crop measured against that country's live spec.",
       ctaLabel: "Check & make my ICAO photo",
-      photo: "man",
+      photo: "icao",
       chips: [
         { label: "Size", value: "{size}" },
         { label: "Head height", value: "{head}" },
@@ -375,7 +375,7 @@ export const globalPages: LandingPage[] = [
       subheading:
         "Not sure your photo will pass? Upload a portrait and get it checked against the live UK spec for size, head height, eye line and background.",
       ctaLabel: "Check my UK photo",
-      photo: "senior",
+      photo: "uk",
       stamp: "GB",
       chips: [
         { label: "Size", value: "{size}" },
