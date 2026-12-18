@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { LoaderCircle } from "lucide-react";
 
@@ -34,16 +34,36 @@ export function PhotoProcessor({
   defaultCountry = "AU",
 }: Props) {
   const router = useRouter();
+  // Per page, so a reload keeps the user's pick but each country page still opens on its own country.
+  const storageKey = `photo-country:${usePathname()}`;
   const [selection, setSelection] = useState<PhotoSelection | null>(null);
   const [phase, setPhase] = useState<Phase>("idle");
   const [error, setError] = useState<string | null>(null);
   const [elapsed, setElapsed] = useState(0);
-  const [country, setCountry] = useState(defaultCountry);
+  // Safe to read on first render: LazyPhotoStudio loads this component with ssr: false.
+  const [country, setCountry] = useState(() => {
+    try {
+      const saved = localStorage.getItem(storageKey);
+      if (saved && countries.some((option) => option.code === saved)) return saved;
+    } catch {
+      // storage blocked (private mode, disabled): fall back to the page default
+    }
+    return defaultCountry;
+  });
   const toolRef = useRef<HTMLDivElement>(null);
   const countryName = countries.find((option) => option.code === country)?.name ?? "Australia";
   const abortRef = useRef<AbortController | null>(null);
   const selectionRef = useRef<PhotoSelection | null>(null);
   const mountedRef = useRef(true);
+
+  function changeCountry(code: string) {
+    setCountry(code);
+    try {
+      localStorage.setItem(storageKey, code);
+    } catch {
+      // storage blocked: the choice still applies for this visit
+    }
+  }
 
   useEffect(() => {
     selectionRef.current = selection;
@@ -209,7 +229,7 @@ export function PhotoProcessor({
               error={error}
               countries={countries}
               country={country}
-              onCountryChange={setCountry}
+              onCountryChange={changeCountry}
               heading={uploaderHeading}
               subheading={uploaderSubheading}
             />

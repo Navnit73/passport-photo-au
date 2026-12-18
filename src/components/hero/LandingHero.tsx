@@ -96,7 +96,7 @@ function Actions({
         align === "center" ? "sm:justify-center" : ""
       } ${className}`}
     >
-      <a href="#photo-tool" className={tone === "dark" ? "btn-light" : "btn-primary"}>
+      <a href="#photo-tool" className="btn-primary">
         {page.hero.ctaLabel}
         <ArrowRight className="h-4 w-4" aria-hidden="true" />
       </a>

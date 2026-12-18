@@ -273,7 +273,7 @@ export default async function FaqHubPage() {
             The live tool is on the home page. The spec and checks are the same on every document page.
           </p>
         </div>
-        <Link href="/#photo-tool" className="btn-light">
+        <Link href="/#photo-tool" className="btn-primary">
           Make my photo
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>

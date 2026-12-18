@@ -268,7 +268,7 @@ export function HomePage({ spec, countries }: { spec: AuPhotoSpec | null; countr
               </h2>
               <p className="mt-2 text-base text-[#C5CEDC]">One portrait, under a minute, ready to download</p>
             </div>
-            <a href="#photo-tool" className="btn-gold w-full shrink-0 sm:w-auto">
+            <a href="#photo-tool" className="btn-primary w-full shrink-0 sm:w-auto">
               Make my photo
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>

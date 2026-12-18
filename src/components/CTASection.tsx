@@ -39,7 +39,7 @@ export function CTASection({ page }: { page: LandingPage }) {
               </h2>
               <p className="mt-4 max-w-2xl text-base leading-7 text-white/80">{final.body}</p>
               <div className="mt-7 flex flex-wrap items-center gap-3">
-                <Link href="#photo-tool" className="btn-light">
+                <Link href="#photo-tool" className="btn-primary">
                   {final.ctaLabel}
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
@@ -88,7 +88,7 @@ export function CTASection({ page }: { page: LandingPage }) {
                   Nothing is uploaded until you choose a photo. There is no account
                   and no waiting room.
                 </p>
-                <Link href="#photo-tool" className="btn-primary mt-5 bg-[var(--accent-2)] text-[var(--ink)]">
+                <Link href="#photo-tool" className="btn-primary mt-5">
                   {final.ctaLabel}
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>

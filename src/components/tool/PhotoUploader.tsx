@@ -59,6 +59,16 @@ function imageDimensions(url: string): Promise<{ width: number; height: number }
   });
 }
 
+const TOP_COUNTRIES = [
+  { code: "US", label: "US" },
+  { code: "IN", label: "India" },
+  { code: "AU", label: "Australia" },
+  { code: "GB", label: "UK" },
+  { code: "DE", label: "Germany" },
+  { code: "CA", label: "Canada" },
+  { code: "FR", label: "France" },
+];
+
 export function PhotoUploader({
   selection,
   onSelect,
@@ -190,10 +200,30 @@ export function PhotoUploader({
       <p className="mt-1 max-w-xl text-sm leading-6 text-[var(--muted)]">{subheading}</p>
 
       {countries.length > 1 ? (
-        <div className="mt-4">
-          <label htmlFor="photo-country" className="text-sm font-medium text-[var(--ink)]">
+        <div className="mt-6">
+          <label htmlFor="photo-country" className="block text-sm font-medium text-[var(--ink)]">
             Country
           </label>
+          <div className="mt-2.5 flex flex-wrap gap-2" role="group" aria-label="Popular countries">
+            {TOP_COUNTRIES.filter((top) => countries.some((c) => c.code === top.code)).map((top) => {
+              const selected = top.code === country;
+              return (
+                <button
+                  key={top.code}
+                  type="button"
+                  aria-pressed={selected}
+                  onClick={() => onCountryChange(top.code)}
+                  className={`h-8 rounded-full px-3.5 text-sm font-medium transition-colors focus-visible:outline-offset-2! focus-visible:outline-[#4C1D95]! ${
+                    selected
+                      ? "bg-[#4C1D95] text-white"
+                      : "bg-white text-[var(--ink)] ring-1 ring-[#4C1D95]/15 hover:bg-[#4C1D95]/[0.07] hover:text-[#4C1D95]"
+                  }`}
+                >
+                  {top.label}
+                </button>
+              );
+            })}
+          </div>
           <CountryCombobox
             id="photo-country"
             countries={countries}
@@ -237,7 +267,7 @@ export function PhotoUploader({
           }}
           onDrop={handleDrop}
           data-active={dragActive || undefined}
-          className={`dropzone mt-4 flex min-h-[220px] cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed px-4 py-8 text-center transition-colors sm:min-h-[260px] ${
+          className={`dropzone mt-6 flex min-h-[220px] cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed px-4 py-8 text-center transition-colors sm:min-h-[260px] ${
             dragActive
               ? "border-[var(--accent)] bg-[var(--soft)]"
               : "border-[var(--line)] bg-[color-mix(in_oklab,var(--paper)_40%,white)] hover:border-[var(--accent)]"

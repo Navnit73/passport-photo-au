@@ -37,7 +37,7 @@ export function HowItWorks({ page }: { page: LandingPage }) {
             </h2>
             <p className="mt-3 text-sm leading-6 text-[var(--muted)]">{text.intro}</p>
           </div>
-          <Link href="#photo-tool" className="btn-secondary w-fit">
+          <Link href="#photo-tool" className="btn-primary w-fit">
             Start with a photo
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>

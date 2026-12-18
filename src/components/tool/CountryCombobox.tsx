@@ -91,7 +91,7 @@ export function CountryCombobox({ id, countries, value, onChange }: Props) {
   }
 
   return (
-    <div className="relative mt-1">
+    <div className="relative mt-3">
       <input
         id={id}
         type="text"
@@ -114,10 +114,10 @@ export function CountryCombobox({ id, countries, value, onChange }: Props) {
         }}
         onKeyDown={handleKeyDown}
         onBlur={close}
-        className="country-select block h-12 w-full rounded-[10px] border border-[var(--line)] bg-white pl-4 pr-11 text-base text-[var(--ink)] placeholder:text-[var(--muted)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]"
+        className="country-select block h-12 w-full rounded-[10px] border border-[var(--line)] bg-white pl-4 pr-11 text-base text-[var(--ink)] placeholder:text-[var(--muted)] transition-[border-color,box-shadow] duration-150 hover:border-[#4C1D95]/40! focus:border-[#4C1D95]! focus:shadow-[0_0_0_4px_rgb(76_29_149_/_0.14)] focus-visible:outline-none!"
       />
       <ChevronDown
-        className={`pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--muted)] transition-transform ${open ? "rotate-180" : ""}`}
+        className={`pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 transition-transform ${open ? "rotate-180 text-[#4C1D95]" : "text-[var(--muted)]"}`}
         aria-hidden="true"
       />
 
@@ -127,7 +127,7 @@ export function CountryCombobox({ id, countries, value, onChange }: Props) {
         role="listbox"
         aria-label="Countries"
         hidden={!open}
-        className="absolute inset-x-0 top-full z-30 mt-2 max-h-72 overflow-y-auto overscroll-contain rounded-2xl bg-white p-1.5 shadow-[0_18px_40px_-18px_rgba(15,26,46,0.35)] ring-1 ring-[var(--line)]"
+        className="absolute inset-x-0 top-full z-30 mt-2 max-h-64 overflow-y-auto overscroll-contain rounded-xl bg-white p-1 shadow-[0_12px_32px_-12px_rgb(76_29_149_/_0.28)] ring-1 ring-[#4C1D95]/15 [scrollbar-width:thin]"
       >
         {results.length ? (
           results.map((option, index) => {
@@ -141,12 +141,12 @@ export function CountryCombobox({ id, countries, value, onChange }: Props) {
                 onMouseDown={(event) => event.preventDefault()}
                 onClick={() => choose(option)}
                 onMouseMove={() => index !== active && setActive(index)}
-                className={`flex cursor-pointer items-center justify-between rounded-xl px-3 py-2.5 text-sm text-[var(--ink)] ${
-                  index === active ? "bg-[var(--paper)]" : ""
-                } ${selected ? "font-semibold" : ""}`}
+                className={`flex cursor-pointer items-center justify-between rounded-lg px-3 py-2 text-sm ${
+                  index === active ? "bg-[#4C1D95]/[0.07]" : ""
+                } ${selected ? "font-semibold text-[#4C1D95]" : "text-[var(--ink)]"}`}
               >
                 {option.name}
-                {selected ? <Check className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" /> : null}
+                {selected ? <Check className="h-4 w-4 text-[#4C1D95]" aria-hidden="true" /> : null}
               </li>
             );
           })

@@ -201,9 +201,7 @@ p {
 @layer components {
   .btn-primary,
   .btn-secondary,
-  .btn-ghost,
-  .btn-light,
-  .btn-gold {
+  .btn-ghost {
     display: inline-flex;
     min-height: 2.8rem;
     align-items: center;
@@ -225,20 +223,19 @@ p {
   }
 
   .btn-primary:active,
-  .btn-secondary:active,
-  .btn-light:active,
-  .btn-gold:active {
+  .btn-secondary:active {
     transform: scale(0.98);
   }
 
+  /* Site-wide CTA: Apple orange with navy text (white on #FF9500 fails contrast). */
   .btn-primary {
     border: 1px solid transparent;
-    background: var(--accent);
-    color: var(--on-accent);
+    background: #ff9500;
+    color: #0b1d3a;
   }
 
   .btn-primary:hover {
-    background: color-mix(in oklab, var(--accent) 88%, black);
+    background: #e68600;
   }
 
   .btn-secondary {
@@ -260,26 +257,6 @@ p {
 
   .btn-ghost:hover {
     background: var(--soft);
-  }
-
-  .btn-light {
-    border: 1px solid transparent;
-    background: var(--paper);
-    color: var(--ink);
-  }
-
-  .btn-gold {
-    border: 1px solid transparent;
-    background: #f2c14e;
-    color: #0b1d3a;
-  }
-
-  .btn-gold:hover {
-    background: #f5cd6a;
-  }
-
-  .btn-light:hover {
-    background: white;
   }
 
   .btn-primary:disabled,
@@ -416,16 +393,6 @@ details[open] > .nav-summary .nav-chevron {
 .photo-tool--card .country-select,
 .photo-tool--card .dropzone {
   background-color: #ffffff;
-}
-
-/* Tool CTAs: Apple orange with navy text (white on #FF9500 fails contrast). */
-.photo-tool .btn-primary {
-  background: #FF9500;
-  color: #0B1D3A;
-}
-
-.photo-tool .btn-primary:hover {
-  background: color-mix(in oklab, #FF9500 90%, black);
 }
 
 .photo-tool--editorial {

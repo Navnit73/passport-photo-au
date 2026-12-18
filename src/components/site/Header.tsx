@@ -15,10 +15,10 @@ function MobileMenu() {
         <ChevronDown className="nav-chevron h-3.5 w-3.5 transition-transform" aria-hidden="true" />
       </summary>
       <div className="fixed inset-x-3 top-[4.25rem] z-[70] max-h-[calc(100vh-5rem)] overflow-y-auto rounded-3xl border border-white/15 bg-[#0B1D3A] p-3 shadow-2xl sm:inset-x-auto sm:right-4 sm:w-[24rem]">
-        <div className="rounded-2xl bg-[#F2C14E] p-4 text-[#0B1D3A]">
+        <div className="rounded-2xl bg-[#F5F5F7] p-4 text-[#0B1D3A]">
           <p className="text-xs font-semibold">Ready to start?</p>
           <p className="mt-1 text-sm font-semibold">Make an Australian photo in your browser.</p>
-          <Link href="/#photo-tool" className="mt-3 inline-flex min-h-10 items-center rounded-full bg-[#0B1D3A] px-4 text-xs font-semibold text-[#F8F7F3]">
+          <Link href="/#photo-tool" className="mt-3 inline-flex min-h-10 items-center rounded-full bg-[#FF9500] px-4 text-xs font-semibold text-[#0B1D3A] hover:bg-[#E68600]">
             Upload a photo
           </Link>
         </div>

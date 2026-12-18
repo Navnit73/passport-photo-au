@@ -24,8 +24,9 @@ export default function CookiePolicyPage() {
       <p>
         Our application code does not set advertising, tracking or analytics cookies. We do not
         use a cookie banner because we do not currently load non-essential cookies. The photo
-        tool uses browser memory and local object URLs for the preview, not cookies or
-        localStorage.
+        tool uses browser memory and local object URLs for the preview, not cookies. It saves
+        the country you pick in your browser&apos;s localStorage so the choice survives a
+        reload; nothing else is stored and it is never sent to us.
       </p>
 
       <h2>Strictly necessary and hosting data</h2>
