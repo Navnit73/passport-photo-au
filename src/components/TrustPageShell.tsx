@@ -44,30 +44,28 @@ export function TrustPageShell({
       <Breadcrumbs label={title} />
       <section className="bg-[#0B1D3A] text-[#F6F5F1]">
         <div className="shell py-12 sm:py-16">
-          <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
-            <div className="max-w-3xl">
-              <p className="inline-flex items-center gap-2 text-[11px] font-semibold text-[#F2C14E]">
-                <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-                Trust &amp; transparency
-              </p>
-              <h1 className="mt-4 text-4xl font-semibold tracking-[-0.03em] text-[#F8F7F3] sm:text-5xl">
-                {title}
-              </h1>
-              <p className="mt-4 max-w-2xl text-base leading-7 text-white/65">{intro}</p>
-            </div>
-            <div className="inline-flex items-center gap-2 self-start rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-semibold text-white/60 lg:self-end">
+          <div className="max-w-3xl">
+            <p className="inline-flex items-center gap-2 text-xs font-medium text-[#F2C14E]">
+              <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+              Trust &amp; transparency
+            </p>
+            <h1 className="mt-4 text-4xl font-semibold tracking-[-0.03em] text-[#F8F7F3] sm:text-5xl">
+              {title}
+            </h1>
+            <p className="mt-4 max-w-2xl text-base leading-7 text-white/65">{intro}</p>
+            <p className="mt-6 inline-flex items-center gap-2 text-xs text-white/50">
               <Clock3 className="h-3.5 w-3.5" aria-hidden="true" />
               Last updated {lastUpdated}
-            </div>
+            </p>
           </div>
         </div>
       </section>
 
-      <div className="shell grid gap-8 py-10 sm:py-14 lg:grid-cols-[15rem_1fr] lg:gap-12">
-        <aside>
+      <div className="shell grid grid-cols-1 gap-8 py-10 sm:py-14 lg:grid-cols-[15rem_1fr] lg:gap-12">
+        <aside className="min-w-0">
           <nav
             aria-label="Trust and policy pages"
-            className="flex gap-2 overflow-x-auto pb-2 lg:sticky lg:top-24 lg:flex-col lg:overflow-visible lg:pb-0"
+            className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-2 lg:sticky lg:top-24 lg:mx-0 lg:flex-col lg:gap-1 lg:overflow-visible lg:px-0 lg:pb-0"
           >
             {allTrustLinks.map((link) => {
               const active = link.href === current;
@@ -76,23 +74,20 @@ export function TrustPageShell({
                   key={link.href}
                   href={link.href}
                   aria-current={active ? "page" : undefined}
-                  className={`flex shrink-0 items-center justify-between gap-2 rounded-full px-3.5 py-2 text-xs font-bold transition-colors lg:rounded-xl lg:px-3 ${
+                  className={`flex shrink-0 items-center justify-between gap-2 rounded-full px-3.5 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1A3D8F] lg:rounded-lg lg:px-3 ${
                     active
                       ? "bg-[#0B1D3A] text-[#F6F5F1]"
-                      : "bg-[var(--paper)] text-[#4A5B51] hover:border-[#1A3D8F]/40 hover:text-[#1A3D8F]"
+                      : "bg-[var(--paper)] text-[#5B6475] hover:text-[#0F1A2E] lg:bg-transparent lg:hover:bg-[var(--paper)]"
                   }`}
                 >
                   {link.label}
-                  <ChevronRight
-                    className={`hidden h-3.5 w-3.5 lg:block ${active ? "text-[#F2C14E]" : "text-current opacity-40"}`}
-                    aria-hidden="true"
-                  />
+                  {active && <ChevronRight className="hidden h-4 w-4 text-[#F2C14E] lg:block" aria-hidden="true" />}
                 </Link>
               );
             })}
           </nav>
           <div className="mt-6 hidden rounded-2xl bg-[var(--paper)] p-4 lg:block">
-            <p className="text-[11px] font-semibold text-[#5B6475]">
+            <p className="text-sm font-medium text-[#0F1A2E]">
               Need a hand?
             </p>
             <p className="mt-2 text-xs leading-5 text-[#5B6475]">

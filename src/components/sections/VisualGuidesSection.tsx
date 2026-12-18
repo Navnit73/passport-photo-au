@@ -32,7 +32,7 @@ export function VisualGuidesSection({ page }: { page: LandingPage }) {
               key={item.src}
               className="overflow-hidden rounded-[1.5rem] bg-[var(--paper)]"
             >
-              <div className="relative aspect-square w-full bg-white">
+              <div className="relative w-full bg-white" style={{ aspectRatio: `${item.width} / ${item.height}` }}>
                 <Image
                   src={item.src}
                   alt={item.alt}

@@ -571,6 +571,10 @@ details[open] > .nav-summary .nav-chevron {
   margin-top: 1rem;
 }
 
+.legal-prose > :first-child {
+  margin-top: 0;
+}
+
 .legal-prose h2 {
   margin-top: 2.4rem;
   font-size: 1.25rem;

@@ -17,7 +17,7 @@ export default function RefundPolicyPage() {
   return (
     <TrustPageShell
       current="/refund-policy"
-      title="Refund Policy"
+      title="Refund policy"
       intro="This policy explains when we reprocess a photo, when we refund, and the rights you keep under Australian Consumer Law."
     >
       <h2>Pricing</h2>
