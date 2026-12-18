@@ -178,7 +178,6 @@ export const passportPages: LandingPage[] = [
       ctaLabel: "Check my photo",
     },
     related: [
-      "australian-passport-photo-size",
       "passport-photo-checker",
     ],
     sources: [SOURCE.passportPhotos, SOURCE.passportGuidelines],

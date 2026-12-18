@@ -1,7 +1,6 @@
 import Link from "next/link";
 import {
   ArrowRight,
-  ArrowUpRight,
   Baby,
   BookOpen,
   Car,
@@ -74,8 +73,8 @@ const documentCards = [
   {
     title: "Family",
     copy: "Practical guides and the same engine for babies, newborns and children.",
-    href: "/baby-passport-photo-australia",
-    linkLabel: "Baby passport photo",
+    href: "/child-passport-photo-australia",
+    linkLabel: "Child passport photo",
     Icon: Baby,
   },
   {
@@ -90,10 +89,6 @@ const documentCards = [
 const countryLinks = [
   { href: "/passport-photo-checker", label: "Any country" },
   { href: "/uk-passport-photo-requirements-tool", label: "UK" },
-  { href: "/new-zealand-passport-photo-checker", label: "NZ" },
-  { href: "/indian-passport-size-photograph", label: "India" },
-  { href: "/sri-lanka-passport-photo-editor", label: "Sri Lanka" },
-  { href: "/nepal-passport-photo-editor", label: "Nepal" },
   { href: "/icao-standard-photograph", label: "ICAO" },
 ];
 
@@ -162,10 +157,6 @@ export function HomePage({ spec, countries }: { spec: AuPhotoSpec | null; countr
                 same on every page.
               </p>
             </div>
-            <Link href="/photo-requirements" className="text-link inline-flex items-center gap-1 text-sm">
-              Read the photo rules
-              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
           </div>
 
           <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

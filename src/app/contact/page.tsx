@@ -125,9 +125,6 @@ export default function ContactPage() {
         <Link href="/privacy-policy" className="btn-secondary">
           Read the privacy policy
         </Link>
-        <Link href="/photo-requirements" className="btn-primary">
-          Check photo requirements
-        </Link>
       </div>
     </TrustPageShell>
   );

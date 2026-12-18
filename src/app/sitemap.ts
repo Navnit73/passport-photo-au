@@ -8,7 +8,6 @@ const staticPages = [
   "/about",
   "/contact",
   "/how-it-works",
-  "/photo-requirements",
   "/editorial-policy",
   "/faq",
   "/privacy-policy",
@@ -24,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: path === "/" ? siteUrl : `${siteUrl}${path}`,
     lastModified,
     changeFrequency: path === "/" ? "weekly" : "monthly",
-    priority: path === "/" ? 1 : path === "/photo-requirements" ? 0.7 : 0.5,
+    priority: path === "/" ? 1 : 0.5,
   }));
 
   const toolEntries: MetadataRoute.Sitemap = landingPages.map((page) => ({

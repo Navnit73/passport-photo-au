@@ -141,8 +141,7 @@ export default async function HowItWorksPage() {
           the result is delivered through this site so the download has a filename. The
           processing provider and its image host may retain the original and result; see the{" "}
           <Link href="/privacy-policy">privacy policy</Link> for the retention and deletion
-          position. Read the <Link href="/photo-requirements">photo requirements</Link> before
-          you upload an application photo.
+          position.
         </p>
       </div>
 
@@ -151,9 +150,6 @@ export default async function HowItWorksPage() {
           <Camera className="h-4 w-4" aria-hidden="true" />
           Try the photo tool
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
-        </Link>
-        <Link href="/photo-requirements" className="btn-secondary">
-          Read the requirements
         </Link>
       </div>
 

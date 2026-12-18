@@ -45,9 +45,6 @@ function MobileMenu() {
             <Link href="/how-it-works" className="text-xs font-bold text-[#F2C14E] underline underline-offset-4">
               How it works
             </Link>
-            <Link href="/photo-requirements" className="text-xs font-bold text-[#F2C14E] underline underline-offset-4">
-              Photo requirements
-            </Link>
             <Link href="/faq" className="text-xs font-bold text-[#F2C14E] underline underline-offset-4">
               FAQ hub
             </Link>

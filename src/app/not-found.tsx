@@ -15,7 +15,6 @@ const popular = [
   { href: "/australia-visa-photo", label: "Australian visa photo" },
   { href: "/australian-citizenship-photo", label: "Citizenship photo" },
   { href: "/au-driver-licence-photo", label: "AU driver licence photo" },
-  { href: "/baby-passport-photo-australia", label: "Baby passport photo" },
   { href: "/passport-photo-checker", label: "Passport photo checker (any country)" },
 ];
 
@@ -55,9 +54,6 @@ export default async function NotFound() {
           <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
             <Link href="/" className="font-semibold text-[var(--accent)] underline underline-offset-4">
               Home
-            </Link>
-            <Link href="/photo-requirements" className="font-semibold text-[var(--accent)] underline underline-offset-4">
-              Photo requirements
             </Link>
             <Link href="/faq" className="font-semibold text-[var(--accent)] underline underline-offset-4">
               FAQ

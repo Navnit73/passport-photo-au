@@ -87,9 +87,7 @@ export default function AboutPage() {
         </p>
         <p>
           We also link the official source for each document type so you can check the current
-          rule. The{" "}
-          <Link href="/photo-requirements">photo requirements page</Link> compares the API
-          configuration with published official requirements, including the limitations.
+          rule.
         </p>
 
         <h2>How we handle photos</h2>

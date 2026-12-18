@@ -62,8 +62,7 @@ export default function EditorialPolicyPage() {
       <p>
         Where the engine and an official rule diverge, we say so. The clearest example is
         background editing: the engine can auto-correct a background, while the Australian
-        Passport Office says backgrounds must not be removed or replaced. The{" "}
-        <Link href="/photo-requirements">photo requirements page</Link> spells this out.
+        Passport Office says backgrounds must not be removed or replaced.
       </p>
 
       <h2>Numbers and specifications</h2>

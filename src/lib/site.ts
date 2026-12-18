@@ -55,8 +55,6 @@ export const navGroups: NavGroup[] = [
     label: "Passport",
     links: [
       { href: "/australian-passport-photo-checker", label: "AU passport photo checker" },
-      { href: "/australian-passport-photo-size", label: "Photo size & pixels" },
-      { href: "/baby-passport-photo-australia", label: "Baby passport photo" },
       { href: "/child-passport-photo-australia", label: "Child passport photo" },
     ],
   },
@@ -83,18 +81,12 @@ export const navGroups: NavGroup[] = [
       { href: "/passport-photo-checker", label: "Passport photo checker (any country)" },
       { href: "/icao-standard-photograph", label: "ICAO standard photo" },
       { href: "/uk-passport-photo-requirements-tool", label: "UK passport photo" },
-      { href: "/new-zealand-passport-photo-checker", label: "NZ passport photo checker" },
-      { href: "/new-zealand-visa-photo-editor", label: "NZ visa photo" },
-      { href: "/indian-passport-size-photograph", label: "Indian passport photo" },
-      { href: "/sri-lanka-passport-photo-editor", label: "Sri Lankan passport photo" },
-      { href: "/nepal-passport-photo-editor", label: "Nepali passport photo" },
     ],
   },
   {
     label: "Company",
     links: [
       { href: "/how-it-works", label: "How it works" },
-      { href: "/photo-requirements", label: "Photo requirements" },
       { href: "/faq", label: "FAQ hub" },
       { href: "/editorial-policy", label: "Editorial & accuracy policy" },
       { href: "/about", label: "About us" },
@@ -112,7 +104,6 @@ export const legalLinks: NavLink[] = [
 
 export const trustPageLinks: NavLink[] = [
   { href: "/how-it-works", label: "How it works" },
-  { href: "/photo-requirements", label: "Photo requirements & guarantee" },
   { href: "/editorial-policy", label: "Editorial & accuracy policy" },
   { href: "/faq", label: "FAQ hub" },
   { href: "/about", label: "About us" },

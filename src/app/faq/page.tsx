@@ -82,7 +82,6 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
       label: "Babies and children",
       intro: "The under-three allowance, no other people in frame, and why a clean backdrop matters.",
       links: [
-        { href: "/baby-passport-photo-australia", label: "Baby passport photo" },
         { href: "/child-passport-photo-australia", label: "Child passport photo" },
       ],
       faqs: [
@@ -175,7 +174,6 @@ function buildGroups(spec: Awaited<ReturnType<typeof getAustraliaSpec>>): FaqGro
       intro: "What gets uploaded, what gets kept and what the engine cannot see.",
       links: [
         { href: "/how-it-works", label: "How it works" },
-        { href: "/photo-requirements", label: "Photo requirements" },
         { href: "/privacy-policy", label: "Privacy policy" },
       ],
       faqs: [
